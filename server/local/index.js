@@ -771,11 +771,12 @@ function getPublicPlayerList(room) {
 // ════════════════════════════════════════════════════════════
 const lastEventTime = new Map();
 
-function canAct(socketId, cooldownMs = 1000) {
+function canAct(socketId, cooldownMs = 1000, actionKey = 'default') {
   const now = Date.now();
-  const last = lastEventTime.get(socketId) || 0;
+  const key = `${socketId}:${actionKey}`;
+  const last = lastEventTime.get(key) || 0;
   if (now - last < cooldownMs) return false;
-  lastEventTime.set(socketId, now);
+  lastEventTime.set(key, now);
   return true;
 }
 
@@ -984,7 +985,7 @@ io.on('connection', (socket) => {
   // Payload: { roomCode, targetName }
   // ──────────────────────────────────────────────────────────
   socket.on('player:tomatazo', ({ roomCode, targetName, targetSocketId }) => {
-    if (!canAct(socket.id, 2000)) return;
+    if (!canAct(socket.id, 2000, 'tomatazo')) return;
     const room = rooms.get(roomCode);
     if (!room || !room.players.has(socket.id)) return;
     const attacker = room.players.get(socket.id);
@@ -1004,7 +1005,7 @@ io.on('connection', (socket) => {
   // Payload: { roomCode, emoji: '🔥' | '💩' | '⭐' | '😂' }
   // ──────────────────────────────────────────────────────────
   socket.on('player:emoji', ({ roomCode, emoji }) => {
-    if (!canAct(socket.id, 500)) return;
+    if (!canAct(socket.id, 500, 'emoji')) return;
     const room = rooms.get(roomCode);
     if (!room || !room.players.has(socket.id)) return;
     const sender = room.players.get(socket.id);
@@ -1019,7 +1020,7 @@ io.on('connection', (socket) => {
   // Payload: { roomCode }
   // ──────────────────────────────────────────────────────────
   socket.on('player:sabotage_audio', ({ roomCode }) => {
-    if (!canAct(socket.id, 3000)) return;
+    if (!canAct(socket.id, 3000, 'sabotage')) return;
     const room = rooms.get(roomCode);
     if (!room || !room.players.has(socket.id)) return;
     io.to(room.tvSocketId).emit('tv:sabotage_audio', {
@@ -1175,21 +1176,21 @@ io.on('connection', (socket) => {
     // El cantante (no solo el host) puede dar "¡Estoy listo!". La TV valida
     // que la fase sea la correcta antes de arrancar el video.
     if (!room || !room.players.has(socket.id)) return;
-    if (!canAct(socket.id, 800)) return;
+    if (!canAct(socket.id, 800, 'start_song')) return;
     io.to(room.tvSocketId).emit('tv:start_song_trigger');
   });
 
   socket.on('player:spin_roulette', ({ roomCode }) => {
     const room = rooms.get(roomCode);
     if (!room || room.hostPlayerSocketId !== socket.id) return;
-    if (!canAct(socket.id, 900)) return;
+    if (!canAct(socket.id, 900, 'spin')) return;
     io.to(room.tvSocketId).emit('tv:spin_roulette_trigger');
   });
 
   socket.on('player:next_turn', ({ roomCode }) => {
     const room = rooms.get(roomCode);
     if (!room || room.hostPlayerSocketId !== socket.id) return;
-    if (!canAct(socket.id, 900)) return;
+    if (!canAct(socket.id, 900, 'next_turn')) return;
     io.to(room.tvSocketId).emit('tv:next_turn_trigger');
   });
 
@@ -1198,7 +1199,7 @@ io.on('connection', (socket) => {
     // Al terminar la partida cualquier celular puede reiniciar; la TV solo
     // acepta la orden cuando el podio final ya está listo.
     if (!room || !room.players.has(socket.id)) return;
-    if (!canAct(socket.id, 1500)) return;
+    if (!canAct(socket.id, 1500, 'new_game')) return;
     io.to(room.tvSocketId).emit('tv:new_game_trigger');
   });
 
@@ -1207,7 +1208,9 @@ io.on('connection', (socket) => {
   // ──────────────────────────────────────────────────────────
   socket.on('disconnect', () => {
     console.log(`[-] Desconexión: ${socket.id}`);
-    lastEventTime.delete(socket.id);
+    for (const k of lastEventTime.keys()) {
+      if (k.startsWith(socket.id + ':')) lastEventTime.delete(k);
+    }
 
     // Si era una TV, destruir la sala
     const tvRoom = getRoomByTvSocket(socket.id);

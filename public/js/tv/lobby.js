@@ -629,6 +629,8 @@ function _playAxoloAudio(texto, audioFileOrMood, options = {}) {
 
   audio.addEventListener('ended', function () {
     const self = this;
+    if (self._ritmikaDone) return;
+    self._ritmikaDone = true;
     window.welcomePlaying = false;
     if (_axoloPlayback && _axoloPlayback.audio === audio) {
       _axoloPlayback.active = false;
@@ -645,7 +647,7 @@ function _playAxoloAudio(texto, audioFileOrMood, options = {}) {
       _queueDrainTimeout = setTimeout(() => {
         _queueDrainTimeout = null;
         _playAxoloAudio(next.text, next.audioFile, next.options || {});
-      }, 400);
+      }, 450);
     } else {
       hideTioAxolCutin();
       unduckSfx();
@@ -655,6 +657,9 @@ function _playAxoloAudio(texto, audioFileOrMood, options = {}) {
   }, { once: true });
 
   audio.addEventListener('pause', function () {
+    if (this._ritmikaDone) return;
+    // Ignorar el pause que el navegador dispara justo antes de 'ended'
+    if (this.ended) return;
     window.welcomePlaying = false;
     if (_axoloPlayback && _axoloPlayback.audio === audio) {
       _axoloPlayback.active = false;
@@ -669,6 +674,8 @@ function _playAxoloAudio(texto, audioFileOrMood, options = {}) {
 
   audio.addEventListener('error', function () {
     const self = this;
+    if (self._ritmikaDone) return;
+    self._ritmikaDone = true;
     window.welcomePlaying = false;
     console.warn('[Voice] Audio not found:', audioUrl);
     setTimeout(() => {

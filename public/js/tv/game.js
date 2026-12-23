@@ -726,7 +726,8 @@ function playSfx(url, vol) {
   const voiceActive = (window.AxoloNarrator && typeof window.AxoloNarrator.isBusy === 'function')
     ? window.AxoloNarrator.isBusy()
     : !!currentAxoloAudio;
-  a.volume = vol ?? (voiceActive ? SFX_DUCKED : SFX_VOLUME);
+  const baseVol = vol ?? SFX_VOLUME;
+  a.volume = voiceActive ? Math.min(baseVol, SFX_DUCKED) : baseVol;
   activeSfx.push(a);
   a.addEventListener('ended', () => {
     const idx = activeSfx.indexOf(a);
@@ -2116,12 +2117,12 @@ function showPodium() {
     _stopCurrentAxolo();
     if (typeof state !== 'undefined' && state.gameMode === 'emo') {
       const p = rand(EMO_MODE_PHRASES.podiumIntro);
-      axoloSay(p.text, p.file, 4000, true);
+      await axoloSay(p.text, p.file, 4000, true);
     } else {
       const introLine = pickPodiumLine('intro');
-      axoloSay(introLine.text, introLine.file, 4000, true);
+      await axoloSay(introLine.text, introLine.file, 4000, true);
     }
-    await waitForAxoloAudio(1500);
+    await waitForAxoloAudio(1400);
     anime({targets:[titleBlock,subtitleEl,trophyEl],opacity:[1,0],translateY:[0,-40],duration:500,easing:'easeInCubic'});
     await wait(600);
     document.body.classList.remove('podium-title-open');
@@ -2180,7 +2181,6 @@ function showPodium() {
       await wait(200);
       anime({targets:aCard,opacity:[0,1],translateX:[sideDir*130+'%','0%'],duration:850,easing:'easeOutBack'});
       if(axoloOverlay) axoloOverlay.style.zIndex='10002';
-      _stopCurrentAxolo();
       let awardLine = award.icon === '&#128019;' ? pickPodiumLine('gallo')
         : award.icon === '&#127813;' ? pickPodiumLine('tomate')
         : pickPodiumLine('vengador');
@@ -2193,14 +2193,15 @@ function showPodium() {
           awardLine = rand(EMO_PODIUM_AWARDS.blackout);
         }
       }
-      axoloSay(awardLine.text, awardLine.file, 4000, true);
+      await waitForAxoloAudio(150);
+      await axoloSay(awardLine.text, awardLine.file, 4000, false);
       // El narrador presenta el premio; el nombre y la carrilla se revelan
       // cuando termina de anunciarlo (antes se veían desde el segundo cero).
-      await waitForAxoloAudio(400);
+      await waitForAxoloAudio(550);
       if(award.icon==='&#128019;' || award.icon==='&#127813;'){ playSfx('./assets/audio/sfx_comedy_fail.mp3'); } else { playSfx('./assets/audio/sfx_magic_reveal.mp3'); }
       anime({targets:'#'+winnerBlockId,opacity:[0,1],translateY:[24,0],scale:[0.85,1.06,1],duration:800,easing:'easeOutBack'});
       // Un poco más de tiempo en pantalla: el nombre y la carrilla hay que leerlos.
-      await wait(2600);
+      await wait(2800);
       anime({targets:[aLabel,aCard],opacity:[1,0],translateY:[0,-40],duration:400,easing:'easeInCubic'});
       if(sp&&sp.parentNode) sp.parentNode.removeChild(sp);
       await wait(500);
@@ -2262,16 +2263,16 @@ function showPodium() {
       revealSlot.innerHTML='<span style="font-size:3rem;opacity:0.2;">?</span>';
       if(sd.place===2) p3steps.replaceChild(revealSlot,leftSlot);
       else p3steps.replaceChild(revealSlot,rightSlot);
-      _stopCurrentAxolo();
+      await waitForAxoloAudio(200);
       const placementLine = pickPodiumLine(sd.place === 3 ? 'third' : 'second');
-      axoloSay(placementLine.text + ' ¡' + escapeHtml(sd.player.name) + '!', placementLine.file, 4000, true);
-      await waitForAxoloAudio(400);
+      await axoloSay(placementLine.text + ' ¡' + escapeHtml(sd.player.name) + '!', placementLine.file, 4000, false);
+      await waitForAxoloAudio(500);
       if(revealSlot.parentNode) revealSlot.replaceWith(stepDiv);
       UISounds.reveal();
       anime({targets:stepDiv,opacity:[0,1],translateY:['80px','0px'],duration:800,easing:'easeOutBack'});
       const scoreEl=stepDiv.querySelector('.step-score-'+sd.place);
       if(scoreEl) animatePodiumCounter(scoreEl,sd.player.score||0,1000);
-      await wait(1700);
+      await wait(1900);
     }
     await wait(400);
     document.body.classList.remove('podium-award-open');
@@ -2283,10 +2284,10 @@ function showPodium() {
       document.body.appendChild(blackout);
       anime({targets:blackout,opacity:[0,0.95],duration:600,easing:'easeInQuad'});
       await wait(400);
-      _stopCurrentAxolo();
+      await waitForAxoloAudio(200);
       const buildupLine = pickPodiumLine('buildup');
-      axoloSay(buildupLine.text, buildupLine.file, 4000, true);
-      await waitForAxoloAudio(500);
+      await axoloSay(buildupLine.text, buildupLine.file, 4000, false);
+      await waitForAxoloAudio(600);
       blackout.innerHTML='<div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;"><p id="susp-text" style="font-family:\'Paytone One\',sans-serif;font-size:28px;color:#94a3b8;letter-spacing:10px;text-transform:uppercase;opacity:0;">Y el ganador es...</p><div id="countdown-wrap" style="display:flex;gap:30px;margin-top:10px;"></div></div>';
       anime({targets:'#susp-text',opacity:[0,1],translateY:[20,0],duration:600,easing:'easeOutQuad'});
       // El narrador termina con "...es...": el suspenso empieza ya, sin 4s muertos.
@@ -2343,13 +2344,14 @@ function showPodium() {
       anime({targets:'#winner-score-display',opacity:[0,1],translateY:[20,0],duration:500,easing:'easeOutQuad',delay:600});
       const wScoreEl=document.getElementById('winner-score-display');
       if(wScoreEl) setTimeout(()=>animatePodiumCounter(wScoreEl,sorted[0].score||0,1400),700);
-      _stopCurrentAxolo();
+      await wait(700);
+      await waitForAxoloAudio(150);
       if (typeof state !== 'undefined' && state.gameMode === 'emo') {
         const p = rand(EMO_MODE_PHRASES.podiumWinner);
-        axoloSay(p.text, p.file, 4000, true);
+        await axoloSay(p.text, p.file, 4000, false);
       } else {
         const revealLine = pickPodiumLine('reveal');
-        axoloSay(revealLine.text, revealLine.file, 4000, true);
+        await axoloSay(revealLine.text, revealLine.file, 4000, false);
       }
       [800,1200,1600,2000].forEach(delay=>{
         setTimeout(()=>fireworkBurst(window.innerWidth*(0.2+Math.random()*0.6),window.innerHeight*(0.1+Math.random()*0.4)),delay);
@@ -2516,16 +2518,18 @@ function showPodium() {
     const pClimaxChoice=PODIUM_CLIMAXES[Math.floor(Math.random()*PODIUM_CLIMAXES.length)];
     let customPodiumScript='';
     if(pClimaxChoice.file==='podium_climax_0.mp3'){
-      customPodiumScript='&#161;Y as&#237; termina la noche m&#225;s &#233;pica del a&#241;o! Con '+(winner?.score||0)+' puntos, el ganador es... &#161;'+(winner?.name||'alguien misterioso')+'! &#161;El Rey del Palenque ha sido coronado! &#161;Gracias banda por esta noche de gloria, carrilla y alg&#250;n que otro tomate! &#161;Hasta la pr&#243;xima fiesta!';
+      customPodiumScript='¡Y así termina la noche más épica del año! Con '+(winner?.score||0)+' puntos, el ganador es... ¡'+(winner?.name||'alguien misterioso')+'! ¡El Rey del Palenque ha sido coronado! ¡Gracias banda por esta noche de gloria, carrilla y algún que otro tomate! ¡Hasta la próxima fiesta!';
     } else if(pClimaxChoice.file==='podium_climax_1.mp3'){
-      customPodiumScript='&#161;Qu&#233; noche, se&#241;ores! Con '+(winner?.score||0)+' puntos, &#161;'+(winner?.name||'alguien misterioso')+'! es el campe&#243;n. El palenque se cierra pero las risas se quedan. &#161;Felicidades a los ganadores y gracias a todos por aguantar la carrilla!';
+      customPodiumScript='¡Qué noche, señores! Con '+(winner?.score||0)+' puntos, ¡'+(winner?.name||'alguien misterioso')+'! es el campeón. El palenque se cierra pero las risas se quedan. ¡Felicidades a los ganadores y gracias a todos por aguantar la carrilla!';
     } else {
-      customPodiumScript='&#161;La fiesta lleg&#243; a su fin! Con '+(winner?.score||0)+' puntos, coronamos a &#161;'+(winner?.name||'alguien misterioso')+'! como el rey, abucheamos al gallo y nos divertimos como locos. &#161;Nos vemos en la pr&#243;xima ronda de R&#237;tmika! &#161;Adi&#243;s!';
+      customPodiumScript='¡La fiesta llegó a su fin! Con '+(winner?.score||0)+' puntos, coronamos a ¡'+(winner?.name||'alguien misterioso')+'! como el rey, abucheamos al gallo y nos divertimos como locos. ¡Nos vemos en la próxima ronda de Rítmika! ¡Adiós!';
     }
-    // La victoria entra ya; el cierre de la noche queda encolado detrás (antes
-    // se encolaba la primera y sonaba la segunda, saltándose una frase).
-    axoloSay(fVictoryChoice.text,fVictoryChoice.file,4000,true);
-    axoloSay(customPodiumScript,pClimaxChoice.file);
+    // Encadenar victoria -> cierre estrictamente en orden, sin cortar ni solapar voces.
+    (async () => {
+      await waitForAxoloAudio(250);
+      await axoloSay(fVictoryChoice.text, fVictoryChoice.file, 4000, false);
+      await axoloSay(customPodiumScript, pClimaxChoice.file, 4000, false);
+    })();
     ['&#127881;','&#127882;','&#127942;','&#11088;','&#128293;','&#127925;','&#128171;','&#127775;'].forEach((e,i)=>
       setTimeout(()=>floatEmoji(e),i*150)
     );

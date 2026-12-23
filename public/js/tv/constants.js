@@ -1139,8 +1139,8 @@ const EMO_VOTE_LABELS = {
 };
 
 const EMO_AWARD_CONFIG = [
-  { id: 'award_emo_cringe', title: 'Cringe Legendario', desc: 'Tuvo la mayor cantidad de votos máximos en la partida.', img: './assets/award_star_sunglasses.webp' }, // Usar assets fallback o los mismos pero con nombres de emo
-  { id: 'award_emo_lagrima', title: 'Lágrima Negra', desc: 'Recibió más sabotajes y tomates. Todos te odiaron.', img: './assets/award_tomato_king.webp' },
-  { id: 'award_emo_drama', title: 'Más Drama que Afinación', desc: 'La actitud superó por mucho al talento musical.', img: './assets/award_broken_heart.webp' },
-  { id: 'award_emo_incomprendido', title: 'El Incomprendido', desc: 'El puntaje más bajo. Nadie entendió tu visión artística.', img: './assets/award_blackout.webp' }
+  { id: 'award_emo_cringe', title: 'Cringe Legendario', desc: 'Tuvo la mayor cantidad de votos máximos en la partida.', img: './assets/award_star_sunglasses.webp' },
+  { id: 'award_emo_lagrima', title: 'Lágrima Negra', desc: 'Recibió más sabotajes y tomates. Todos te odiaron.', img: './assets/award_tomate.webp' },
+  { id: 'award_emo_drama', title: 'Más Drama que Afinación', desc: 'La actitud superó por mucho al talento musical.', img: './assets/modes/emo/award_broken_heart.webp' },
+  { id: 'award_emo_incomprendido', title: 'El Incomprendido', desc: 'El puntaje más bajo. Nadie entendió tu visión artística.', img: './assets/modes/emo/award_blackout.webp' }
 ];

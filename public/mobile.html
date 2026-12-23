@@ -1255,7 +1255,7 @@ const GENRES = [
   { id: 'cumbia',   name: 'Cumbia',    icon: '💃', color: '#22d3ee' },
   { id: 'ranchera', name: 'Ranchera',  icon: '🤠', color: '#f59e0b' },
   { id: 'balada',   name: 'Balada',    icon: '💔', color: '#e879f9' },
-  { id: 'electronica', name: 'Electrónica', icon: '🎧', color: '#38bdf8' },
+  // Electrónica oculta temporalmente (solo 3 canciones mal clasificadas en BD).
   { id: 'emo',      name: 'Emo',       icon: '<img src="/assets/icon_genre_emo.webp?v=4" alt="Emo" style="height:1.2em; display:inline;" />', color: '#dc2626' },
 ];
 
@@ -2328,6 +2328,8 @@ function buildGenreGrid() {
   grid.innerHTML = '';
   GENRES.forEach(g => {
     const artistCount = (ARTISTS_BY_GENRE[g.id] && Array.isArray(ARTISTS_BY_GENRE[g.id])) ? ARTISTS_BY_GENRE[g.id].length : 0;
+    // Ocultar géneros sin artistas disponibles en el modo actual (evita mostrar 'Emo · 0 artistas' en Clásico).
+    if (artistCount === 0) return;
 
     const btn = document.createElement('button');
     btn.className = 'genre-btn' + (me.genres.includes(g.id) ? ' selected' : '');

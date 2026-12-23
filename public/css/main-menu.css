@@ -351,8 +351,12 @@
 .mm-mode.is-locked.is-selected {
   opacity: 1;
   background: #1e293b;
-  color: var(--mm-paper);
+  color: #f8fafc;
   filter: saturate(0.8);
+}
+.mm-mode.is-locked.is-selected .mm-mode-index,
+.mm-mode.is-locked.is-selected .mm-mode-sub {
+  color: #cbd5e1;
 }
 .mm-mode.is-locked.is-selected::after {
   content: 'PRÓXIMAMENTE';
@@ -1279,9 +1283,9 @@ html.mm-reduced-motion *::after {
 }
 
 @media (max-width: 1500px) {
-  .mm-hero-content { width: min(62%, 620px); }
+  .mm-hero-content { width: min(56%, 560px); }
   .mm-hero-name { font-size: clamp(38px, 4.5vw, 64px); }
-  .mm-axolo-wrap { height: min(72%, 700px); }
+  .mm-axolo-wrap { height: min(68%, 660px); right: -1%; }
 }
 
 @media (max-width: 1280px) {
