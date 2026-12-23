@@ -655,19 +655,23 @@ const MainMenu = (function () {
     }
     return `
       <div class="mm-credits">
-        <p class="mm-modal-kicker">HECHO CON CARRILLA Y AMOR</p>
-        <h2 class="mm-modal-title" style="margin-bottom:8px;">CRÉDITOS</h2>
+        <p class="mm-modal-kicker">VISION+ KARAOKE PRESENTA</p>
+        <h2 class="mm-modal-title" style="margin-bottom:10px;">CRÉDITOS</h2>
+        <div class="mm-credits-lockup">
+          <img class="mm-vision-credit" src="./assets/logo_vision_karaoke.webp" alt="Vision+ Karaoke" />
+          <span class="mm-credits-presents">PRESENTA</span>
+        </div>
         <img src="./assets/logo_ritmika.webp" alt="Rítmika" />
         <h3>RÍTMIKA</h3>
-        <p>Un karaoke party game estilo Jackbox, con sabor a palenque, neón y carrilla mexicana. Tío Axolo pone la voz; tú pones el ridículo.</p>
+        <p>Un karaoke party game estilo Jackbox, presentado por Vision+ Karaoke, con sabor a palenque, neón y carrilla mexicana. Tío Axolo pone la voz; tú pones el ridículo.</p>
         <div class="mm-credit-tags">
+          <span>Vision+ Karaoke</span>
           <span>Node.js + Socket.io</span>
           <span>SQLite · 4,515 rolas</span>
-          <span>ComfyUI · SDXL</span>
           <span>Paytone One + Fredoka</span>
           <span>Hecho en México</span>
         </div>
-        <p style="margin-top:18px;color:#64748b;font-size:12px;letter-spacing:1px;text-transform:uppercase;">Rítmika · v1.0.1</p>
+        <p style="margin-top:18px;color:#64748b;font-size:12px;letter-spacing:1px;text-transform:uppercase;">Vision+ Karaoke presenta Rítmika</p>
       </div>
     `;
   }

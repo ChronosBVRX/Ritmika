@@ -1,7 +1,7 @@
 {
-  "name": "Rítmika Karaoke",
+  "name": "Vision+ Karaoke presenta Rítmika",
   "short_name": "Rítmika",
-  "description": "Controla tu partida de karaoke Rítmika desde tu celular.",
+  "description": "Controla tu partida de Vision+ Karaoke presenta Rítmika desde tu celular.",
   "start_url": "/join",
   "display": "standalone",
   "orientation": "portrait",

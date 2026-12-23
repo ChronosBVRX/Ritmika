@@ -149,6 +149,18 @@
   filter: drop-shadow(5px 6px 0 rgba(0, 0, 0, 0.65));
 }
 
+.mm-brand .mm-vision-lockup {
+  height: clamp(32px, 4.4vh, 48px);
+  filter: drop-shadow(0 4px 14px rgba(0, 229, 255, 0.4));
+}
+
+.mm-brand-divider {
+  width: 2px;
+  height: clamp(30px, 4.2vh, 46px);
+  background: linear-gradient(to bottom, transparent, rgba(0, 229, 255, 0.75), transparent);
+  border-radius: 2px;
+}
+
 .mm-brand-badge {
   display: inline-flex;
   align-items: center;
@@ -1085,6 +1097,25 @@
 
 .mm-credits { text-align: center; }
 .mm-credits img { height: 110px; margin: 0 auto 18px; filter: drop-shadow(5px 6px 0 #111827); }
+.mm-credits-lockup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.mm-credits-lockup .mm-vision-credit {
+  height: 46px;
+  margin: 0;
+  filter: drop-shadow(0 4px 16px rgba(0, 229, 255, 0.45));
+}
+.mm-credits-presents {
+  font-family: 'Paytone One', sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.38em;
+  color: var(--mm-yellow);
+  text-transform: uppercase;
+}
 .mm-credits h3 {
   margin: 0 0 5px;
   font-family: 'Paytone One', sans-serif;
@@ -1229,6 +1260,8 @@ html.mm-reduced-motion *::after {
 /* ── Ajustes para TV 1366×768 y pantallas bajas ───────────── */
 @media (max-height: 820px) {  .mm-topbar { flex-basis: 84px; padding-top: 10px; }
   .mm-brand img { height: 48px; }
+  .mm-brand .mm-vision-lockup { height: 30px; }
+  .mm-brand-divider { height: 28px; }
   .mm-brand-badge { padding: 5px 10px; font-size: 10px; }
   .mm-papel { height: 82px; }
   .mm-main { gap: 16px; padding-bottom: 6px; }
