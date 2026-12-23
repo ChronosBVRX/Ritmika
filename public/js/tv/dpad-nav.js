@@ -23,6 +23,7 @@
 
   function normalizeKey(event) {
     const k = event.key || '';
+    const code = event.code || '';
     const kc = event.keyCode || event.which || 0;
 
     if (k === 'ArrowUp' || k === 'Up' || kc === 38 || kc === 19) return 'ArrowUp';
@@ -36,6 +37,7 @@
     if (
       k === 'Escape' || k === 'Esc' || k === 'GoBack' || k === 'BrowserBack' ||
       k === 'XF86Back' || k === 'Back' ||
+      code === 'BrowserBack' || code === 'GoBack' ||
       kc === 27 || kc === 461 || kc === 10009 ||
       ((k === 'Backspace' || kc === 8) && !isTextInput(event.target))
     ) {
@@ -498,15 +500,18 @@
         const el = document.activeElement;
         if (el && el !== document.body && visible(el) && clickFocused(el)) {
           event.preventDefault();
+          event.stopPropagation();
         } else {
           defaultFocus(null);
           const nowFocused = document.activeElement;
           if (nowFocused && nowFocused !== document.body && clickFocused(nowFocused)) {
             event.preventDefault();
+            event.stopPropagation();
           }
         }
       } else if (isNav) {
         event.preventDefault();
+        event.stopPropagation();
         defaultFocus(null);
       }
       return;
@@ -523,9 +528,11 @@
       const el = document.activeElement;
       if (el && el !== document.body && screen.contains(el) && clickFocused(el)) {
         event.preventDefault();
+        event.stopPropagation();
       } else {
         defaultFocus(screen);
         event.preventDefault();
+        event.stopPropagation();
       }
       return;
     }

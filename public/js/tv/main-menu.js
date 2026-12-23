@@ -107,6 +107,7 @@ const MainMenu = (function () {
   let creating = false;
   let hoverTimer = null;
   let modalOpen = false;
+  let modalOpenedAt = 0;
   let modalTrigger = null;
   let musicOn = true;
   let reducedMotion = false;
@@ -597,6 +598,7 @@ const MainMenu = (function () {
     modal.classList.add('is-open');
     modal.setAttribute('aria-hidden', 'false');
     modalOpen = true;
+    modalOpenedAt = Date.now();
     const focusClose = () => {
       if (!modalOpen) return;
       const close = document.getElementById('mm-modal-close');
@@ -607,6 +609,7 @@ const MainMenu = (function () {
   }
 
   function closeModal() {
+    if (Date.now() - modalOpenedAt < 180) return;
     const modal = document.getElementById('mm-modal');
     if (!modal) return;
     modal.classList.remove('is-open');
@@ -743,7 +746,7 @@ const MainMenu = (function () {
 
   function onModalKeydown(event) {
     if (!modalOpen) return;
-    if (event.key === 'Escape') {
+    if (event.key === 'Escape' || event.key === 'GoBack' || event.key === 'BrowserBack' || event.key === 'XF86Back' || event.key === 'Back' || event.keyCode === 461 || event.keyCode === 10009) {
       event.preventDefault();
       event.stopPropagation();
       closeModal();

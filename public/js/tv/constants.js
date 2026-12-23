@@ -95,6 +95,7 @@ const boot = {
     startBtn.style.transform = 'translate(-50%, calc(-50% + 40px))';
     startBtn.style.zIndex = '9999';
     startBtn.textContent = '▶ INICIAR EL SHOW';
+    startBtn.tabIndex = 0;
     startBtn.onclick = () => {
       startBtn.remove();
       if (banner) banner.classList.remove('show');
@@ -202,7 +203,10 @@ const boot = {
     }; // Fin onclick
     
     const bootContent = document.querySelector('.boot-content');
-    if (bootContent) bootContent.appendChild(startBtn);
+    if (bootContent) {
+      bootContent.appendChild(startBtn);
+      setTimeout(() => { try { startBtn.focus({ preventScroll: true }); } catch (_) {} }, 60);
+    }
   },
   fail(n, msg) {
     const el = document.getElementById('boot-step-' + n);
@@ -214,6 +218,7 @@ const boot = {
     el.querySelector('.boot-check-text').style.color = '#ef4444';
     if (det) det.textContent = msg;
     document.getElementById('boot-retry').style.display = 'block';
+    setTimeout(() => { try { document.getElementById('boot-retry').focus({ preventScroll: true }); } catch (_) {} }, 60);
   }
 };
 boot.step(1, 'active');
