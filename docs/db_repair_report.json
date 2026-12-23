@@ -1,0 +1,3493 @@
+{
+  "generated_at": "2026-12-23T22:11:12.532373+00:00",
+  "songs_before": 4515,
+  "songs_after": 4281,
+  "dropped_duplicates": 234,
+  "artist_changes": 83,
+  "genre_changes": 1273,
+  "title_changes": 184,
+  "mode_changes": 1,
+  "genres_before": {
+    "pop": 2180,
+    "ranchera": 775,
+    "balada": 520,
+    "banda": 407,
+    "rock": 250,
+    "cumbia": 191,
+    "reggaeton": 189,
+    "electronica": 3
+  },
+  "genres_after": {
+    "balada": 1033,
+    "pop": 1013,
+    "ranchera": 778,
+    "banda": 545,
+    "rock": 340,
+    "cumbia": 325,
+    "reggaeton": 229,
+    "electronica": 18
+  },
+  "modes_after": {
+    "(empty)": 2963,
+    "ranchera": 992,
+    "nostalgia": 269,
+    "emo": 57
+  },
+  "dropped_dup_details": [
+    {
+      "dropped_id": "r2_b373a80e6ab1",
+      "kept_id": "r2_a94a3a97b30e",
+      "artist": "50 Cent",
+      "title": "Just A Lil Bit",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 15717193,
+      "kept_bytes": 6588299
+    },
+    {
+      "dropped_id": "r2_5f94795a7afc",
+      "kept_id": "r2_d1a1003c6b76",
+      "artist": "Akon",
+      "title": "Don't Matter",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 4064631,
+      "kept_bytes": 8444349
+    },
+    {
+      "dropped_id": "r2_97b1371cdcc2",
+      "kept_id": "r2_0e9efdd00068",
+      "artist": "Alejandra Guzman",
+      "title": "Mentiras Piadosas",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 13352425,
+      "kept_bytes": 4632772
+    },
+    {
+      "dropped_id": "r2_7db5cc92c4e3",
+      "kept_id": "r2_e34b00a1983a",
+      "artist": "Alejandra Guzman",
+      "title": "Para Mi",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 19204508,
+      "kept_bytes": 5940284
+    },
+    {
+      "dropped_id": "r2_b2730e32bde8",
+      "kept_id": "r2_9e64ac7b8816",
+      "artist": "Alejandro Fernandez",
+      "title": "Contigo aprendi",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 9169899,
+      "kept_bytes": 10544520
+    },
+    {
+      "dropped_id": "r2_cbb78a61d8cc",
+      "kept_id": "r2_a8baeab066ff",
+      "artist": "Alejandro Fernandez",
+      "title": "Loco",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 4338333,
+      "kept_bytes": 7719642
+    },
+    {
+      "dropped_id": "r2_f571179dd6f8",
+      "kept_id": "r2_db379c601ebe",
+      "artist": "Alejandro Fernandez",
+      "title": "Matalas",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 3947528,
+      "kept_bytes": 13087369
+    },
+    {
+      "dropped_id": "r2_abee28cc5ed6",
+      "kept_id": "r2_1b805dfb66b8",
+      "artist": "Alejandro Fernandez",
+      "title": "Me Hace Tanto Bien",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 4161139,
+      "kept_bytes": 12373402
+    },
+    {
+      "dropped_id": "r2_292f6866df4e",
+      "kept_id": "r2_61452d93db16",
+      "artist": "Alejandro Fernandez",
+      "title": "NO",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 4911620,
+      "kept_bytes": 7671011
+    },
+    {
+      "dropped_id": "r2_abd076dd8ce8",
+      "kept_id": "r2_aebd1a032c21",
+      "artist": "Alejandro Fernandez",
+      "title": "No lo beses",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 5419422,
+      "kept_bytes": 8641962
+    },
+    {
+      "dropped_id": "r2_7fbe273dda08",
+      "kept_id": "r2_be2bdecba9ec",
+      "artist": "Alejandro Fernandez",
+      "title": "Nube Viajera",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 8564473,
+      "kept_bytes": 17769264
+    },
+    {
+      "dropped_id": "r2_601f5cbbb872",
+      "kept_id": "r2_be2bdecba9ec",
+      "artist": "Alejandro Fernandez",
+      "title": "Nube Viajera",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 5801935,
+      "kept_bytes": 17769264
+    },
+    {
+      "dropped_id": "r2_5c7c0ea905b8",
+      "kept_id": "r2_d4d9fee068a5",
+      "artist": "Alejandro Fernandez",
+      "title": "Si he sabido amor",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 5627326,
+      "kept_bytes": 16794071
+    },
+    {
+      "dropped_id": "r2_d333307c77a2",
+      "kept_id": "r2_19ac0fc71426",
+      "artist": "Alejandro Fernandez",
+      "title": "Te Voy A Perder",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 4617155,
+      "kept_bytes": 14673652
+    },
+    {
+      "dropped_id": "r2_a52910eacc6d",
+      "kept_id": "r2_54c72179ab03",
+      "artist": "Alejandro Fernandez",
+      "title": "Yo Nacì Para Amarte",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 11592049,
+      "kept_bytes": 13471791
+    },
+    {
+      "dropped_id": "r2_7e4578cdc908",
+      "kept_id": "r2_f7943272b222",
+      "artist": "Alejandro Sanz",
+      "title": "Corazon Partio",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 18285751,
+      "kept_bytes": 29532391
+    },
+    {
+      "dropped_id": "r2_164bd63b8019",
+      "kept_id": "r2_0152baf6f97c",
+      "artist": "Alejandro Sanz",
+      "title": "Mi Soledad Y Yo",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 15939851,
+      "kept_bytes": 5800706
+    },
+    {
+      "dropped_id": "r2_686c9c425ec1",
+      "kept_id": "r2_4facb46192e7",
+      "artist": "Alejandro Sanz",
+      "title": "Pisando Fuerte",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 16941497,
+      "kept_bytes": 5756715
+    },
+    {
+      "dropped_id": "r2_9b62aef91fc2",
+      "kept_id": "r2_9e7e411c10ac",
+      "artist": "Alejandro Sanz",
+      "title": "SI TU ME MIRAS",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 9764404,
+      "kept_bytes": 13384274
+    },
+    {
+      "dropped_id": "r2_d93b3f5d0863",
+      "kept_id": "r2_eb6ab21edebc",
+      "artist": "Ana Gabriel",
+      "title": "luna",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 9655969,
+      "kept_bytes": 12904721
+    },
+    {
+      "dropped_id": "r2_3c2cf313adef",
+      "kept_id": "r2_b0c858a717ba",
+      "artist": "Antonio Aguilar",
+      "title": "El Hijo desobediente",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 10352547,
+      "kept_bytes": 12808863
+    },
+    {
+      "dropped_id": "r2_cb62a2b19dc7",
+      "kept_id": "r2_dfc0f4edeb9d",
+      "artist": "Antonio Aguilar",
+      "title": "Ya viene amaneciendo",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 8571575,
+      "kept_bytes": 10538611
+    },
+    {
+      "dropped_id": "r2_100ae522e6d8",
+      "kept_id": "r2_2984bfbd4284",
+      "artist": "Armando Manzanero",
+      "title": "Somos Novios",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 14919128,
+      "kept_bytes": 4135362
+    },
+    {
+      "dropped_id": "r2_739e20ab6c83",
+      "kept_id": "r2_ebce9fe42362",
+      "artist": "Banda El Recodo",
+      "title": "Acabame De Matar",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 16056469,
+      "kept_bytes": 7366970
+    },
+    {
+      "dropped_id": "r2_551ed9e41399",
+      "kept_id": "r2_be9c69b6ba29",
+      "artist": "Banda El Recodo",
+      "title": "Pena Tras Pena",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 10424384,
+      "kept_bytes": 5561485
+    },
+    {
+      "dropped_id": "r2_d1a5d81c5d17",
+      "kept_id": "r2_cadc3a2a5155",
+      "artist": "Belinda",
+      "title": "Bella Traicion",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 13488325,
+      "kept_bytes": 22803469
+    },
+    {
+      "dropped_id": "r2_18195922c22c",
+      "kept_id": "r2_9f8fb60486b9",
+      "artist": "Belinda",
+      "title": "Luz Sin Gravedad",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 14433841,
+      "kept_bytes": 4930985
+    },
+    {
+      "dropped_id": "r2_14536a64aabe",
+      "kept_id": "r2_38fb44d67e65",
+      "artist": "Camila",
+      "title": "Perdón",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 9767383,
+      "kept_bytes": 20456248
+    },
+    {
+      "dropped_id": "r2_9f39922e7dbf",
+      "kept_id": "r2_619c2b24e36f",
+      "artist": "Carlos Vives",
+      "title": "Fruta Fresca",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 17490451,
+      "kept_bytes": 4693228
+    },
+    {
+      "dropped_id": "r2_86abc104aad2",
+      "kept_id": "r2_26a3be03dfd0",
+      "artist": "Carlos Vives",
+      "title": "Voy A Olvidarme De Mi",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 14268096,
+      "kept_bytes": 4373689
+    },
+    {
+      "dropped_id": "r2_396e8c8e11a8",
+      "kept_id": "r2_17db816dbdb7",
+      "artist": "Christina Aguilera",
+      "title": "Contigo en la distancia",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 10197412,
+      "kept_bytes": 15798547
+    },
+    {
+      "dropped_id": "r2_b1ad4e081eab",
+      "kept_id": "r2_05cc64b51cce",
+      "artist": "Christina Aguilera",
+      "title": "Pero Me Acuerdo De Ti",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 19282583,
+      "kept_bytes": 5673519
+    },
+    {
+      "dropped_id": "r2_119013fa9de5",
+      "kept_id": "r2_d7718781f67d",
+      "artist": "Christina Aguilera",
+      "title": "Por Siempre tu",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 8610020,
+      "kept_bytes": 13240558
+    },
+    {
+      "dropped_id": "r2_9e7c34e8e2b5",
+      "kept_id": "r2_684f8e9501dd",
+      "artist": "Conjunto Primavera",
+      "title": "Actos De Un Tonto",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 16170804,
+      "kept_bytes": 6721027
+    },
+    {
+      "dropped_id": "r2_51fd78dbaf7d",
+      "kept_id": "r2_2643bbc8bed0",
+      "artist": "Conjunto Primavera",
+      "title": "Ave Cautiva",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 16661782,
+      "kept_bytes": 7860465
+    },
+    {
+      "dropped_id": "r2_45d280773775",
+      "kept_id": "r2_23989ff71528",
+      "artist": "Conjunto Primavera",
+      "title": "Necesito Decirte",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 8409952,
+      "kept_bytes": 8276060
+    },
+    {
+      "dropped_id": "r2_35353338f87d",
+      "kept_id": "r2_ae9ade20b384",
+      "artist": "Cristian Castro",
+      "title": "Por Amarte Asi",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 11410807,
+      "kept_bytes": 12138886
+    },
+    {
+      "dropped_id": "r2_d3601c7af6a6",
+      "kept_id": "r2_83c39efe3aef",
+      "artist": "Daddy Yankee",
+      "title": "La nueva y la ex",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 8434583,
+      "kept_bytes": 15343183
+    },
+    {
+      "dropped_id": "r2_b783536a4510",
+      "kept_id": "r2_fce79c343175",
+      "artist": "Daddy Yankee",
+      "title": "Limbo",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 17487982,
+      "kept_bytes": 20688248
+    },
+    {
+      "dropped_id": "r2_0088ce5840be",
+      "kept_id": "r2_8730121fca33",
+      "artist": "Daddy Yankee",
+      "title": "salud y vida",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 14778809,
+      "kept_bytes": 18069011
+    },
+    {
+      "dropped_id": "r2_cc790f2bfa82",
+      "kept_id": "r2_b276b04ba31c",
+      "artist": "Don Omar",
+      "title": "Salio El Sol",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 17173673,
+      "kept_bytes": 19285491
+    },
+    {
+      "dropped_id": "r2_4bedfb5a36c3",
+      "kept_id": "r2_791d05d784dd",
+      "artist": "El Tri",
+      "title": "A.D.O",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 11118268,
+      "kept_bytes": 6087517
+    },
+    {
+      "dropped_id": "r2_d75d98df0dbd",
+      "kept_id": "r2_cd9450962323",
+      "artist": "El Trono de Mexico",
+      "title": "Te ves al",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 4480024,
+      "kept_bytes": 5035196
+    },
+    {
+      "dropped_id": "r2_3167bcdeb64f",
+      "kept_id": "r2_d355452a2f13",
+      "artist": "Elvis Crespo",
+      "title": "Nuestra canción",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": null,
+      "kept_bytes": 8901189
+    },
+    {
+      "dropped_id": "r2_7945a057d79d",
+      "kept_id": "r2_a1c5bc131036",
+      "artist": "Elvis Crespo",
+      "title": "Pintame",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": null,
+      "kept_bytes": null
+    },
+    {
+      "dropped_id": "r2_3dd5031e0195",
+      "kept_id": "r2_4553ed944384",
+      "artist": "Emmanuel",
+      "title": "Bella Señora",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 13653741,
+      "kept_bytes": 23376431
+    },
+    {
+      "dropped_id": "r2_636829f57cf9",
+      "kept_id": "r2_15a582a4f8dc",
+      "artist": "Emmanuel",
+      "title": "Este Terco Corazon",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 17663121,
+      "kept_bytes": 7747445
+    },
+    {
+      "dropped_id": "r2_a1f6551fd8a3",
+      "kept_id": "r2_a8a49521e7de",
+      "artist": "Enrique Iglesias",
+      "title": "Alguien soy yo",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 10739937,
+      "kept_bytes": 14034078
+    },
+    {
+      "dropped_id": "r2_ec365c2e3331",
+      "kept_id": "r2_efd9a019ff21",
+      "artist": "Enrique Iglesias",
+      "title": "Por Amarte",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 19138649,
+      "kept_bytes": 5133501
+    },
+    {
+      "dropped_id": "r2_0282281e07b4",
+      "kept_id": "r2_781a2f32f6f5",
+      "artist": "Eros Ramazzotti",
+      "title": "Por Ti Me Casare",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 12875664,
+      "kept_bytes": 5350064
+    },
+    {
+      "dropped_id": "r2_66402c51d580",
+      "kept_id": "r2_ae7b91510454",
+      "artist": "Espinoza Paz",
+      "title": "Al Diablo Lo Nuestro",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 13804313,
+      "kept_bytes": 4907709
+    },
+    {
+      "dropped_id": "r2_4cb9962d448e",
+      "kept_id": "r2_77349d10f487",
+      "artist": "Franco De Vita",
+      "title": "Solo Importas Tu",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 12603403,
+      "kept_bytes": 20079064
+    },
+    {
+      "dropped_id": "r2_c58ae18369e0",
+      "kept_id": "r2_065e004e7511",
+      "artist": "Gloria Trevi",
+      "title": "CINCO MINUTOS",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 3278190,
+      "kept_bytes": 13052037
+    },
+    {
+      "dropped_id": "r2_fc697ad4714f",
+      "kept_id": "r2_d2991f7c78ca",
+      "artist": "Gloria Trevi",
+      "title": "Con Los Ojos Cerrados",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": null,
+      "kept_bytes": 10380417
+    },
+    {
+      "dropped_id": "r2_8a48dd2fa02b",
+      "kept_id": "r2_7af90fd16750",
+      "artist": "Gloria Trevi",
+      "title": "El Recuento De Los Daños",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 8901652,
+      "kept_bytes": 14571303
+    },
+    {
+      "dropped_id": "r2_f33a4a949952",
+      "kept_id": "r2_00cd69df3ce4",
+      "artist": "Gloria Trevi",
+      "title": "LO QUE UNA CHICA POR AMOR ES CAPAZ",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 5372638,
+      "kept_bytes": 14891598
+    },
+    {
+      "dropped_id": "r2_0045cc0d0ead",
+      "kept_id": "r2_3d5301d19115",
+      "artist": "Gloria Trevi",
+      "title": "Me Rio De Ti",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 4747132,
+      "kept_bytes": 12403608
+    },
+    {
+      "dropped_id": "r2_a3e422257111",
+      "kept_id": "r2_9fc51bd68367",
+      "artist": "Gloria Trevi",
+      "title": "Pelo Suelto",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 9412357,
+      "kept_bytes": 5992252
+    },
+    {
+      "dropped_id": "r2_49463bfda252",
+      "kept_id": "r2_9f74e725a318",
+      "artist": "Gloria Trevi",
+      "title": "vestida de azucar",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 6025756,
+      "kept_bytes": 29563990
+    },
+    {
+      "dropped_id": "r2_b02ab2f1c943",
+      "kept_id": "r2_7f41ec9c0076",
+      "artist": "Horoscopos de Durango",
+      "title": "si la quieres",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 5407812,
+      "kept_bytes": 5449889
+    },
+    {
+      "dropped_id": "r2_ca375b9dbb21",
+      "kept_id": "r2_37c80ea320b1",
+      "artist": "Jenni Rivera",
+      "title": "CUANDO ABRAS LOS OJOS",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 9164435,
+      "kept_bytes": 18436767
+    },
+    {
+      "dropped_id": "r2_d52ac9fce40d",
+      "kept_id": "r2_04c04deef035",
+      "artist": "Jenni Rivera",
+      "title": "Resulta (Ver. Banda)",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 6554190,
+      "kept_bytes": 9404608
+    },
+    {
+      "dropped_id": "r2_e9750601a7a4",
+      "kept_id": "r2_866ba976f613",
+      "artist": "Jenni Rivera",
+      "title": "LA GRAN SEÑORA",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 4982873,
+      "kept_bytes": 5978896
+    },
+    {
+      "dropped_id": "r2_d3d7957319e6",
+      "kept_id": "r2_faf7790e1496",
+      "artist": "Jenni Rivera",
+      "title": "Paloma negra",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 4703583,
+      "kept_bytes": 9475280
+    },
+    {
+      "dropped_id": "r2_c03107df34e8",
+      "kept_id": "r2_076abbe0597d",
+      "artist": "Jenni Rivera",
+      "title": "Querida Socia",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 3472311,
+      "kept_bytes": 11648089
+    },
+    {
+      "dropped_id": "r2_1428ad89e318",
+      "kept_id": "r2_0a8f9db91c9a",
+      "artist": "Jenni Rivera",
+      "title": "De Contrabando",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 11495219,
+      "kept_bytes": 11879004
+    },
+    {
+      "dropped_id": "r2_5250c5765ceb",
+      "kept_id": "r2_0a8f9db91c9a",
+      "artist": "Jenni Rivera",
+      "title": "de contrabando",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 4263064,
+      "kept_bytes": 11879004
+    },
+    {
+      "dropped_id": "r2_000eaad13e33",
+      "kept_id": "r2_f01d0103ff38",
+      "artist": "Joan Sebastian",
+      "title": "diseñame",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 2816906,
+      "kept_bytes": 7544358
+    },
+    {
+      "dropped_id": "r2_de0710ebb8ab",
+      "kept_id": "r2_4caeb0426ea7",
+      "artist": "Jose Maria Napoleon",
+      "title": "Vive",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 3085514,
+      "kept_bytes": 7897426
+    },
+    {
+      "dropped_id": "r2_3606d461cf21",
+      "kept_id": "r2_563bdb6a50fb",
+      "artist": "Juan Gabriel",
+      "title": "Se Me Olvido Otra Vez",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 3732984,
+      "kept_bytes": 4206823
+    },
+    {
+      "dropped_id": "r2_42f156195f74",
+      "kept_id": "r2_dedd3c024296",
+      "artist": "Juanes",
+      "title": "La Camisa Negra",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": null,
+      "kept_bytes": null
+    },
+    {
+      "dropped_id": "r2_3f1341a90c63",
+      "kept_id": "r2_ddf24b4d53aa",
+      "artist": "Juanes",
+      "title": "Volverte A Ver",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 19833879,
+      "kept_bytes": 6498432
+    },
+    {
+      "dropped_id": "r2_ac389ca64624",
+      "kept_id": "r2_f00854698179",
+      "artist": "Juanes",
+      "title": "Para Tu Amor",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 15483153,
+      "kept_bytes": 8352750
+    },
+    {
+      "dropped_id": "r2_ad3c38f2cfff",
+      "kept_id": "r2_5e6b42fa8c2e",
+      "artist": "Julio Iglesias",
+      "title": "Abrazame",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 13531161,
+      "kept_bytes": 5578037
+    },
+    {
+      "dropped_id": "r2_42c48c671b16",
+      "kept_id": "r2_b4e713c8823a",
+      "artist": "Julio Jaramillo",
+      "title": "Te odio y te quiero",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3088665,
+      "kept_bytes": 17388572
+    },
+    {
+      "dropped_id": "r2_efdf18f5fc75",
+      "kept_id": "r2_dd633035c6e9",
+      "artist": "Katy Perry",
+      "title": "Firework",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 6580682,
+      "kept_bytes": 7387624
+    },
+    {
+      "dropped_id": "r2_8f932e42878a",
+      "kept_id": "r2_e2d1d0700dad",
+      "artist": "La Oreja de Van Gogh",
+      "title": "Deseos De Cosas Imposibles",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 13511994,
+      "kept_bytes": 20012809
+    },
+    {
+      "dropped_id": "r2_cf73b3afbe38",
+      "kept_id": "r2_9b416ecf1ae5",
+      "artist": "La Oreja de Van Gogh",
+      "title": "El Ultimo Vals",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 9363642,
+      "kept_bytes": 12683077
+    },
+    {
+      "dropped_id": "r2_a26a75ff9c8d",
+      "kept_id": "r2_50503d3d4d0d",
+      "artist": "La Oreja de Van Gogh",
+      "title": "Rosas",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 15675077,
+      "kept_bytes": 21459608
+    },
+    {
+      "dropped_id": "r2_f27da0e5416b",
+      "kept_id": "r2_9348e01ad3b4",
+      "artist": "La Quinta Estacion",
+      "title": "El sol no regresa",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 9599305,
+      "kept_bytes": 9618142
+    },
+    {
+      "dropped_id": "r2_7ae383f9469e",
+      "kept_id": "r2_9f190ce847d5",
+      "artist": "La Quinta Estacion",
+      "title": "QUE TE QUERIA",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 5355086,
+      "kept_bytes": 8145985
+    },
+    {
+      "dropped_id": "r2_45c5502e399c",
+      "kept_id": "r2_22429579b3b2",
+      "artist": "Leo Dan",
+      "title": "Como te extraño",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 7471751,
+      "kept_bytes": 8019503
+    },
+    {
+      "dropped_id": "r2_ae707b2eeb1e",
+      "kept_id": "r2_c626c2831f24",
+      "artist": "Leo Dan",
+      "title": "Fanny",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 10707015,
+      "kept_bytes": 7366974
+    },
+    {
+      "dropped_id": "r2_0d080aee13a4",
+      "kept_id": "r2_6d6fc42ca4f1",
+      "artist": "Los Panchos",
+      "title": "no me quieras tanto",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3445666,
+      "kept_bytes": 15889619
+    },
+    {
+      "dropped_id": "r2_7dda703ea335",
+      "kept_id": "r2_1550af5db8f9",
+      "artist": "Los Panchos",
+      "title": "rayito de luna",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2332699,
+      "kept_bytes": 13249113
+    },
+    {
+      "dropped_id": "r2_c7f1ac35110e",
+      "kept_id": "r2_59fed792ead7",
+      "artist": "Los Tigres del Norte",
+      "title": "directo al corazon",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": null,
+      "kept_bytes": null
+    },
+    {
+      "dropped_id": "r2_48ef175cd163",
+      "kept_id": "r2_c0ad5a5a768c",
+      "artist": "Luis Fonsi",
+      "title": "Corazon En La Maleta",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 17063937,
+      "kept_bytes": 18204364
+    },
+    {
+      "dropped_id": "r2_ea8325ae06e5",
+      "kept_id": "r2_c41b871ed3e3",
+      "artist": "Lupillo Rivera",
+      "title": "La Misma",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 5864806,
+      "kept_bytes": 12097518
+    },
+    {
+      "dropped_id": "r2_6d5a7098d5f2",
+      "kept_id": "r2_72747070497d",
+      "artist": "Lupillo Rivera",
+      "title": "SUFRIENDO A SOLAS",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 6694319,
+      "kept_bytes": 12390374
+    },
+    {
+      "dropped_id": "r2_96e8ef909bfc",
+      "kept_id": "r2_a5f48c9dd248",
+      "artist": "Mana",
+      "title": "Clavado En Un Bar",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 10469762,
+      "kept_bytes": 13906995
+    },
+    {
+      "dropped_id": "r2_559248460ba9",
+      "kept_id": "r2_9c5d941d7dc1",
+      "artist": "Mana",
+      "title": "De Pies A Cabeza",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 13374440,
+      "kept_bytes": 14110367
+    },
+    {
+      "dropped_id": "r2_6b9d3c3879e6",
+      "kept_id": "r2_c350f58ff116",
+      "artist": "Mana",
+      "title": "ERES MI RELIGION",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 14398764,
+      "kept_bytes": 22183614
+    },
+    {
+      "dropped_id": "r2_c8f6caaf0b37",
+      "kept_id": "r2_d03c9eff9a51",
+      "artist": "Mana",
+      "title": "En El Muelle De San Blas",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 12849643,
+      "kept_bytes": 26203553
+    },
+    {
+      "dropped_id": "r2_99f46c217e8c",
+      "kept_id": "r2_ea7175950e2f",
+      "artist": "Mana",
+      "title": "Labios Compartidos",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 15601522,
+      "kept_bytes": 6919876
+    },
+    {
+      "dropped_id": "r2_15d60a52430c",
+      "kept_id": "r2_e6e0faf73e94",
+      "artist": "Mana",
+      "title": "Me Vale",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 16914517,
+      "kept_bytes": 18042094
+    },
+    {
+      "dropped_id": "r2_35da431396af",
+      "kept_id": "r2_b831b15c604d",
+      "artist": "Mana",
+      "title": "Te Llore Un Rio",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 20108697,
+      "kept_bytes": 7216276
+    },
+    {
+      "dropped_id": "r2_363cb2fbbfd8",
+      "kept_id": "r2_4103f5c8fbd7",
+      "artist": "Mana",
+      "title": "Te Solte La Rienda",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 12159240,
+      "kept_bytes": 5319139
+    },
+    {
+      "dropped_id": "r2_9ba4e7d66e23",
+      "kept_id": "r2_59e0260d191b",
+      "artist": "Mana",
+      "title": "Vivir Sin Aire",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": null,
+      "kept_bytes": 20488975
+    },
+    {
+      "dropped_id": "r2_c85f8f61c797",
+      "kept_id": "r2_a9d29d4a7d2a",
+      "artist": "Mijares",
+      "title": "Para Amarnos Mas",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 14415368,
+      "kept_bytes": 4194490
+    },
+    {
+      "dropped_id": "r2_f4c5f3e9d944",
+      "kept_id": "r2_f5783c8cbbc4",
+      "artist": "Marc Anthony",
+      "title": "Ahora Quien",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 18446700,
+      "kept_bytes": 6989178
+    },
+    {
+      "dropped_id": "r2_68c137a032b9",
+      "kept_id": "r2_f5783c8cbbc4",
+      "artist": "Marc Anthony",
+      "title": "AHORA QUIEN",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 13288648,
+      "kept_bytes": 6989178
+    },
+    {
+      "dropped_id": "r2_8bb4c2cc3337",
+      "kept_id": "r2_60274d55f0c4",
+      "artist": "Marc Anthony",
+      "title": "FLOR PALIDA",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 13571851,
+      "kept_bytes": 14097777
+    },
+    {
+      "dropped_id": "r2_0c547459a83c",
+      "kept_id": "r2_a9f7d318a032",
+      "artist": "Marc Anthony",
+      "title": "Volando Entre Tus Brazos",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 23957992,
+      "kept_bytes": 6825200
+    },
+    {
+      "dropped_id": "r2_dd15cd578678",
+      "kept_id": "r2_d27335b379d5",
+      "artist": "Miguel Bose",
+      "title": "Si tu no vuelves",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 10760212,
+      "kept_bytes": 7186665
+    },
+    {
+      "dropped_id": "r2_a8b0f8573773",
+      "kept_id": "r2_6d951c6870d8",
+      "artist": "Miguel Bose",
+      "title": "Morir De Amor",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 18247544,
+      "kept_bytes": 6624517
+    },
+    {
+      "dropped_id": "r2_2677b6d83895",
+      "kept_id": "r2_960bd5170d58",
+      "artist": "Miguel Bose",
+      "title": "Te Amare",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 8402167,
+      "kept_bytes": 4564889
+    },
+    {
+      "dropped_id": "r2_7ec7b4d2a4a6",
+      "kept_id": "r2_26fe4b9b73c2",
+      "artist": "Mijares",
+      "title": "no hace falta",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 4742995,
+      "kept_bytes": 7341385
+    },
+    {
+      "dropped_id": "r2_de7c26ab020b",
+      "kept_id": "r2_2a7a318571c0",
+      "artist": "Myriam Hernandez",
+      "title": "El Hombre Que Yo Amo",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 13051777,
+      "kept_bytes": 3116427
+    },
+    {
+      "dropped_id": "r2_06de601e1aa3",
+      "kept_id": "r2_54e618d9eea6",
+      "artist": "Mocedades",
+      "title": "DESDE QUE TU TE HAS IDO",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2816727,
+      "kept_bytes": 15909522
+    },
+    {
+      "dropped_id": "r2_0ec484fb4192",
+      "kept_id": "r2_5e1fe9453c9c",
+      "artist": "Mocedades",
+      "title": "Eres Tu",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 5936969,
+      "kept_bytes": 15688827
+    },
+    {
+      "dropped_id": "r2_5af6bd0296ae",
+      "kept_id": "r2_870154a003b9",
+      "artist": "Mocedades",
+      "title": "Quien Te Cantara",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 4400202,
+      "kept_bytes": 13584712
+    },
+    {
+      "dropped_id": "r2_e13b1a25cf2a",
+      "kept_id": "r2_f27ec6fcf616",
+      "artist": "Mocedades",
+      "title": "SECRETARIA",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3105557,
+      "kept_bytes": 16311473
+    },
+    {
+      "dropped_id": "r2_22909702af41",
+      "kept_id": "r2_d79b279bc6e8",
+      "artist": "Nelly Furtado",
+      "title": "I'm Like a Bird",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 5287392,
+      "kept_bytes": null
+    },
+    {
+      "dropped_id": "r2_3c22be673175",
+      "kept_id": "r2_9d6015e5c8ba",
+      "artist": "Nicky Jam",
+      "title": "Voy a Beber",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 4422836,
+      "kept_bytes": 21839832
+    },
+    {
+      "dropped_id": "r2_3e17c70c28ce",
+      "kept_id": "r2_7dcb768174ac",
+      "artist": "Nikki Clan",
+      "title": "No me digas que no",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 5149658,
+      "kept_bytes": 18653000
+    },
+    {
+      "dropped_id": "r2_113c43210407",
+      "kept_id": "r2_3270c37bea7a",
+      "artist": "OV7",
+      "title": "Enloqueceme",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3617854,
+      "kept_bytes": 16492630
+    },
+    {
+      "dropped_id": "r2_b15362ff0fd7",
+      "kept_id": "r2_191ab45bb124",
+      "artist": "OV7",
+      "title": "Te Quiero Tanto, Tanto (Primera Fila)",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 4371763,
+      "kept_bytes": 8123661
+    },
+    {
+      "dropped_id": "r2_aa346cf1c109",
+      "kept_id": "r2_c40f99839f0c",
+      "artist": "Olga Tañon",
+      "title": "Bandolero",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 7525412,
+      "kept_bytes": 16749779
+    },
+    {
+      "dropped_id": "r2_74f53f8096b9",
+      "kept_id": "r2_c1135dae8845",
+      "artist": "Olga Tañon",
+      "title": "Basta Ya",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 7551667,
+      "kept_bytes": 9518976
+    },
+    {
+      "dropped_id": "r2_c0210d1953c3",
+      "kept_id": "r2_a187ed877898",
+      "artist": "Olga Tañon",
+      "title": "como olvidar",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 7943164,
+      "kept_bytes": 16317985
+    },
+    {
+      "dropped_id": "r2_c30c7851c86e",
+      "kept_id": "r2_97915e04cdf3",
+      "artist": "Olga Tañon",
+      "title": "el frio de tu adios",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3452380,
+      "kept_bytes": 13839958
+    },
+    {
+      "dropped_id": "r2_ec92b6320cba",
+      "kept_id": "r2_19ed0138b7c9",
+      "artist": "Olga Tañon",
+      "title": "Es Mentiroso",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 4233000,
+      "kept_bytes": 9935649
+    },
+    {
+      "dropped_id": "r2_b5057121f64f",
+      "kept_id": "r2_bf3bf5bbf7e5",
+      "artist": "Olga Tañon",
+      "title": "Flaca o gordita",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 4294962,
+      "kept_bytes": 12598062
+    },
+    {
+      "dropped_id": "r2_93d9c0de6bef",
+      "kept_id": "r2_1ef76ce989df",
+      "artist": "Olga Tañon",
+      "title": "Presencie tu amor",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 6454495,
+      "kept_bytes": null
+    },
+    {
+      "dropped_id": "r2_1d698c55ffa4",
+      "kept_id": "r2_76f7226f6f35",
+      "artist": "One Direction",
+      "title": "What Makes You Beautiful",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/3gpp",
+      "dropped_bytes": 3378573,
+      "kept_bytes": 4804434
+    },
+    {
+      "dropped_id": "r2_2b4ab30bb25c",
+      "kept_id": "r2_84e3565d8b7e",
+      "artist": "Paquita La Del Barrio",
+      "title": "Cheque en Blanco",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2633276,
+      "kept_bytes": 10082913
+    },
+    {
+      "dropped_id": "r2_63cb4fba28d4",
+      "kept_id": "r2_bdb63459f157",
+      "artist": "Paquita La Del Barrio",
+      "title": "Me Saludas a la Tuya",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2938299,
+      "kept_bytes": 9335707
+    },
+    {
+      "dropped_id": "r2_6e9833979c36",
+      "kept_id": "r2_4ea2011e00ca",
+      "artist": "Paquita La Del Barrio",
+      "title": "Rata de Dos Patas",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 4409419,
+      "kept_bytes": 8864009
+    },
+    {
+      "dropped_id": "r2_e1a76d5b4bd6",
+      "kept_id": "r2_e94b23eedb5d",
+      "artist": "Paulina Rubio",
+      "title": "EL ULTIMO ADIOS",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3565133,
+      "kept_bytes": 9868632
+    },
+    {
+      "dropped_id": "r2_01cfac26feb4",
+      "kept_id": "r2_c4f29daa2b21",
+      "artist": "Paulina Rubio",
+      "title": "Lo hare por ti",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 4447616,
+      "kept_bytes": 15282718
+    },
+    {
+      "dropped_id": "r2_52b7e0783de9",
+      "kept_id": "r2_df512d741880",
+      "artist": "Paulina Rubio",
+      "title": "Ni Rosas Ni Juguetes",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": null,
+      "kept_bytes": null
+    },
+    {
+      "dropped_id": "r2_5ff84a2cdae8",
+      "kept_id": "r2_dc9a70ff4cb2",
+      "artist": "Paulina Rubio",
+      "title": "y yo sigo aqui",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 7484776,
+      "kept_bytes": 14384650
+    },
+    {
+      "dropped_id": "r2_30f36bc053f4",
+      "kept_id": "r2_b9bea20daef3",
+      "artist": "Pedro Fernandez",
+      "title": "Besame Morenita",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2338513,
+      "kept_bytes": 11109013
+    },
+    {
+      "dropped_id": "r2_93024b3fafc6",
+      "kept_id": "r2_dc81398b701b",
+      "artist": "Pedro Fernandez",
+      "title": "Enamorada",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2670965,
+      "kept_bytes": 14269570
+    },
+    {
+      "dropped_id": "r2_a0d0c9b2c8d4",
+      "kept_id": "r2_ebb74dfff420",
+      "artist": "Pepe Aguilar",
+      "title": "Directo Al Corazon",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2762226,
+      "kept_bytes": 11842643
+    },
+    {
+      "dropped_id": "r2_67b1242b3e0a",
+      "kept_id": "r2_b08b9fa9e3de",
+      "artist": "Pepe Aguilar",
+      "title": "Me vas a extrañar",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2687912,
+      "kept_bytes": 12538699
+    },
+    {
+      "dropped_id": "r2_abc6417e7fdd",
+      "kept_id": "r2_bc902b183d0c",
+      "artist": "Pepe Aguilar",
+      "title": "Miedo",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3939864,
+      "kept_bytes": 19098828
+    },
+    {
+      "dropped_id": "r2_c0d099c9cf47",
+      "kept_id": "r2_d9d18db99c75",
+      "artist": "Pepe Aguilar",
+      "title": "Perdoname",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2270321,
+      "kept_bytes": 12347820
+    },
+    {
+      "dropped_id": "r2_a9b785eaa754",
+      "kept_id": "r2_fc047d407303",
+      "artist": "Pepe Aguilar",
+      "title": "Por una mujer bonita",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2240024,
+      "kept_bytes": 15764452
+    },
+    {
+      "dropped_id": "r2_b2165482a2a0",
+      "kept_id": "r2_6840ea6afd0e",
+      "artist": "Phil Collins",
+      "title": "Against All Odds",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/3gpp",
+      "dropped_bytes": 4184519,
+      "kept_bytes": 5995987
+    },
+    {
+      "dropped_id": "r2_5c89396ec013",
+      "kept_id": "r2_52409db47d9f",
+      "artist": "Pimpinela",
+      "title": "A esa",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2438224,
+      "kept_bytes": null
+    },
+    {
+      "dropped_id": "r2_b84354004b73",
+      "kept_id": "r2_5ede0fa33c59",
+      "artist": "Pimpinela",
+      "title": "Olvídame y Pega la Vuelta",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 8068846,
+      "kept_bytes": 8631006
+    },
+    {
+      "dropped_id": "r2_48d2c301b822",
+      "kept_id": "r2_dae5f19aefd3",
+      "artist": "Pitbull",
+      "title": "Ke$ha Timber",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/3gpp",
+      "dropped_bytes": 2816738,
+      "kept_bytes": 3405778
+    },
+    {
+      "dropped_id": "r2_7ada463fc487",
+      "kept_id": "r2_80cd56b922ce",
+      "artist": "Prince Royce",
+      "title": "Darte Un Beso",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3584388,
+      "kept_bytes": 12527707
+    },
+    {
+      "dropped_id": "r2_bcdd858be4ad",
+      "kept_id": "r2_2cde34c13192",
+      "artist": "Prince Royce",
+      "title": "Las cosas pequeñas",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 6447465,
+      "kept_bytes": 16514894
+    },
+    {
+      "dropped_id": "r2_62396c772487",
+      "kept_id": "r2_c4c7f042b1df",
+      "artist": "RBD",
+      "title": "Este Corazon",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2520873,
+      "kept_bytes": 22871748
+    },
+    {
+      "dropped_id": "r2_50b907a021e3",
+      "kept_id": "r2_61cc5d74d16a",
+      "artist": "RBD",
+      "title": "Solo Quedate En Silencio",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3483141,
+      "kept_bytes": 20408584
+    },
+    {
+      "dropped_id": "r2_c9b17b26c738",
+      "kept_id": "r2_8b60db4797dd",
+      "artist": "Reik",
+      "title": "CON LA CARA EN ALTO",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 4633428,
+      "kept_bytes": 19039064
+    },
+    {
+      "dropped_id": "r2_81be75298e00",
+      "kept_id": "r2_e83bb428f26e",
+      "artist": "Reik",
+      "title": "Inolvidable",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 4819124,
+      "kept_bytes": 19505405
+    },
+    {
+      "dropped_id": "r2_9d0e0af83caf",
+      "kept_id": "r2_df689861e38a",
+      "artist": "Reik",
+      "title": "Que vida la mía",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3071543,
+      "kept_bytes": 19095697
+    },
+    {
+      "dropped_id": "r2_de30f9933f94",
+      "kept_id": "r2_b78c3af94cc6",
+      "artist": "Reik",
+      "title": "ME DUELE AMARTE",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3049631,
+      "kept_bytes": 12169148
+    },
+    {
+      "dropped_id": "r2_a38278298329",
+      "kept_id": "r2_efc433729d45",
+      "artist": "Reik",
+      "title": "Yo quisiera",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3748796,
+      "kept_bytes": 13323073
+    },
+    {
+      "dropped_id": "r2_51db2740f24c",
+      "kept_id": "r2_62c623db2d4a",
+      "artist": "Ricardo Montaner",
+      "title": "A dónde va el amor",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 6563438,
+      "kept_bytes": 12671151
+    },
+    {
+      "dropped_id": "r2_cd99620cfeb7",
+      "kept_id": "r2_15984fea444b",
+      "artist": "Ricardo Montaner",
+      "title": "Me va a extrañar",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 5368813,
+      "kept_bytes": 20090361
+    },
+    {
+      "dropped_id": "r2_381f72292f11",
+      "kept_id": "r2_f7c3a615fb50",
+      "artist": "Ricardo Montaner",
+      "title": "Será",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 6515021,
+      "kept_bytes": 17632936
+    },
+    {
+      "dropped_id": "r2_78c065819390",
+      "kept_id": "r2_e70206b4b60b",
+      "artist": "Ricardo Montaner",
+      "title": "Solo Con Un Beso",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 5638441,
+      "kept_bytes": 13240631
+    },
+    {
+      "dropped_id": "r2_83ff66c31941",
+      "kept_id": "r2_63c801dc2ff6",
+      "artist": "Ricky Martin",
+      "title": "A MEDIO VIVIR",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 7806655,
+      "kept_bytes": null
+    },
+    {
+      "dropped_id": "r2_4f31e407f76a",
+      "kept_id": "r2_a1777fa89276",
+      "artist": "Ricky Martin",
+      "title": "Livin La Vida Loca",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3901223,
+      "kept_bytes": 14006868
+    },
+    {
+      "dropped_id": "r2_11f2eee5c769",
+      "kept_id": "r2_3d4b776af32b",
+      "artist": "Ricky Martin",
+      "title": "Pégate",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3624540,
+      "kept_bytes": 20562098
+    },
+    {
+      "dropped_id": "r2_abae55c0a1ef",
+      "kept_id": "r2_fe0470ddd3a0",
+      "artist": "Roberto Carlos",
+      "title": "AMANTE A LA ANTIGUA",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3748420,
+      "kept_bytes": 16424047
+    },
+    {
+      "dropped_id": "r2_066fc535a09c",
+      "kept_id": "r2_27e49b174d1e",
+      "artist": "Roberto Jordan",
+      "title": "Hazme Una Señal",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2383470,
+      "kept_bytes": 11169530
+    },
+    {
+      "dropped_id": "r2_14fa5b8c02ce",
+      "kept_id": "r2_0f418925b462",
+      "artist": "Roberto Jordan",
+      "title": "No se ha dado cuenta",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/3gpp",
+      "dropped_bytes": 2527091,
+      "kept_bytes": 2818272
+    },
+    {
+      "dropped_id": "r2_32f82fd600d7",
+      "kept_id": "r2_964006be4ab9",
+      "artist": "Rocio Durcal",
+      "title": "Frente A Frente",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3283886,
+      "kept_bytes": 10456970
+    },
+    {
+      "dropped_id": "r2_e62b82a256b2",
+      "kept_id": "r2_b7f8abd341d1",
+      "artist": "Rocio Durcal",
+      "title": "fue un placer conocerte",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 5366905,
+      "kept_bytes": 10703158
+    },
+    {
+      "dropped_id": "r2_93c8edf4c484",
+      "kept_id": "r2_d5bc028b619e",
+      "artist": "Rocio Durcal",
+      "title": "La gata bajo la lluvia",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3981104,
+      "kept_bytes": 8477584
+    },
+    {
+      "dropped_id": "r2_863a48855549",
+      "kept_id": "r2_7de6fdac5c4b",
+      "artist": "Rocio Durcal",
+      "title": "TARDE",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2654117,
+      "kept_bytes": 12078421
+    },
+    {
+      "dropped_id": "r2_b211b8e7ffd2",
+      "kept_id": "r2_395653457b34",
+      "artist": "Selena",
+      "title": "amor prohibido",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 2721419,
+      "kept_bytes": 7882715
+    },
+    {
+      "dropped_id": "r2_57d2ae15c9ba",
+      "kept_id": "r2_fda25f2cb382",
+      "artist": "Selena",
+      "title": "Baila Esta Cumbia",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2399813,
+      "kept_bytes": 10676246
+    },
+    {
+      "dropped_id": "r2_875ff494cbba",
+      "kept_id": "r2_a607df01f571",
+      "artist": "Selena",
+      "title": "Bidi Bidi Bom Bom",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 2497787,
+      "kept_bytes": 7310173
+    },
+    {
+      "dropped_id": "r2_4f2aedd603f9",
+      "kept_id": "r2_b4d466f2173d",
+      "artist": "Selena",
+      "title": "cobarde",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3210077,
+      "kept_bytes": 16189648
+    },
+    {
+      "dropped_id": "r2_0172a91f37eb",
+      "kept_id": "r2_a4f32950f21e",
+      "artist": "Selena",
+      "title": "Como la flor",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 5288313,
+      "kept_bytes": 6959018
+    },
+    {
+      "dropped_id": "r2_e9b649a7f91b",
+      "kept_id": "r2_3c74841d116e",
+      "artist": "Selena",
+      "title": "La Carcacha",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3269764,
+      "kept_bytes": 10358392
+    },
+    {
+      "dropped_id": "r2_192d74f8d0e8",
+      "kept_id": "r2_cebbd76370ef",
+      "artist": "Selena",
+      "title": "la llamada",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3440484,
+      "kept_bytes": 8766857
+    },
+    {
+      "dropped_id": "r2_0d77ca05d254",
+      "kept_id": "r2_ad37bf3ce724",
+      "artist": "Selena",
+      "title": "Si Una Vez",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 2432161,
+      "kept_bytes": 7083893
+    },
+    {
+      "dropped_id": "r2_cb0de7e466e9",
+      "kept_id": "r2_ab088272f862",
+      "artist": "Sin Bandera",
+      "title": "Amor real",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2395343,
+      "kept_bytes": 14590833
+    },
+    {
+      "dropped_id": "r2_89bde8fe1841",
+      "kept_id": "r2_cf99f578f9e4",
+      "artist": "Sin Bandera",
+      "title": "entra en mi vida",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2378507,
+      "kept_bytes": 9866684
+    },
+    {
+      "dropped_id": "r2_d45918368d31",
+      "kept_id": "r2_d73ab7f8996d",
+      "artist": "Sin Bandera",
+      "title": "Kilómetros",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 6305636,
+      "kept_bytes": 14964428
+    },
+    {
+      "dropped_id": "r2_a51192710db3",
+      "kept_id": "r2_ac9cd104b344",
+      "artist": "Sin Bandera",
+      "title": "que lloro",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 4071137,
+      "kept_bytes": 9985702
+    },
+    {
+      "dropped_id": "r2_17b0dfe0833f",
+      "kept_id": "r2_ac02bec20bd2",
+      "artist": "Sin Bandera",
+      "title": "SI TU NO ESTAS AQUÍ",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3267410,
+      "kept_bytes": 16921622
+    },
+    {
+      "dropped_id": "r2_d3f8da7d75a7",
+      "kept_id": "r2_f808fe5c4af1",
+      "artist": "Sin Bandera",
+      "title": "SIRENA",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 5387161,
+      "kept_bytes": 17151658
+    },
+    {
+      "dropped_id": "r2_00e87fb822d2",
+      "kept_id": "r2_cd3e6e99a292",
+      "artist": "Sin Bandera",
+      "title": "Sera",
+      "dropped_ct": "(missing)",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 12302273,
+      "kept_bytes": 3031612
+    },
+    {
+      "dropped_id": "r2_bbba2a0c570a",
+      "kept_id": "r2_36f604130ecc",
+      "artist": "Sin Bandera",
+      "title": "TOCAME",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2132155,
+      "kept_bytes": 14038135
+    },
+    {
+      "dropped_id": "r2_de2b896ae10f",
+      "kept_id": "r2_edf546ea7c03",
+      "artist": "Sin Bandera",
+      "title": "Te Vi Venir",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 2881065,
+      "kept_bytes": 8282079
+    },
+    {
+      "dropped_id": "r2_0783ee12ad95",
+      "kept_id": "r2_87732dd60970",
+      "artist": "Sin Bandera",
+      "title": "y llegaste tu",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 6813232,
+      "kept_bytes": 19800833
+    },
+    {
+      "dropped_id": "r2_b0a9002e2a06",
+      "kept_id": "r2_0312a8419544",
+      "artist": "Soda Stereo",
+      "title": "Corazón delator",
+      "dropped_ct": "(missing)",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 8615662,
+      "kept_bytes": 22551160
+    },
+    {
+      "dropped_id": "r2_77bc7a4ff696",
+      "kept_id": "r2_d1be678e597a",
+      "artist": "Soda Stereo",
+      "title": "De musica ligera",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 5693660,
+      "kept_bytes": 8141914
+    },
+    {
+      "dropped_id": "r2_f75e516e965e",
+      "kept_id": "r2_18c9493f35d1",
+      "artist": "Soda Stereo",
+      "title": "Ella usó mi cabeza como un revólver",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 7567546,
+      "kept_bytes": 16451789
+    },
+    {
+      "dropped_id": "r2_63357ec85697",
+      "kept_id": "r2_4359fef6bcb0",
+      "artist": "Soda Stereo",
+      "title": "Nada personal",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 8127328,
+      "kept_bytes": 14346118
+    },
+    {
+      "dropped_id": "r2_efbe1f9bbe67",
+      "kept_id": "r2_740fc826c869",
+      "artist": "Thalia",
+      "title": "No Me Enseñaste",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 5925792,
+      "kept_bytes": 16356980
+    },
+    {
+      "dropped_id": "r2_1782bd7b56c9",
+      "kept_id": "r2_740fc826c869",
+      "artist": "Thalia",
+      "title": "NO ME ENSEÑASTE",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3543320,
+      "kept_bytes": 16356980
+    },
+    {
+      "dropped_id": "r2_8abca656c294",
+      "kept_id": "r2_e364cb3708fc",
+      "artist": "Thalia",
+      "title": "POR LO QUE RESTE DE VIDA",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 4116930,
+      "kept_bytes": 21088061
+    },
+    {
+      "dropped_id": "r2_1393bf36821a",
+      "kept_id": "r2_5366bf7f1a75",
+      "artist": "Timbiriche",
+      "title": "Amame Hasta Con Los Dientes",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3447195,
+      "kept_bytes": 10634885
+    },
+    {
+      "dropped_id": "r2_3f35c78d2737",
+      "kept_id": "r2_3e2024caa0be",
+      "artist": "Timbiriche",
+      "title": "Besos de Ceniza",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3974808,
+      "kept_bytes": 12196809
+    },
+    {
+      "dropped_id": "r2_5d6fb9b55aa4",
+      "kept_id": "r2_96660e581cd6",
+      "artist": "Timbiriche",
+      "title": "Princesa Tibetana",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/3gpp",
+      "dropped_bytes": 4876437,
+      "kept_bytes": 4920713
+    },
+    {
+      "dropped_id": "r2_ca6ba7ffa798",
+      "kept_id": "r2_541d1fbc5e67",
+      "artist": "Timbiriche",
+      "title": "MAMÁ",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2506162,
+      "kept_bytes": 11414513
+    },
+    {
+      "dropped_id": "r2_86f076f5c068",
+      "kept_id": "r2_9546cfb5cebb",
+      "artist": "Timbiriche",
+      "title": "Soy Un Desastre",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 4428343,
+      "kept_bytes": 12672877
+    },
+    {
+      "dropped_id": "r2_26a42c111689",
+      "kept_id": "r2_bd4d8b3024c9",
+      "artist": "Tito El Bambino",
+      "title": "el amor",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3422560,
+      "kept_bytes": 21820211
+    },
+    {
+      "dropped_id": "r2_0d00cb26b8d3",
+      "kept_id": "r2_5dd3662b95ac",
+      "artist": "Tranzas",
+      "title": "un Nuevo Amor ( + Letras)",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2710186,
+      "kept_bytes": 16784824
+    },
+    {
+      "dropped_id": "r2_139e3344f2eb",
+      "kept_id": "r2_4c3667bfd2f0",
+      "artist": "Valentin Elizalde",
+      "title": "SOY ASI",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3575518,
+      "kept_bytes": 8447007
+    },
+    {
+      "dropped_id": "r2_5392edf774d9",
+      "kept_id": "r2_d645f7d40c67",
+      "artist": "Valentin Elizalde",
+      "title": "te quiero asi",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3120063,
+      "kept_bytes": 11433280
+    },
+    {
+      "dropped_id": "r2_17b5d5afba0f",
+      "kept_id": "r2_2a07bf61419f",
+      "artist": "Valentin Elizalde",
+      "title": "vete ya",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 2403457,
+      "kept_bytes": 7299619
+    },
+    {
+      "dropped_id": "r2_6ea7e943dcf4",
+      "kept_id": "r2_0a41f0e46935",
+      "artist": "Vicente Fernandez",
+      "title": "Adorado tormento",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 2522649,
+      "kept_bytes": 9714904
+    },
+    {
+      "dropped_id": "r2_73ee168063e2",
+      "kept_id": "r2_5518c3b824ed",
+      "artist": "Vicente Fernandez",
+      "title": "Amor eterno",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 3831586,
+      "kept_bytes": 11206338
+    },
+    {
+      "dropped_id": "r2_e66c4a80e5e9",
+      "kept_id": "r2_33c8de330fab",
+      "artist": "Vicente Fernandez",
+      "title": "Botas de charro",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 2360406,
+      "kept_bytes": 7488399
+    },
+    {
+      "dropped_id": "r2_b223095ae886",
+      "kept_id": "r2_54a6267f11f0",
+      "artist": "Vicente Fernandez",
+      "title": "GEMA",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 4541167,
+      "kept_bytes": 6887950
+    },
+    {
+      "dropped_id": "r2_5cd1a3465eea",
+      "kept_id": "r2_ea2293aa827d",
+      "artist": "Vicente Fernandez",
+      "title": "Hoy platique con mi gallo",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3502685,
+      "kept_bytes": null
+    },
+    {
+      "dropped_id": "r2_9ce5e1f6e616",
+      "kept_id": "r2_80178dff5a75",
+      "artist": "Vicente Fernandez",
+      "title": "Niña hechicera",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 2932254,
+      "kept_bytes": 11815430
+    },
+    {
+      "dropped_id": "r2_05ee8bbb5d09",
+      "kept_id": "r2_5e25b26139d8",
+      "artist": "Vicente Fernandez",
+      "title": "Para Siempre (Bachata)",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 13965341,
+      "kept_bytes": 14212403
+    },
+    {
+      "dropped_id": "r2_4d1beca9d1f1",
+      "kept_id": "r2_5e25b26139d8",
+      "artist": "Vicente Fernandez",
+      "title": "Para siempre",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 5094716,
+      "kept_bytes": 14212403
+    },
+    {
+      "dropped_id": "r2_c60ac4c7531e",
+      "kept_id": "r2_281bc24d1fc5",
+      "artist": "Vicente Fernandez",
+      "title": "Por Tu Maldito Amor",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 3188696,
+      "kept_bytes": 9184512
+    },
+    {
+      "dropped_id": "r2_f44f4e9e4e06",
+      "kept_id": "r2_69178bc14133",
+      "artist": "Vicente Fernandez",
+      "title": "Por Un Amor",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 2575164,
+      "kept_bytes": 12623761
+    },
+    {
+      "dropped_id": "r2_86202e57fbe1",
+      "kept_id": "r2_e9eeb4522a99",
+      "artist": "Vicente Fernandez",
+      "title": "Urge",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 2393853,
+      "kept_bytes": 13931056
+    },
+    {
+      "dropped_id": "r2_e091484cea52",
+      "kept_id": "r2_cf41ada8f6bd",
+      "artist": "Vicente Fernandez",
+      "title": "Yo Quiero Ser",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2627112,
+      "kept_bytes": 12208417
+    },
+    {
+      "dropped_id": "r2_a57a9eeba205",
+      "kept_id": "r2_e51e00f0f43c",
+      "artist": "Victor Iturbe",
+      "title": "Yo lo comprendo",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 2653698,
+      "kept_bytes": 10596001
+    },
+    {
+      "dropped_id": "r2_9388312d35bc",
+      "kept_id": "r2_fae0177b4fca",
+      "artist": "Victor Manuelle",
+      "title": "Pensamiento y Palabra",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 7801804,
+      "kept_bytes": 23846747
+    },
+    {
+      "dropped_id": "r2_2a1b7f472440",
+      "kept_id": "r2_0d0cf18a29e3",
+      "artist": "Wisin & Yandel",
+      "title": "Dime qué te pasó",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 4935759,
+      "kept_bytes": 17422956
+    },
+    {
+      "dropped_id": "r2_9505fff7fb87",
+      "kept_id": "r2_71868f309e26",
+      "artist": "Wisin & Yandel",
+      "title": "Estoy Enamorado",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 3867738,
+      "kept_bytes": 16070821
+    },
+    {
+      "dropped_id": "r2_07e0b7060cd7",
+      "kept_id": "r2_c6261881ed01",
+      "artist": "Wisin & Yandel",
+      "title": "PAM PAM",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 5582488,
+      "kept_bytes": 12969569
+    },
+    {
+      "dropped_id": "r2_5994ad121ded",
+      "kept_id": "r2_833dac339586",
+      "artist": "Wisin & Yandel",
+      "title": "Pegao",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 4568084,
+      "kept_bytes": 14834048
+    },
+    {
+      "dropped_id": "r2_6d983563dbb5",
+      "kept_id": "r2_a963fd955d9b",
+      "artist": "Wisin & Yandel",
+      "title": "Sexy Movimiento",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 7211720,
+      "kept_bytes": 13640205
+    },
+    {
+      "dropped_id": "r2_96eb02794708",
+      "kept_id": "r2_cb84957012d9",
+      "artist": "Yuridia",
+      "title": "COMO YO NADIE TE HA AMADO",
+      "dropped_ct": "video/3gpp",
+      "kept_ct": "(missing)",
+      "dropped_bytes": 4967969,
+      "kept_bytes": 16395439
+    },
+    {
+      "dropped_id": "r2_a4b0417ed0d1",
+      "kept_id": "r2_ce7b55e6430e",
+      "artist": "Alejandro Fernandez",
+      "title": "Besame Mucho (En Vivo) (Mariachi)",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 11147917,
+      "kept_bytes": 12334480
+    },
+    {
+      "dropped_id": "r2_6a3a6a2254da",
+      "kept_id": "r2_cb16aef65903",
+      "artist": "Alejandro Fernandez",
+      "title": "Caballero (Banda)",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 13203094,
+      "kept_bytes": 13382437
+    },
+    {
+      "dropped_id": "r2_07511daf91a5",
+      "kept_id": "r2_ae112b1f8903",
+      "artist": "Alejandro Fernandez",
+      "title": "Unas Nalgadas",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 10685234,
+      "kept_bytes": 11886893
+    },
+    {
+      "dropped_id": "r2_7c4ee0215b7d",
+      "kept_id": "r2_930890cc409d",
+      "artist": "Jenni Rivera",
+      "title": "Aparentemente Bien (Pop)",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 12924127,
+      "kept_bytes": 13601007
+    },
+    {
+      "dropped_id": "r2_4961feed6697",
+      "kept_id": "r2_930890cc409d",
+      "artist": "Jenni Rivera",
+      "title": "Aparentemente Bien (Banda)",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 12693792,
+      "kept_bytes": 13601007
+    },
+    {
+      "dropped_id": "r2_a4afefb69595",
+      "kept_id": "r2_3fe1c52a027b",
+      "artist": "Jenni Rivera",
+      "title": "Asi Fue (Banda)",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 14223810,
+      "kept_bytes": 18477862
+    },
+    {
+      "dropped_id": "r2_7a161985c29f",
+      "kept_id": "r2_3fe1c52a027b",
+      "artist": "Jenni Rivera",
+      "title": "Asi Fue",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 14147530,
+      "kept_bytes": 18477862
+    },
+    {
+      "dropped_id": "r2_70d80aad1131",
+      "kept_id": "r2_072316b73f05",
+      "artist": "Jenni Rivera",
+      "title": "Basta Ya (Banda)",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 11748030,
+      "kept_bytes": 13234946
+    },
+    {
+      "dropped_id": "r2_bb22c26a3159",
+      "kept_id": "r2_072316b73f05",
+      "artist": "Jenni Rivera",
+      "title": "Basta Ya",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 8494239,
+      "kept_bytes": 13234946
+    },
+    {
+      "dropped_id": "r2_928d7047b014",
+      "kept_id": "r2_3bdb9cf435ec",
+      "artist": "Jenni Rivera",
+      "title": "Como Tu Mujer",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 12763877,
+      "kept_bytes": 18281291
+    },
+    {
+      "dropped_id": "r2_2436920b2543",
+      "kept_id": "r2_3bdb9cf435ec",
+      "artist": "Jenni Rivera",
+      "title": "Como Tu Mujer (Banda)",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 12186093,
+      "kept_bytes": 18281291
+    },
+    {
+      "dropped_id": "r2_8c833b4cc6ee",
+      "kept_id": "r2_c0be740fa989",
+      "artist": "Jenni Rivera",
+      "title": "Que Ganas De No Verte Nunca Mas",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 12811766,
+      "kept_bytes": 13396004
+    },
+    {
+      "dropped_id": "r2_1364c98bb9b8",
+      "kept_id": "r2_aba4de2e98d6",
+      "artist": "Vicente Fernandez",
+      "title": "La Ley Del Monte",
+      "dropped_ct": "video/mp4",
+      "kept_ct": "video/mp4",
+      "dropped_bytes": 7109076,
+      "kept_bytes": 11144784
+    }
+  ],
+  "title_change_samples": [
+    {
+      "id": "r2_d28183bb3f65",
+      "artist": "3Ball MTY",
+      "before": "3BallMTY & America Sierra Porque el amor manda",
+      "after": "Porque El Amor Manda (ft. America Sierra)"
+    },
+    {
+      "id": "r2_762ff031b9a3",
+      "artist": "3Ball MTY",
+      "before": "3BallMty - Desesperada ft Belinda",
+      "after": "Desesperada (ft. Belinda)"
+    },
+    {
+      "id": "r2_18d21b6cd766",
+      "artist": "Adan Romero",
+      "before": "Cama y Mesa Demo",
+      "after": "Cama y Mesa"
+    },
+    {
+      "id": "r2_941056aa4dbd",
+      "artist": "Adele",
+      "before": "Make You Feel My Love - Adele [ -Instrumental]",
+      "after": "Make You Feel My Love"
+    },
+    {
+      "id": "r2_fcb5100bf985",
+      "artist": "Akon",
+      "before": "Lonely Akon YouTube",
+      "after": "Lonely Akon"
+    },
+    {
+      "id": "r2_5f94795a7afc",
+      "artist": "Akon",
+      "before": "dont matter version first to hit yo~",
+      "after": "Don't Matter"
+    },
+    {
+      "id": "r2_4eed31b2a997",
+      "artist": "Alejandro Fernandez",
+      "before": "Como quien pierde un estrella",
+      "after": "Como quien pierde una estrella"
+    },
+    {
+      "id": "r2_601f5cbbb872",
+      "artist": "Alejandro Fernandez",
+      "before": "Nube viajera s Letras Lyrics - www.Letras .co",
+      "after": "Nube Viajera"
+    },
+    {
+      "id": "r2_9d7ea3cd7748",
+      "artist": "Alejandro Fernandez",
+      "before": "TE AMARE - ALEJANDRO FERNANDEZ - [HD]",
+      "after": "TE AMARE"
+    },
+    {
+      "id": "r2_0d0760996834",
+      "artist": "Alicia Villarreal",
+      "before": "soy tu mujer - alicia villarreal",
+      "after": "soy tu mujer"
+    },
+    {
+      "id": "r2_1df0a96a88d2",
+      "artist": "Ana Gabriel",
+      "before": "Como Olvidar Original Letras @ElKMaGuta",
+      "after": "Como Olvidar"
+    },
+    {
+      "id": "r2_132e7420dab4",
+      "artist": "Ana Gabriel",
+      "before": "Y aqui estoy - DJ Poli @ElkMaguta",
+      "after": "Y aqui estoy - DJ Poli"
+    },
+    {
+      "id": "r2_0549bd1c5fd2",
+      "artist": "Ariana Grande",
+      "before": "Baby I [ OFFICIAL - Instrumental ]",
+      "after": "Baby I"
+    },
+    {
+      "id": "r2_8ca9c6eb9e32",
+      "artist": "Ariana Grande",
+      "before": "Just A Little Bit Of Your Heart [ - Instrumental ]",
+      "after": "Just A Little Bit Of Your Heart"
+    },
+    {
+      "id": "r2_601253b207d2",
+      "artist": "Ariana Grande",
+      "before": "Mika - Popular Song (feat. Ariana Grande) - Instrumental",
+      "after": "Mika - Popular Song (feat. Ariana Grande)"
+    },
+    {
+      "id": "r2_af15eefde6c5",
+      "artist": "Ariana Grande",
+      "before": "Problem (feat. Iggy Azalea) [ - Instrumental]",
+      "after": "Problem (feat. Iggy Azalea)"
+    },
+    {
+      "id": "r2_29e35ee930ee",
+      "artist": "Ariana Grande",
+      "before": "ft. Big Sean - Best Mistake [ - Instrumental ]",
+      "after": "ft. Big Sean - Best Mistake"
+    },
+    {
+      "id": "r2_b2a5a79ea7ed",
+      "artist": "Axel Fernando",
+      "before": "AMO, (",
+      "after": "AMO"
+    },
+    {
+      "id": "r2_98dfcd1d0a7d",
+      "artist": "Banda Los Recoditos",
+      "before": "BANDA LOS RECODITOS ( MI ULTIMO DESEO)",
+      "after": "Mi Ultimo Deseo"
+    },
+    {
+      "id": "r2_9d8dc01b7784",
+      "artist": "Banda Rancho Viejo",
+      "before": "Una Entre un Millon - Banda Rancho Viejo (sin voz)",
+      "after": "Una Entre Un Millon"
+    },
+    {
+      "id": "r2_4cea15c6ebb7",
+      "artist": "Banda Rancho Viejo",
+      "before": "mi niña mimada - banda rancho viejo - - demo",
+      "after": "Mi Niña Mimada"
+    },
+    {
+      "id": "r2_dcb92b64371d",
+      "artist": "Belanova",
+      "before": "rosa pastel OFICIAL",
+      "after": "Rosa Pastel"
+    },
+    {
+      "id": "r2_6c6687ac74b0",
+      "artist": "Belinda",
+      "before": "Muriendo lento' Belinda & Moderatto",
+      "after": "Muriendo Lento (ft. Moderatto)"
+    },
+    {
+      "id": "r2_9f8fb60486b9",
+      "artist": "Belinda",
+      "before": "Luz Sin Gravedad BELINDA copia",
+      "after": "Luz Sin Gravedad"
+    },
+    {
+      "id": "r2_0d051bb6fd95",
+      "artist": "Black Eyed Peas",
+      "before": "The Black Eyed Peas Just Can t Get Enough FULL HQ www bajaryoutube c",
+      "after": "Just Can't Get Enough"
+    },
+    {
+      "id": "r2_6fcb4154164d",
+      "artist": "Britney Spears",
+      "before": "Circus Official with back up vocals",
+      "after": "Circus"
+    },
+    {
+      "id": "r2_1ffc7a94284f",
+      "artist": "Cafe Tacuba",
+      "before": "Una mañana - Café Tacuba - Full HD 1080",
+      "after": "Una mañana - Café Tacuba"
+    },
+    {
+      "id": "r2_636df5841e5b",
+      "artist": "Caifanes",
+      "before": "Aquí no es así - Caifanes - FULL HD 1080",
+      "after": "Aquí no es así"
+    },
+    {
+      "id": "r2_98979c039ab4",
+      "artist": "Camilo Sesto",
+      "before": "PIEL DE ANGEL CAMILO SESTO YouTube",
+      "after": "PIEL DE ANGEL CAMILO SESTO"
+    },
+    {
+      "id": "r2_4d23f91d97cc",
+      "artist": "Camilo Sesto",
+      "before": "Vivir Asi Es Morir De Amor - Camilo Sesto - HQ",
+      "after": "Vivir Asi Es Morir De Amor"
+    },
+    {
+      "id": "r2_c9063587514b",
+      "artist": "Carlos Baute",
+      "before": "En el Buzon de Tu Corazon - HQ",
+      "after": "En el Buzon de Tu Corazon"
+    },
+    {
+      "id": "r2_b15ba0c8fbc0",
+      "artist": "Celia Cruz",
+      "before": "guantanamera www.descargar- .com",
+      "after": "Guantanamera"
+    },
+    {
+      "id": "r2_f1692d73baa7",
+      "artist": "Chino & Nacho",
+      "before": "SIN TI - CHINO Y NACHO",
+      "after": "SIN TI"
+    },
+    {
+      "id": "r2_51f959e1cf3a",
+      "artist": "Christina Aguilera",
+      "before": "Beautiful Christina Aguilera instrumental",
+      "after": "Beautiful Christina Aguilera"
+    },
+    {
+      "id": "r2_5871951a1bf4",
+      "artist": "Christina Aguilera",
+      "before": "Candyman - Version",
+      "after": "Candyman"
+    },
+    {
+      "id": "r2_7565b8e7d248",
+      "artist": "Christina Aguilera",
+      "before": "Hoy Tengo Ganas De Ti Alejandro Fer Y Christina Aguilera pista original)",
+      "after": "Hoy Tengo Ganas De Ti (ft. Alejandro Fernandez)"
+    },
+    {
+      "id": "r2_ac3f65c7979d",
+      "artist": "David Bisbal",
+      "before": "Diez Mil Maneras - David Bisbal - HQ",
+      "after": "Diez Mil Maneras"
+    },
+    {
+      "id": "r2_354ca70abf54",
+      "artist": "David Bisbal",
+      "before": "No Amanece - David Bisbal - HQ",
+      "after": "No Amanece"
+    },
+    {
+      "id": "r2_9c232b860cfd",
+      "artist": "David Bisbal",
+      "before": "Olvide Respirar - India Martinez Y David Bisbal - HQ",
+      "after": "Olvide Respirar - India Martinez Y David Bisbal"
+    },
+    {
+      "id": "r2_9bf95b51323d",
+      "artist": "David Guetta",
+      "before": "feat. Emeli Sande - What I Did For Love [ -Lyrics]",
+      "after": "feat. Emeli Sande - What I Did For Love"
+    },
+    {
+      "id": "r2_5595e9980ec7",
+      "artist": "Demi Lovato",
+      "before": "Heart Attack - HD (",
+      "after": "Heart Attack - HD"
+    },
+    {
+      "id": "r2_1d59c6d5034a",
+      "artist": "Demi Lovato",
+      "before": "In Case [ - Instrumental ]",
+      "after": "In Case"
+    },
+    {
+      "id": "r2_0a79bd837bd1",
+      "artist": "Demi Lovato",
+      "before": "Warrior [ - Instrumental ]",
+      "after": "Warrior"
+    },
+    {
+      "id": "r2_3fd2835e39b5",
+      "artist": "Demi Lovato",
+      "before": "ft. Cher Lloyd - Really Don't Care [ - Instrumental ]",
+      "after": "ft. Cher Lloyd - Really Don't Care"
+    },
+    {
+      "id": "r2_3a82f8c06d5d",
+      "artist": "Drake Bell",
+      "before": "Makes Me Happy - Lyrics on Screen",
+      "after": "Makes Me Happy"
+    },
+    {
+      "id": "r2_525664ee8f72",
+      "artist": "Edith Marquez",
+      "before": "♫ Mírame",
+      "after": "Mírame"
+    },
+    {
+      "id": "r2_d34a677d4cea",
+      "artist": "Elton John",
+      "before": "Sacrifice - HD (",
+      "after": "Sacrifice - HD"
+    },
+    {
+      "id": "r2_a412ec2444d7",
+      "artist": "Elvis Crespo",
+      "before": "TU SONRISA - ELVIS CRESPO ♫ ♪",
+      "after": "Tu Sonrisa"
+    },
+    {
+      "id": "r2_efe2e2151de3",
+      "artist": "Eminem",
+      "before": "Without Me lyrics",
+      "after": "Without Me"
+    },
+    {
+      "id": "r2_f30f17c03b0e",
+      "artist": "Eminem",
+      "before": "[HD] Eminem - Mockingbird",
+      "after": "Eminem - Mockingbird"
+    },
+    {
+      "id": "r2_b4b546066cc0",
+      "artist": "Eminem",
+      "before": "－ You Don't Know ft 50 Cent【 ／Instrumental／Lyrics】",
+      "after": "You Don't Know (ft. 50 Cent)"
+    },
+    {
+      "id": "r2_54d92b938730",
+      "artist": "Enanitos Verdes",
+      "before": "Lamento Boliviano. intrumental",
+      "after": "Lamento Boliviano"
+    },
+    {
+      "id": "r2_a1f6551fd8a3",
+      "artist": "Enrique Iglesias",
+      "before": "Alguien soy yo -Instrumental",
+      "after": "Alguien soy yo"
+    },
+    {
+      "id": "r2_51d53b9ff5f2",
+      "artist": "Eros Ramazzotti",
+      "before": "La cosa mas bella Eros Ramazzotti instrumental YouTube (los primos)",
+      "after": "La Cosa Mas Bella"
+    },
+    {
+      "id": "r2_0a9fbd39fdc5",
+      "artist": "Eros Ramazzotti",
+      "before": "SI BASTASEN UN PAR DE CANCIONES Eros Ramazzotti Espanol instrumental",
+      "after": "Si Bastasen Un Par De Canciones"
+    },
+    {
+      "id": "r2_25ad4aa76c1f",
+      "artist": "Gerardo Ortiz",
+      "before": "Me emociona YouTube",
+      "after": "Me emociona"
+    },
+    {
+      "id": "r2_36bdf5437c4b",
+      "artist": "German Montero",
+      "before": "pensando en ti KK- www. .com",
+      "after": "Pensando En Ti"
+    },
+    {
+      "id": "r2_29ba18f82586",
+      "artist": "Gloria Trevi",
+      "before": "DESPIERTAME - GLORIA TREVI - - HD (completa)",
+      "after": "DESPIERTAME - GLORIA TREVI HD (completa)"
+    },
+    {
+      "id": "r2_762bae6d478d",
+      "artist": "Ha-Ash",
+      "before": "Impermeable - Ha Ash - Instrumental",
+      "after": "Impermeable"
+    },
+    {
+      "id": "r2_5142ec7d6e7b",
+      "artist": "Ha-Ash",
+      "before": "Lo aprendí de ti - Ha Ash - [HD]",
+      "after": "Lo aprendí de ti"
+    },
+    {
+      "id": "r2_0325fd6bfe7a",
+      "artist": "Ha-Ash",
+      "before": "PERDON, PERDON - HA ASH",
+      "after": "PERDON, PERDON"
+    },
+    {
+      "id": "r2_3c5d31102576",
+      "artist": "Hilary Duff",
+      "before": "Chasing the sun - Lyrics",
+      "after": "Chasing the sun"
+    },
+    {
+      "id": "r2_0d26611a56cd",
+      "artist": "Hilary Duff",
+      "before": "fly -instrumental",
+      "after": "fly"
+    },
+    {
+      "id": "r2_86dec7af4e99",
+      "artist": "Horoscopos de Durango",
+      "before": "no me dejes con las ganas - horoscopos de durango - - demo",
+      "after": "No Me Dejes Con Las Ganas"
+    },
+    {
+      "id": "r2_2150f88f54ff",
+      "artist": "Il Divo",
+      "before": "Hasta Mi Final (Con Coros)",
+      "after": "Hasta Mi Final"
+    },
+    {
+      "id": "r2_a391dcf10416",
+      "artist": "Il Divo",
+      "before": "Solo Otra Vez (All My Self) - Il Divo- HQ",
+      "after": "Solo Otra Vez (All My Self)"
+    },
+    {
+      "id": "r2_dd568bb0b5f2",
+      "artist": "India Martinez",
+      "before": "Loco - Enrique Iglesias, India Martinez - HQ",
+      "after": "Loco - Enrique Iglesias, India Martinez"
+    },
+    {
+      "id": "r2_32cbe2d6180b",
+      "artist": "India Martinez",
+      "before": "Si Tu No Estas Aquí (Acustico) - HQ",
+      "after": "Si Tu No Estas Aquí (Acustico)"
+    },
+    {
+      "id": "r2_4362aed0156a",
+      "artist": "India Martinez",
+      "before": "Ya No Me Creo - India Martinez - HQ",
+      "after": "Ya No Me Creo"
+    },
+    {
+      "id": "r2_5daf1e0a1402",
+      "artist": "Jenni Rivera",
+      "before": "Ya Lo Se Jenni Rivera. . [www.keepvid.com]",
+      "after": "Ya Lo Se"
+    },
+    {
+      "id": "r2_4fa74b5e81d2",
+      "artist": "Jennifer Lopez",
+      "before": "Adrenalina - Wisin, Jennifer Lopez, Ricky Martin - HQ",
+      "after": "Adrenalina - Wisin, Jennifer Lopez, Ricky Martin"
+    },
+    {
+      "id": "r2_43138b6cc6d2",
+      "artist": "Jesse & Joy",
+      "before": "Demo canta Ya no quiero de Jessy y joy",
+      "after": "Ya No Quiero"
+    },
+    {
+      "id": "r2_9c626b2e9d74",
+      "artist": "Jesse & Joy",
+      "before": "La De La Mala Suerte - Pablo Alboran Y Jesse Y Joy - HQ",
+      "after": "La De La Mala Suerte - Pablo Alboran Y Jesse Y Joy"
+    },
+    {
+      "id": "r2_ff6f3dadeb4a",
+      "artist": "Joan Sebastian",
+      "before": "Mi complice -Instrumental",
+      "after": "Mi complice"
+    },
+    {
+      "id": "r2_b252b8fc7510",
+      "artist": "Joan Sebastian",
+      "before": "amor limosnero. ...COMO ...JOAN SEBASTIAN",
+      "after": "Amor Limosnero"
+    },
+    {
+      "id": "r2_2dbcef8e1fe2",
+      "artist": "Joe Arroyo",
+      "before": "MI MARY - JOE ARROYO",
+      "after": "MI MARY"
+    },
+    {
+      "id": "r2_c124b1c20081",
+      "artist": "Joe Arroyo",
+      "before": "TANIA -JOE ARROYO",
+      "after": "TANIA"
+    },
+    {
+      "id": "r2_b3e91c65d3c1",
+      "artist": "Joe Arroyo",
+      "before": "YAMULEMAO- Joe Arroyo",
+      "after": "YAMULEMAO"
+    },
+    {
+      "id": "r2_09bafc9bbe24",
+      "artist": "John Newman",
+      "before": "Cheating - HD (",
+      "after": "Cheating - HD"
+    },
+    {
+      "id": "r2_dd680e05fc6a",
+      "artist": "Jonas Brothers",
+      "before": "Pom Poms - Jonas Brothers + Lyrics - @KevinJonasFrance",
+      "after": "Pom Poms"
+    },
+    {
+      "id": "r2_700155887896",
+      "artist": "Jose Feliciano",
+      "before": "Qué será - Dobermann - HD 1080p",
+      "after": "Qué será - Dobermann"
+    },
+    {
+      "id": "r2_28b8a648b612",
+      "artist": "Jose Feliciano",
+      "before": "para decir adios jose feliciano INSTRUMENTAL",
+      "after": "Para Decir Adios"
+    },
+    {
+      "id": "r2_43d3b1fd0d0a",
+      "artist": "Jose Jose",
+      "before": "Sere - YouTube",
+      "after": "Sere"
+    },
+    {
+      "id": "r2_3b8d7a570cb2",
+      "artist": "Jose Maria Napoleon",
+      "before": "30 años Jose Maria Napoleon HDT",
+      "after": "30 años Jose Maria Napoleon"
+    },
+    {
+      "id": "r2_8639549ca917",
+      "artist": "Jose Maria Napoleon",
+      "before": "Celos como NAPOLEON 360p",
+      "after": "Celos como NAPOLEON"
+    },
+    {
+      "id": "r2_92fe758064e6",
+      "artist": "Los Panchos",
+      "before": "Cielito lindo - Los Panchos",
+      "after": "Cielito Lindo"
+    },
+    {
+      "id": "r2_2f5e155e5a49",
+      "artist": "Jowell & Randy",
+      "before": "loco- jowell y randy",
+      "after": "loco"
+    },
+    {
+      "id": "r2_fb890f8a5518",
+      "artist": "Juan Gabriel",
+      "before": "Por que me haces llorar 360p",
+      "after": "Por que me haces llorar"
+    },
+    {
+      "id": "r2_563b0047139f",
+      "artist": "Juan Gabriel",
+      "before": "Querida YouTube",
+      "after": "Querida"
+    },
+    {
+      "id": "r2_0bdb80834ecc",
+      "artist": "Juan Gabriel",
+      "before": "Te lo pido por favor Juan Gabriel YouTube",
+      "after": "Te lo pido por favor Juan Gabriel"
+    },
+    {
+      "id": "r2_71e8712bd5c7",
+      "artist": "Juanes",
+      "before": "Tigres del Norte - La jaula de oro (con Juanes) ( Unplugged)",
+      "after": "La Jaula De Oro (ft. Los Tigres del Norte)"
+    },
+    {
+      "id": "r2_f00854698179",
+      "artist": "Juanes",
+      "before": "PARA TU AMOR YouTube",
+      "after": "PARA TU AMOR"
+    },
+    {
+      "id": "r2_80731c7009e4",
+      "artist": "Juanes",
+      "before": "QUERIDA - JUAN GABRIEL Ft. JUANES - [HD]",
+      "after": "QUERIDA - JUAN GABRIEL Ft. JUANES"
+    },
+    {
+      "id": "r2_ad3c38f2cfff",
+      "artist": "Julio Iglesias",
+      "before": "Abrazame - Julio Iglesias - HQ",
+      "after": "Abrazame"
+    },
+    {
+      "id": "r2_c9719ec584b1",
+      "artist": "Julio Iglesias",
+      "before": "QUIEREME MUCHO - - JULIO IGLESIAS - amar",
+      "after": "QUIEREME MUCHO JULIO IGLESIAS - amar"
+    },
+    {
+      "id": "r2_803ecbb156cb",
+      "artist": "Katy Perry",
+      "before": "Teenage Dreams - HD (",
+      "after": "Teenage Dreams - HD"
+    },
+    {
+      "id": "r2_e64ccbc06521",
+      "artist": "Katy Perry",
+      "before": "Thinking of you - HD (",
+      "after": "Thinking of you - HD"
+    },
+    {
+      "id": "r2_91c0cdfdab5d",
+      "artist": "Katy Perry",
+      "before": "This Is How We Do [Official - Instrumental]",
+      "after": "This Is How We Do"
+    },
+    {
+      "id": "r2_3d4a988a4440",
+      "artist": "Katy Perry",
+      "before": "Unconditionally - HD (",
+      "after": "Unconditionally - HD"
+    },
+    {
+      "id": "r2_dd633035c6e9",
+      "artist": "Katy Perry",
+      "before": "firework instrumental",
+      "after": "firework"
+    },
+    {
+      "id": "r2_e2d1d0700dad",
+      "artist": "La Oreja de Van Gogh",
+      "before": "Deseos De Cosas Imposibles - La Oreja De Van Gogh - HQ",
+      "after": "Deseos De Cosas Imposibles"
+    },
+    {
+      "id": "r2_e0a573508a4f",
+      "artist": "Lady Gaga",
+      "before": "Born This Way instrumental",
+      "after": "Born This Way"
+    },
+    {
+      "id": "r2_4cdea6f34de1",
+      "artist": "Lady Gaga",
+      "before": "Born this Way - HD (",
+      "after": "Born this Way - HD"
+    },
+    {
+      "id": "r2_072df2ef175e",
+      "artist": "Lady Gaga",
+      "before": "Lovegame (Love Game) - HD (",
+      "after": "Lovegame (Love Game) - HD"
+    },
+    {
+      "id": "r2_d3ff40f0fed9",
+      "artist": "Lady Gaga",
+      "before": "Marry The Night - HD (",
+      "after": "Marry The Night - HD"
+    },
+    {
+      "id": "r2_3e44ba0035de",
+      "artist": "Los Angeles Azules",
+      "before": "20 rosas(Angelez Azules) -Instrumental",
+      "after": "20 rosas()"
+    },
+    {
+      "id": "r2_30b385e69802",
+      "artist": "Los Tigres del Norte",
+      "before": "La bala Official",
+      "after": "La bala"
+    },
+    {
+      "id": "r2_da1021e88abe",
+      "artist": "Lou Bega",
+      "before": "Mambo No. 5 (A Little Bit Of...) - Lou Bega",
+      "after": "Mambo No. 5 (A Little Bit Of...)"
+    },
+    {
+      "id": "r2_c0ad5a5a768c",
+      "artist": "Luis Fonsi",
+      "before": "Corazon en la Maleta - Luis Fonsi - HQ",
+      "after": "Corazon en la Maleta"
+    },
+    {
+      "id": "r2_51911f4e2299",
+      "artist": "Luis Fonsi",
+      "before": "Llegaste Tu - Luis Fonsi y Juan Luis Guerra - HQ",
+      "after": "Llegaste Tu - Luis Fonsi y Juan Luis Guerra"
+    },
+    {
+      "id": "r2_c6cdbfc19469",
+      "artist": "Luis Fonsi",
+      "before": "luc ♪♫ - Llena de amor",
+      "after": "luc - Llena de amor"
+    },
+    {
+      "id": "r2_1de54b083b3f",
+      "artist": "Mago de OZ",
+      "before": "hasta que el cuerpo aguante [ -instrumental]",
+      "after": "hasta que el cuerpo aguante"
+    },
+    {
+      "id": "r2_893a78e5de4e",
+      "artist": "Maria Jose",
+      "before": "TU YA SABES A MI - MARIA JOSE www.midiexitos.com",
+      "after": "TU YA SABES A MI"
+    },
+    {
+      "id": "r2_118e9eb4d29c",
+      "artist": "Michel Telo",
+      "before": "Que Viva la Vida - Wisin, Michel Telo - HQ",
+      "after": "Que Viva la Vida - Wisin, Michel Telo"
+    },
+    {
+      "id": "r2_f4e95cb877a4",
+      "artist": "Miley Cyrus",
+      "before": "I Miss You Official",
+      "after": "I Miss You"
+    },
+    {
+      "id": "r2_7d2d82b691d4",
+      "artist": "Miley Cyrus",
+      "before": "The Climb - HD (",
+      "after": "The Climb - HD"
+    },
+    {
+      "id": "r2_4d0fe51b9b33",
+      "artist": "Miley Cyrus",
+      "before": "We Can't Stop - HD (",
+      "after": "We Can't Stop - HD"
+    },
+    {
+      "id": "r2_1021d1e964fe",
+      "artist": "Miley Cyrus",
+      "before": "Wrecking Ball [ - Instrumental ]",
+      "after": "Wrecking Ball"
+    },
+    {
+      "id": "r2_69b19b2bcc86",
+      "artist": "Myriam Hernandez",
+      "before": "Eres - Myriam Hernandez - VIDEOS - wwwTusVideos com - copia",
+      "after": "Eres - Myriam Hernandez - VIDEOS - wwwTusVideos com"
+    },
+    {
+      "id": "r2_7bdfd5762792",
+      "artist": "Miriam Hernandez",
+      "before": "peligroso amor Maxxtro 1",
+      "after": "Peligroso Amor"
+    },
+    {
+      "id": "r2_2c2148f5e5cc",
+      "artist": "Motel",
+      "before": "Dime ven Audio Official",
+      "after": "Dime ven Audio"
+    },
+    {
+      "id": "r2_ce0e7b14bba8",
+      "artist": "Nelly Furtado",
+      "before": "Big Hoops Instrumental- Version",
+      "after": "Big Hoops"
+    },
+    {
+      "id": "r2_991001cf0820",
+      "artist": "Nicki Minaj",
+      "before": "High School (Clean) - HD (",
+      "after": "High School (Clean) - HD"
+    },
+    {
+      "id": "r2_bd2867714838",
+      "artist": "Nicki Minaj",
+      "before": "Super Bass - HD (",
+      "after": "Super Bass - HD"
+    },
+    {
+      "id": "r2_76cec0a17a46",
+      "artist": "Nicky Jam",
+      "before": "travesuras - -completo",
+      "after": "travesuras completo"
+    },
+    {
+      "id": "r2_82808ba854e4",
+      "artist": "Noel Schajris",
+      "before": "No Veo La Hora - Noel Schajris",
+      "after": "No Veo La Hora"
+    },
+    {
+      "id": "r2_efaa5b6f571d",
+      "artist": "Pablo Alboran",
+      "before": "Extasis - Pablo Alboran - HQ",
+      "after": "Extasis"
+    },
+    {
+      "id": "r2_74705cab7d0d",
+      "artist": "Pablo Alboran",
+      "before": "La De La Mala Suerte - Pablo Alboran Y Jesse Y Joy - HQ",
+      "after": "La De La Mala Suerte - Pablo Alboran Y Jesse Y Joy"
+    },
+    {
+      "id": "r2_98da40f4c4d4",
+      "artist": "Pablo Alboran",
+      "before": "Recuérdame - -Instrumental y letra",
+      "after": "Recuérdame Instrumental y letra"
+    },
+    {
+      "id": "r2_e085e79332e4",
+      "artist": "Pablo Alboran",
+      "before": "Pasos De Cero - Pablo Alboran - HQ",
+      "after": "Pasos De Cero"
+    },
+    {
+      "id": "r2_c1135dae8845",
+      "artist": "Olga Tañon",
+      "before": "Basta Ya (Made Popular Olga Tañon) [ Version]",
+      "after": "Basta Ya"
+    },
+    {
+      "id": "r2_9d2fd29adb10",
+      "artist": "Jesse & Joy",
+      "before": "Corre! (Made Popular Jesse & Joy) [ Version]",
+      "after": "Corre!"
+    },
+    {
+      "id": "r2_ff219d780841",
+      "artist": "Natalia Jimenez",
+      "before": "Creo En Mi (Made Popular Natalia Jimenez) [ Version]",
+      "after": "Creo En Mi"
+    },
+    {
+      "id": "r2_f01d0103ff38",
+      "artist": "Joan Sebastian",
+      "before": "Diseñame (Made Popular Joan Sebastian) [ Version]",
+      "after": "Diseñame"
+    },
+    {
+      "id": "r2_9348e01ad3b4",
+      "artist": "La Quinta Estacion",
+      "before": "El Sol No Regresa (Made Popular La 5ª Estacion) [ Version]",
+      "after": "El Sol No Regresa"
+    },
+    {
+      "id": "r2_128ce9dd4b69",
+      "artist": "Paty Cantu",
+      "before": "Suerte - Paty Cantu - HQ",
+      "after": "Suerte"
+    },
+    {
+      "id": "r2_09c8168e0a79",
+      "artist": "Paul McCartney",
+      "before": "My Love - HD (",
+      "after": "My Love - HD"
+    },
+    {
+      "id": "r2_595a52f9b040",
+      "artist": "Pepe Aguilar",
+      "before": "POR MUJERES COMO TU PEPE AGUILAR YouTube",
+      "after": "POR MUJERES COMO TU PEPE AGUILAR"
+    },
+    {
+      "id": "r2_221ca9e5adb9",
+      "artist": "Pimpinela",
+      "before": "Dyango - Por Ese Hombre Soldie Eventos",
+      "after": "Por Ese Hombre (ft. Dyango)"
+    },
+    {
+      "id": "r2_48d2c301b822",
+      "artist": "Pitbull",
+      "before": "Ke$ha Timber lyrics",
+      "after": "Ke$ha Timber"
+    },
+    {
+      "id": "r2_312bad142873",
+      "artist": "Playa Limbo",
+      "before": "A donde va nuestro amor - Playa Limbo - [HD]",
+      "after": "A donde va nuestro amor"
+    },
+    {
+      "id": "r2_ec4a85116d9d",
+      "artist": "Playa Limbo",
+      "before": "ASI FUE - PLAYA LIMBO www.midiexitos.com",
+      "after": "ASI FUE"
+    },
+    {
+      "id": "r2_9fc4776a4faa",
+      "artist": "Playa Limbo",
+      "before": "QUE BELLO - PLAYA LIMBO - www.midiexitos.com",
+      "after": "QUE BELLO"
+    },
+    {
+      "id": "r2_b0df1b7df52b",
+      "artist": "Prince Royce",
+      "before": "TE PERDISTE MI AMOR - - THALIA",
+      "after": "TE PERDISTE MI AMOR THALIA"
+    },
+    {
+      "id": "r2_c9b17b26c738",
+      "artist": "Reik",
+      "before": "CON LA CARA EN ALTO - REIK - www.midiexitos.com",
+      "after": "CON LA CARA EN ALTO"
+    },
+    {
+      "id": "r2_b85b331b725b",
+      "artist": "Reik",
+      "before": "Sabes Reik YouTube",
+      "after": "Sabes Reik"
+    },
+    {
+      "id": "r2_e1e8dcd18381",
+      "artist": "Ricky Martin",
+      "before": "Adios - Ricky Martin - HQ",
+      "after": "Adios"
+    },
+    {
+      "id": "r2_8842ebbf4a15",
+      "artist": "Ricky Martin",
+      "before": "Adrenalina - Wisin, Jennifer Lopez, Ricky Martin - HQ",
+      "after": "Adrenalina - Wisin, Jennifer Lopez, Ricky Martin"
+    },
+    {
+      "id": "r2_7b6f9e5d0fea",
+      "artist": "Ricky Martin",
+      "before": "Vida - Ricky Martin - HQ",
+      "after": "Vida"
+    },
+    {
+      "id": "r2_25206c221277",
+      "artist": "Rigo Tovar",
+      "before": "No Que No YouTube",
+      "after": "No Que No"
+    },
+    {
+      "id": "r2_8649f1af7c35",
+      "artist": "Rihanna",
+      "before": "California King Bed - HD (",
+      "after": "California King Bed - HD"
+    },
+    {
+      "id": "r2_6ecac90a68f7",
+      "artist": "Rihanna",
+      "before": "Don't Stop the Music - HD (",
+      "after": "Don't Stop the Music - HD"
+    },
+    {
+      "id": "r2_48d5fbb8be62",
+      "artist": "Rihanna",
+      "before": "Only Girl (In the World) - HD (",
+      "after": "Only Girl (In the World) - HD"
+    },
+    {
+      "id": "r2_fe2d1f01be65",
+      "artist": "Rihanna",
+      "before": "Stay - HD (",
+      "after": "Stay - HD"
+    },
+    {
+      "id": "r2_9a83b1678da6",
+      "artist": "Roberto Carlos",
+      "before": "Un Millon de Amigos - Roberto Carlos - HQ",
+      "after": "Un Millon de Amigos"
+    },
+    {
+      "id": "r2_6b3c31256d59",
+      "artist": "Samo",
+      "before": "Sin Ti - Samo - HQ",
+      "after": "Sin Ti"
+    },
+    {
+      "id": "r2_f0d8af167bbc",
+      "artist": "Sandoval",
+      "before": "La Noche (",
+      "after": "La Noche"
+    },
+    {
+      "id": "r2_365bcdbc189c",
+      "artist": "Selena",
+      "before": "TU SOLO TU SELENA ♫♪ ♫♪",
+      "after": "TU SOLO TU SELENA"
+    },
+    {
+      "id": "r2_458ef55268ed",
+      "artist": "Selena Gomez",
+      "before": "Dices Selena Gomez Instrumental",
+      "after": "Dices Selena Gomez"
+    },
+    {
+      "id": "r2_a70e91fe9734",
+      "artist": "Selena Gomez",
+      "before": "Hit The Lights [Instrumental- ]",
+      "after": "Hit The Lights"
+    },
+    {
+      "id": "r2_b8e2bd750881",
+      "artist": "Selena Gomez",
+      "before": "Love Will Remember [Official - Instrumental]",
+      "after": "Love Will Remember"
+    },
+    {
+      "id": "r2_33e5c9b2c604",
+      "artist": "Selena Gomez",
+      "before": "who says lyrics",
+      "after": "who says"
+    },
+    {
+      "id": "r2_7a17e31e9d80",
+      "artist": "Sergio Vega",
+      "before": "Disculpe usted YouTube",
+      "after": "Disculpe Usted"
+    },
+    {
+      "id": "r2_7a00649f0b5b",
+      "artist": "Shakira",
+      "before": "Gitana, lyrics",
+      "after": "Gitana"
+    },
+    {
+      "id": "r2_725b6d516e01",
+      "artist": "Simple Plan",
+      "before": "I'm Just A Kid [ - Instrumental]",
+      "after": "I'm Just A Kid"
+    },
+    {
+      "id": "r2_89b407cfb794",
+      "artist": "Simple Plan",
+      "before": "Summer Paradise - ft. Sean Paul - LYRICS -INSTRUMENTAL",
+      "after": "Summer Paradise - ft. Sean Paul"
+    },
+    {
+      "id": "r2_b7251b6594d9",
+      "artist": "Simple Plan",
+      "before": "Untitled [ - Instrumental]",
+      "after": "Untitled"
+    },
+    {
+      "id": "r2_edc211d181f8",
+      "artist": "Simple Plan",
+      "before": "When I'm Gone [ - Instrumental]",
+      "after": "When I'm Gone"
+    },
+    {
+      "id": "r2_77bc7a4ff696",
+      "artist": "Soda Stereo",
+      "before": "De musica ligera s Letras Lyrics - www.Letras .com",
+      "after": "De musica ligera"
+    },
+    {
+      "id": "r2_140990b41f1b",
+      "artist": "Soda Stereo",
+      "before": "Profugos s Letras Lyrics - www.Letras .com",
+      "after": "Profugos"
+    },
+    {
+      "id": "r2_7ffe25a113aa",
+      "artist": "Soda Stereo",
+      "before": "UN MISIL EN MI PLACARD - - SODA STEREO - amar",
+      "after": "UN MISIL EN MI PLACARD SODA STEREO - amar"
+    },
+    {
+      "id": "r2_151f5557095a",
+      "artist": "Thalia",
+      "before": "TE PERDISTE MI AMOR - - THALIA Y PRINCE ROYCE",
+      "after": "TE PERDISTE MI AMOR THALIA Y PRINCE ROYCE"
+    },
+    {
+      "id": "r2_ca6ba7ffa798",
+      "artist": "Timbiriche",
+      "before": "MAMÁ - copia",
+      "after": "MAMÁ"
+    },
+    {
+      "id": "r2_62f7f4721728",
+      "artist": "Tito El Bambino",
+      "before": "Marc Anthony - Por Que Les Mientes - HQ",
+      "after": "Marc Anthony - Por Que Les Mientes"
+    },
+    {
+      "id": "r2_4ebd98c62309",
+      "artist": "Whitney Houston",
+      "before": "all at once - whitney houston instrumental",
+      "after": "all at once"
+    },
+    {
+      "id": "r2_dd12fad1d56c",
+      "artist": "Yahir",
+      "before": "La locura - Yahir - Demo",
+      "after": "La locura"
+    },
+    {
+      "id": "r2_0aa0afcbc6e2",
+      "artist": "Yahir",
+      "before": "VIVIR ASI ES MORIR DE AMOR - YAHIR www.midiexitos.com",
+      "after": "VIVIR ASI ES MORIR DE AMOR"
+    },
+    {
+      "id": "r2_f7639f19372b",
+      "artist": "Yuri",
+      "before": "EL TRISTE - YURI Medio tono abajo - www.midiexitos.com",
+      "after": "EL TRISTE - YURI Medio tono abajo"
+    },
+    {
+      "id": "r2_ab5b9d86b9b4",
+      "artist": "Zoe",
+      "before": "Dead - Zoe (Cvr)",
+      "after": "Dead"
+    },
+    {
+      "id": "r2_680bc2dc77d8",
+      "artist": "Zoe",
+      "before": "Luna - Zoe (Cvr)",
+      "after": "Luna"
+    },
+    {
+      "id": "r2_be109890449c",
+      "artist": "Zoe",
+      "before": "Paula - Zoe (Cvr)",
+      "after": "Paula"
+    },
+    {
+      "id": "r2_a7ec5a2e6f73",
+      "artist": "Zoe",
+      "before": "Sombras - Zoe (Cvr)",
+      "after": "Sombras"
+    },
+    {
+      "id": "r2_d74ffb2769f6",
+      "artist": "Zoe",
+      "before": "Via Lactea - Zoe (Cvr)",
+      "after": "Via Lactea"
+    },
+    {
+      "id": "r2_977a20025fa4",
+      "artist": "Zoe",
+      "before": "Love (Vesion )",
+      "after": "Love"
+    }
+  ],
+  "mode_change_details": [
+    {
+      "id": "r2_d28183bb3f65",
+      "artist": "3Ball MTY",
+      "title": "Porque El Amor Manda (ft. America Sierra)",
+      "before": "anime",
+      "after": ""
+    }
+  ]
+}

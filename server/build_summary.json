@@ -1,16 +1,16 @@
 {
-  "total_songs": 4515,
-  "r2_files": 4515,
-  "updated_at": "2026-10-19",
-  "updated_by": "scripts/import_party_tyme.js + scripts/apply_genre_overrides.js",
+  "total_songs": 4281,
+  "r2_files": 4281,
+  "updated_at": "2026-12-23",
+  "updated_by": "db_repair (overrides + titles + dedup)",
   "genres": {
-    "pop": 2180,
-    "ranchera": 775,
-    "balada": 520,
-    "banda": 407,
-    "rock": 250,
-    "cumbia": 191,
-    "reggaeton": 189,
-    "electronica": 3
+    "balada": 1033,
+    "pop": 1013,
+    "ranchera": 778,
+    "banda": 545,
+    "rock": 340,
+    "cumbia": 325,
+    "reggaeton": 229,
+    "electronica": 18
   }
 }
