@@ -809,6 +809,10 @@ const MainMenu = (function () {
     isMusicEnabled: () => musicOn,
     isReducedMotion: () => reducedMotion,
     isQuickSongs: () => quickSongs,
+    syncQuickSongs: (val) => {
+      quickSongs = !!val;
+      writeBool(STORAGE.quickSongs, quickSongs);
+    },
   };
 })();
 

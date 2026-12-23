@@ -120,9 +120,9 @@ function animateLobbyWelcome() {
 //  ROUND SPLASH CEREMONY
 // ════════════════════════════════════════════
 const ROUND_SPLASH_DATA = [
-  { number: 'RONDA 1', title: 'Tu Elección, Tu Condena',  subtitle: 'La ruleta decide quién canta primero' },
-  { number: 'RONDA 2', title: 'Fuego Cruzado',           subtitle: 'Asigna canciones a tus rivales' },
-  { number: 'RONDA 3', title: 'Apagón Mental',           subtitle: 'Canta de memoria o muere en el intento' },
+  { number: 'RONDA 1', title: 'Tu Elección, Tu Condena',  subtitle: 'Reto en vivo (+20 pts) · ¡1 tomate gratis por jugador!' },
+  { number: 'RONDA 2', title: 'Fuego Cruzado',           subtitle: '≥75: Revancha +20 · ≤45: Fuego Cruzado +15' },
+  { number: 'RONDA 3 · ×1.5', title: 'Apagón Mental — FINAL', subtitle: 'Votos ×1.5 · Doble apagón (+20 pts si sobrevives)' },
 ];
 
 function showRoundSplash(round, callback) {

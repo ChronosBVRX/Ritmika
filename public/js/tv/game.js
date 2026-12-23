@@ -58,11 +58,23 @@ function ensureChallengeHud() {
   return hud;
 }
 
-function showChallengeHud(text) {
+function showChallengeHud(text, kind) {
   const hud = ensureChallengeHud();
   const textEl = document.getElementById('active-challenge-hud-text');
+  const iconEl = hud ? hud.querySelector('.rfx-ach-icon') : null;
+  const labelEl = hud ? hud.querySelector('.rfx-ach-label') : null;
+  const isBlackout = kind === 'blackout';
+  if (iconEl) {
+    iconEl.innerHTML = isBlackout
+      ? '<img src="./assets/badge_blackout_survivor.webp" alt="Apagón" style="width:24px;height:24px;object-fit:contain;vertical-align:middle;" />'
+      : '🎭';
+  }
+  if (labelEl) labelEl.textContent = isBlackout ? 'APAGÓN +20' : 'RETO +20';
   if (textEl) textEl.textContent = text || '';
-  if (hud) hud.classList.remove('hidden');
+  if (hud) {
+    hud.classList.toggle('is-blackout-hud', isBlackout);
+    hud.classList.remove('hidden');
+  }
 }
 
 function hideChallengeHud() {
@@ -256,9 +268,11 @@ async function startRoulette(skipIntro = false) {
 
   // Update round badge and heading
   const labels = typeof getModeRoundLabels === 'function' ? getModeRoundLabels() : null;
-  const badges = labels ? labels.badges : ['Ronda 1 — Tu Elección, Tu Condena', 'Ronda 2 — Fuego Cruzado', 'Ronda 3 — Apagón Mental'];
-  document.getElementById('roulette-round-badge').querySelector('span:last-child').textContent = badges[state.round - 1] || 'Ronda Final';
-  const headings = labels ? labels.headings : ['¿Quién canta primero?', 'Asignen canciones a sus rivales...', '¿Quién sobrevive al apagón?'];
+  const badges = labels ? labels.badges : ['Ronda 1 — Tu Elección, Tu Condena', 'Ronda 2 — Fuego Cruzado', 'Ronda 3 — FINAL ×1.5 · Apagón Mental'];
+  const badgeEl = document.getElementById('roulette-round-badge');
+  badgeEl.querySelector('span:last-child').textContent = badges[state.round - 1] || 'Ronda Final';
+  badgeEl.classList.toggle('is-final-round', state.round === 3);
+  const headings = labels ? labels.headings : ['¿Quién canta primero?', 'Asignen canciones a sus rivales...', '¡FINAL ×1.5! ¿Quién sobrevive al apagón?'];
   document.getElementById('roulette-heading').textContent = (state.round === 2 && !needsR2Assign)
     ? '¿A quién le toca su canción asignada?'
     : (headings[state.round - 1] || '¿Quién sigue?');
@@ -710,6 +724,7 @@ document.getElementById('go-karaoke-btn').addEventListener('click', () => {
 let timerInterval   = null;
 let challengeFired  = false;
 let blackoutFired   = false;
+let blackoutSecondFired = false;
 let blackoutTimeout = null;
 let karaokeGeneration = 0;
 let songEnded = false;
@@ -1011,10 +1026,24 @@ async function startKaraoke(player, song) {
   const av = getAvatar(player.avatarId);
   document.getElementById('hud-singer-avatar-img').src = av.img;
   document.getElementById('hud-singer-name').textContent = player.name;
-  document.getElementById('hud-round-label').textContent = 'Ronda ' + state.round;
+  const roundHudEl = document.getElementById('hud-round-label');
+  if (roundHudEl) {
+    if (state.round === 3) {
+      roundHudEl.innerHTML = '<img src="./assets/badge_final_x15.webp" alt="×1.5" class="rfx-final-chip-icon" /> Ronda 3 · FINAL ×1.5';
+      roundHudEl.classList.add('is-final-round');
+    } else if (state.round === 2) {
+      roundHudEl.innerHTML = '<img src="./assets/badge_r2_revenge.webp" alt="Fuego Cruzado" class="rfx-final-chip-icon" /> Ronda 2 · Fuego Cruzado';
+      roundHudEl.classList.remove('is-final-round');
+    } else {
+      roundHudEl.textContent = 'Ronda ' + state.round;
+      roundHudEl.classList.remove('is-final-round');
+    }
+  }
 
   challengeFired = false;
   blackoutFired = false;
+  blackoutSecondFired = false;
+  state.blackoutTriggeredCount = 0;
   document.body.classList.remove('scoreboard-open');
   resetSongChallenge();
   state.tomatazoCounts = {};
@@ -1405,14 +1434,27 @@ function startKaraokeTimer(video, song) {
       fireChallenge();
     }
 
-    // Ronda 3: apagón con el mismo criterio, nunca después de 1:30.
-    const blackoutAt = Math.min(90, Math.max(30, duration * 0.4));
+    // Ronda 3: primer apagón (35%, mín 25s, máx 1:10) + segundo apagón en canciones >= 105s (~68%).
+    const blackoutAt = Math.min(70, Math.max(25, duration * 0.35));
     if (state.round === 3 && !blackoutFired && elapsed >= blackoutAt) {
       blackoutFired = true;
+      state.blackoutTriggeredCount = 1;
       if (state.gameMode === 'emo') {
         fireEmoRain();
       } else {
-        fireBlackout();
+        fireBlackout(1);
+      }
+      activateBlackoutSurvivalChallenge();
+    }
+
+    const secondBlackoutAt = Math.min(duration - 18, Math.max(blackoutAt + 28, duration * 0.68));
+    if (state.round === 3 && blackoutFired && !blackoutSecondFired && duration >= 105 && elapsed >= secondBlackoutAt) {
+      blackoutSecondFired = true;
+      state.blackoutTriggeredCount = 2;
+      if (state.gameMode === 'emo') {
+        fireEmoRain();
+      } else {
+        fireBlackout(2);
       }
     }
 
@@ -1428,12 +1470,19 @@ function startKaraokeTimer(video, song) {
 
 function fireChallenge() {
   const reto = drawChallenge();
-  state.currentChallenge = { id: reto.id, text: reto.text, round: 1, startedAt: Date.now() };
+  state.currentChallenge = {
+    id: reto.id,
+    text: reto.text,
+    kind: 'challenge',
+    bonus: CHALLENGE_BONUS,
+    round: state.round || 1,
+    startedAt: Date.now(),
+  };
   state.challengeVotes = [];
   state.challengeVotedBy = new Set();
 
   document.getElementById('challenge-text').textContent = reto.text;
-  showChallengeHud(reto.text);
+  showChallengeHud(reto.text, 'challenge');
 
   const banner = document.getElementById('challenge-banner');
   anime({
@@ -1451,10 +1500,10 @@ function fireChallenge() {
     socket.emit('tv:broadcast', {
       roomCode: state.roomCode,
       event: 'CHALLENGE_START',
-      data: { id: reto.id, text: reto.text, round: 1 },
+      data: { id: reto.id, text: reto.text, kind: 'challenge', bonus: CHALLENGE_BONUS, round: state.round || 1 },
     });
   }
-  updateTicker(`🎭 Reto activo: ${reto.text}`);
+  updateTicker(`🎭 Reto activo (+${CHALLENGE_BONUS} pts): ${reto.text}`);
 
   setTimeout(() => {
     anime({ targets: banner, opacity: [1, 0], translateY: [0, 60], duration: 400, easing: 'easeInCubic' });
@@ -1503,13 +1552,46 @@ function fireEmoRain() {
   }, 12000);
 }
 
-function fireBlackout() {
+function activateBlackoutSurvivalChallenge() {
+  if (state.currentChallenge) return;
+  const text = state.gameMode === 'emo'
+    ? '¿Sobrevivió a la lluvia dramática sin perder el flow?'
+    : '¿Sobrevivió al apagón cantando sin letra?';
+  state.currentChallenge = {
+    id: 'blackout_r3',
+    text,
+    kind: 'blackout',
+    bonus: BLACKOUT_SURVIVE_BONUS,
+    round: 3,
+    startedAt: Date.now(),
+  };
+  state.challengeVotes = [];
+  state.challengeVotedBy = new Set();
+  showChallengeHud(text, 'blackout');
+  if (state.roomCode) {
+    socket.emit('tv:broadcast', {
+      roomCode: state.roomCode,
+      event: 'CHALLENGE_START',
+      data: { id: 'blackout_r3', text, kind: 'blackout', bonus: BLACKOUT_SURVIVE_BONUS, round: 3 },
+    });
+  }
+  updateTicker(`🌑 ¡Sobrevive al apagón! (+${BLACKOUT_SURVIVE_BONUS} pts si la banda lo aprueba)`);
+}
+
+function fireBlackout(occurrence) {
+  const occ = occurrence || 1;
   const video = document.getElementById('karaoke-video');
   const lyrics = document.getElementById('lyrics-text');
   const karaokeScreen = document.getElementById('karaoke-screen');
+  const banner = document.getElementById('blackout-banner');
 
   sting('sting_blackout', 0.55);
   if (karaokeScreen) karaokeScreen.classList.add('rfx-blackout');
+  if (banner) {
+    banner.classList.toggle('is-second', occ >= 2);
+    const titleEl = banner.querySelector('.blackout-title');
+    if (titleEl) titleEl.textContent = occ >= 2 ? '¡APAGÓN FINAL ×2!' : '¡APAGÓN MENTAL!';
+  }
 
   // Show blackout banner
   anime({
@@ -1522,13 +1604,15 @@ function fireBlackout() {
   document.getElementById('np-artist').classList.add('blackout');
   if (video) video.style.filter = 'brightness(0.05)';
 
-  const blackoutDuration = 5000 + Math.random() * 5000;
+  if (blackoutTimeout) { clearTimeout(blackoutTimeout); blackoutTimeout = null; }
+  const blackoutDuration = occ >= 2 ? (6000 + Math.random() * 2500) : (6000 + Math.random() * 3000);
   blackoutTimeout = setTimeout(() => {
     blackoutTimeout = null;
     anime({ targets: '#blackout-banner', scale: [1, 0], duration: 400, easing: 'easeInCubic' });
     lyrics.classList.remove('blackout');
     document.getElementById('np-artist').classList.remove('blackout');
     if (karaokeScreen) karaokeScreen.classList.remove('rfx-blackout');
+    if (banner) banner.classList.remove('is-second');
     if (video) video.style.filter = '';
     try { UISounds.playToneSweep(320, 960, 0.28, 0.1); } catch (e) {}
   }, blackoutDuration);
@@ -1575,9 +1659,11 @@ function endSong(player) {
   const challengeYes = challengeVotes.filter(v => v.completed).length;
   const challengeTotal = challengeVotes.length;
   const challengePassed = !!state.currentChallenge && challengeTotal > 0 && challengeYes >= Math.ceil(challengeTotal / 2);
-  const challengeBonus = challengePassed ? 15 : 0;
+  const challengeKind = state.currentChallenge ? (state.currentChallenge.kind || 'challenge') : null;
+  const challengeBonusValue = state.currentChallenge ? (state.currentChallenge.bonus || CHALLENGE_BONUS) : CHALLENGE_BONUS;
+  const challengeBonus = challengePassed ? challengeBonusValue : 0;
   const challengeResult = state.currentChallenge
-    ? { text: state.currentChallenge.text, total: challengeTotal, yes: challengeYes, passed: challengePassed, bonus: challengeBonus }
+    ? { text: state.currentChallenge.text, kind: challengeKind, total: challengeTotal, yes: challengeYes, passed: challengePassed, bonus: challengeBonus }
     : null;
 
   const tomatoCount = state.tomatazoCounts[player.socketId] || 0;
@@ -1594,15 +1680,15 @@ function endSong(player) {
       (assignment.attackerPlayerId && p.playerId === assignment.attackerPlayerId)
     ) || null;
     if (revengeAttacker && revengeAttacker.socketId !== player.socketId) {
-      if (avgScore >= 80) {
-        revengeBonus = 15;
-        attackerDelta = -10;
+      if (avgScore >= R2_REVENGE_THRESHOLD) {
+        revengeBonus = R2_REVENGE_BONUS;
+        attackerDelta = -R2_REVENGE_PENALTY;
         revenge = {
           type: 'revenge', bonus: revengeBonus, attackerName: revengeAttacker.name,
           attackerDelta, text: 'Revancha',
         };
-      } else if (avgScore <= 30) {
-        attackerDelta = 5;
+      } else if (avgScore <= R2_CROSSFIRE_THRESHOLD) {
+        attackerDelta = R2_CROSSFIRE_BONUS;
         revenge = {
           type: 'crossfire', bonus: 0, attackerName: revengeAttacker.name,
           attackerDelta, text: 'Fuego cruzado',
@@ -1611,7 +1697,9 @@ function endSong(player) {
     }
   }
 
-  const finalScore = Math.max(0, avgScore + challengeBonus - tomatoPenalty + revengeBonus);
+  const roundMultiplier = state.round === 3 ? ROUND3_MULTIPLIER : 1;
+  const basePoints = Math.round(avgScore * roundMultiplier);
+  const finalScore = Math.max(0, basePoints + challengeBonus - tomatoPenalty + revengeBonus);
 
   hideChallengeHud();
   const challengeBanner = document.getElementById('challenge-banner');
@@ -1630,7 +1718,14 @@ function endSong(player) {
   socket.emit('tv:broadcast', {
     roomCode: state.roomCode,
     event: 'SCORE_UPDATE',
-    data: { players: state.players.map(p => ({ socketId: p.socketId, score: p.score || 0, name: p.name })) },
+    data: {
+      players: state.players.map(p => ({
+        socketId: p.socketId,
+        score: p.score || 0,
+        name: p.name,
+        freeTomatoes: (state.freeTomatoes && (state.freeTomatoes[p.playerId] ?? state.freeTomatoes[p.socketId])) ?? 0,
+      })),
+    },
   });
 
   if (singerVotes.length === 0) {
@@ -1669,30 +1764,48 @@ function endSong(player) {
   if (challengeResult) {
     const challengeRow = document.createElement('div');
     challengeRow.className = 'mt-3 p-3 rounded-xl text-center';
+    const isBo = challengeResult.kind === 'blackout';
     challengeRow.style.cssText = `background:${challengePassed ? '#22c55e22' : '#ef444422'}; border:1px solid ${challengePassed ? '#22c55e66' : '#ef444466'};`;
-    challengeRow.innerHTML = `<p class="font-bold text-xs" style="color:${challengePassed ? '#4ade80' : '#fca5a5'}; letter-spacing:.12em;">🎭 RETO ${challengePassed ? 'CUMPLIDO +15' : 'NO CUMPLIDO'}</p><p class="text-xs mt-1" style="color:#94a3b8;">${escapeHtml(challengeResult.text)} · ${challengeYes}/${challengeTotal} votos</p>`;
+    const iconHtml = isBo
+      ? '<img src="./assets/badge_blackout_survivor.webp" alt="Apagón" class="rfx-score-chip-icon" />'
+      : '🎭';
+    const labelText = isBo
+      ? (challengePassed ? `APAGÓN SUPERADO +${challengeBonusValue}` : 'NO SOBREVIVIÓ AL APAGÓN')
+      : (challengePassed ? `RETO CUMPLIDO +${challengeBonusValue}` : 'RETO NO CUMPLIDO');
+    challengeRow.innerHTML = `<p class="font-bold text-xs flex items-center justify-center gap-1" style="color:${challengePassed ? '#4ade80' : '#fca5a5'}; letter-spacing:.12em;">${iconHtml} ${labelText}</p><p class="text-xs mt-1" style="color:#94a3b8;">${escapeHtml(challengeResult.text)} · ${challengeYes}/${challengeTotal} votos</p>`;
     list.appendChild(challengeRow);
   }
 
   if (revenge) {
     const revengeRow = document.createElement('div');
     revengeRow.className = 'mt-3 p-3 rounded-xl text-center';
-    const revColor = revenge.type === 'revenge' ? '#22c55e' : '#a855f7';
+    const revColor = revenge.type === 'revenge' ? '#22c55e' : '#f97316';
     revengeRow.style.cssText = `background:${revColor}22; border:1px solid ${revColor}66;`;
     const revLabel = revenge.type === 'revenge'
-      ? `⚔️ REVANCHA +${revenge.bonus}`
-      : `🔥 FUEGO CRUZADO +${revenge.attackerDelta}`;
+      ? `REVANCHA +${revenge.bonus}`
+      : `FUEGO CRUZADO +${revenge.attackerDelta}`;
     const revDetail = revenge.type === 'revenge'
       ? `Asignada por ${escapeHtml(revenge.attackerName)} · pierde ${Math.abs(revenge.attackerDelta)}`
       : `Asignada por ${escapeHtml(revenge.attackerName)} · se lleva +${revenge.attackerDelta}`;
-    revengeRow.innerHTML = `<p class="font-bold text-xs" style="color:${revColor}; letter-spacing:.12em;">${revLabel}</p><p class="text-xs mt-1" style="color:#94a3b8;">${revDetail}</p>`;
+    revengeRow.innerHTML = `<p class="font-bold text-xs flex items-center justify-center gap-1" style="color:${revColor}; letter-spacing:.12em;"><img src="./assets/badge_r2_revenge.webp" alt="" class="rfx-score-chip-icon" /> ${revLabel}</p><p class="text-xs mt-1" style="color:#94a3b8;">${revDetail}</p>`;
     list.appendChild(revengeRow);
   }
 
   const totalRow = document.createElement('div');
   totalRow.className = 'mt-4 p-3 rounded-xl text-center';
-  totalRow.style.cssText = 'background:#ec489922; border:1px solid #ec489966; opacity:0; transform:scale(0.8);';
-  totalRow.innerHTML = `<p class="font-bold" style="color:#64748b;">TOTAL DE LA CANCIÓN</p><p id="total-score-display" class="text-4xl font-black" style="color:#ec4899;">0</p><p class="text-xs mt-1" style="color:#94a3b8;">Votos ${avgScore}${challengeResult ? ` · Reto ${challengeBonus ? '+' + challengeBonus : '0'}` : ''}${tomatoPenalty ? ` · Tomates −${tomatoPenalty}` : ''}${revengeBonus ? ` · Revancha +${revengeBonus}` : ''}</p>`;
+  totalRow.style.cssText = roundMultiplier > 1
+    ? 'background:linear-gradient(135deg,#ffe60022,#ec489922); border:2px solid #ffe60088; opacity:0; transform:scale(0.8);'
+    : 'background:#ec489922; border:1px solid #ec489966; opacity:0; transform:scale(0.8);';
+  const multBadge = roundMultiplier > 1
+    ? `<img src="./assets/badge_final_x15.webp" alt="×1.5 FINAL" class="rfx-score-final-badge" /> `
+    : '';
+  const voteFormula = roundMultiplier > 1
+    ? `Votos ${avgScore} × ${roundMultiplier} = ${basePoints}`
+    : `Votos ${avgScore}`;
+  const bonusLabel = challengeResult
+    ? ` · ${challengeResult.kind === 'blackout' ? 'Apagón' : 'Reto'} ${challengeBonus ? '+' + challengeBonus : '0'}`
+    : '';
+  totalRow.innerHTML = `<p class="font-bold flex items-center justify-center gap-2" style="color:${roundMultiplier > 1 ? '#ffe600' : '#64748b'};">${multBadge}TOTAL DE LA CANCIÓN</p><p id="total-score-display" class="text-4xl font-black" style="color:${roundMultiplier > 1 ? '#ffe600' : '#ec4899'};">0</p><p class="text-xs mt-1" style="color:#94a3b8;">${voteFormula}${bonusLabel}${tomatoPenalty ? ` · Tomates −${tomatoPenalty}` : ''}${revengeBonus ? ` · Revancha +${revengeBonus}` : ''}</p>`;
   list.appendChild(totalRow);
 
   const totalDelay = 300 + singerVotes.length * 250 + 300;
@@ -1725,6 +1838,8 @@ function endSong(player) {
       performerSocketId: player.socketId,
       performerName: player.name,
       average: avgScore,
+      multiplier: roundMultiplier,
+      basePoints,
       challenge: challengeResult,
       tomatoCount,
       tomatoPenalty,
@@ -2483,7 +2598,7 @@ function showPodium() {
       if(podiumToRemove&&podiumToRemove.parentNode) podiumToRemove.parentNode.removeChild(podiumToRemove);
       UISounds.click();
       state.round=0;state.players=[];state.votes=[];state.currentSingerIdx=0;
-      state.singerQueue=[];state.audioSabotageCount=0;state.tomatazoCounts={};state.sabotageCounts={};state.assignedSongs={};state.assignedBy=new Set();state.r2AssignmentsDone=false;window.round2Songs=[];state.currentChallenge=null;state.currentAssignment=null;state.songLimitSeconds=null;state.songStartOffset=0;state.challengeVotes=[];state.challengeVotedBy=new Set();challengeDeck=[];hideChallengeHud();
+      state.singerQueue=[];state.audioSabotageCount=0;state.tomatazoCounts={};state.freeTomatoes={};state.sabotageCounts={};state.blackoutTriggeredCount=0;state.assignedSongs={};state.assignedBy=new Set();state.r2AssignmentsDone=false;window.round2Songs=[];state.currentChallenge=null;state.currentAssignment=null;state.songLimitSeconds=null;state.songStartOffset=0;state.challengeVotes=[];state.challengeVotedBy=new Set();challengeDeck=[];hideChallengeHud();
       socket.emit('tv:create_room');
       showScreen('lobby-screen');
       if (typeof startLobbyIdleLoop === 'function') startLobbyIdleLoop();

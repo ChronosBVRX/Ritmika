@@ -40,6 +40,15 @@ function clearSavedGame() {
 }
 
 const TOMATAZO_COST = 10;
+const FREE_TOMATOES_PER_PLAYER = 1;
+const CHALLENGE_BONUS = 20;
+const BLACKOUT_SURVIVE_BONUS = 20;
+const ROUND3_MULTIPLIER = 1.5;
+const R2_REVENGE_THRESHOLD = 75;
+const R2_REVENGE_BONUS = 20;
+const R2_REVENGE_PENALTY = 15;
+const R2_CROSSFIRE_THRESHOLD = 45;
+const R2_CROSSFIRE_BONUS = 15;
 
 const state = {
   roomCode:   null,
@@ -58,11 +67,13 @@ const state = {
   AUDIO_SABOTAGE_THRESHOLD: 3,
   songQueue:    [],  // songs already used
   tomatazoCounts: {},
+  freeTomatoes: {},
   sabotageCounts: {},
   currentChallenge: null,
   currentAssignment: null,
   songLimitSeconds: null,
   songStartOffset: 0,
+  blackoutTriggeredCount: 0,
   challengeVotes: [],
   challengeVotedBy: new Set(),
   assignedSongs: {}, // targetSocketId → { attackerName, songId }

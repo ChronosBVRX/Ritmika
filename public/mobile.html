@@ -1109,10 +1109,10 @@ function applyMobileModeTheme() {
 
     <!-- Tomatazo -->
     <button id="tomatazo-btn" class="action-btn btn-primary text-left flex items-center gap-3">
-      <span class="text-2xl">🍅</span>
+      <img id="tomatazo-btn-icon" src="./assets/badge_free_tomato.webp" alt="Tomatazo" style="width:36px;height:36px;object-fit:contain;flex-shrink:0;" />
       <div>
-        <p class="font-black">¡Tomatazo! <span id="tomatazo-cost-label" class="text-xs font-bold" style="color:#fca5a5;">(-10 pts)</span></p>
-        <p class="text-xs opacity-70" id="tomatazo-remaining">3 tomates · −15 pts al rival</p>
+        <p class="font-black">¡Tomatazo! <span id="tomatazo-cost-label" class="text-xs font-bold" style="color:#ffe600;">(GRATIS ×1)</span></p>
+        <p class="text-xs opacity-70" id="tomatazo-remaining">1 gratis + 2 extra · −15 pts al rival</p>
       </div>
       <div class="ml-auto flex gap-1" id="tomatazo-pips">
         <span class="w-3 h-3 rounded-full bg-white opacity-80"></span>
@@ -1139,7 +1139,7 @@ function applyMobileModeTheme() {
       ¿CÓMO LO HIZO?
     </p>
     <div id="challenge-vote-block" class="hidden">
-      <p class="challenge-vote-title">🎭 ¿CUMPLIÓ EL RETO?</p>
+      <p id="challenge-vote-title" class="challenge-vote-title">🎭 ¿CUMPLIÓ EL RETO? (+20 pts)</p>
       <p id="challenge-vote-text" class="challenge-vote-text"></p>
       <div class="grid grid-cols-2 gap-2 mt-2">
         <button id="challenge-yes" class="challenge-vote-btn yes">✅ SÍ</button>
@@ -1179,7 +1179,7 @@ function applyMobileModeTheme() {
   <div class="text-center py-4">
     <span class="text-5xl">🎯</span>
     <h2 class="text-2xl font-black mt-2" style="color:#facc15;">Fuego Cruzado</h2>
-    <p class="text-sm mt-1" style="color:#64748b;">Elige a quién atacar y con qué canción</p>
+    <p class="text-sm mt-1" style="color:#64748b;">Elige víctima y canción · ≥75: Revancha +20 · ≤45: +15 para ti</p>
     <p id="assign-flow-status" class="text-xs mt-2" style="color:#94a3b8;"></p>
   </div>
 
@@ -1327,6 +1327,7 @@ const me = {
   genres: [],
   artists: [],
   tomatazosLeft: 3,
+  freeTomatoes: 1,
   hasVoted: false,
   hasVotedChallenge: false,
   currentChallenge: null,
@@ -1466,7 +1467,10 @@ socket.on('game:private', ({ event, data }) => {
 });
 
 socket.on('game:started', () => {
-  showToast('¡La fiesta comenzó! 🎤🔥');
+  me.tomatazosLeft = 3;
+  me.freeTomatoes = 1;
+  updateTomatazoPips();
+  showToast('¡La fiesta comenzó! Tienes 1 tomate GRATIS 🍅');
   goToScreen('screen-controls');
 });
 
@@ -1484,9 +1488,23 @@ socket.on('disconnect', () => {
 function showMobileChallenge(challenge) {
   if (!challenge || !challenge.text) return;
   me.currentChallenge = challenge;
+  const isBo = challenge.kind === 'blackout';
+  const bonus = challenge.bonus || 20;
   const card = document.getElementById('mobile-challenge-card');
+  const head = card ? card.querySelector('.challenge-card-head') : null;
   const text = document.getElementById('mobile-challenge-text');
+  const voteTitle = document.getElementById('challenge-vote-title');
   const voteText = document.getElementById('challenge-vote-text');
+  if (head) {
+    head.innerHTML = isBo
+      ? `<img src="./assets/badge_blackout_survivor.webp" alt="" style="width:20px;height:20px;object-fit:contain;" /><span>Apagón en vivo (+${bonus} pts)</span>`
+      : `<span>🎭</span><span>Reto de la canción (+${bonus} pts)</span>`;
+  }
+  if (voteTitle) {
+    voteTitle.textContent = isBo
+      ? `🌑 ¿SOBREVIVIÓ AL APAGÓN? (+${bonus} pts)`
+      : `🎭 ¿CUMPLIÓ EL RETO? (+${bonus} pts)`;
+  }
   if (text) text.textContent = challenge.text;
   if (voteText) voteText.textContent = challenge.text;
   if (card) card.classList.remove('hidden');
@@ -1509,8 +1527,16 @@ function hideMobileChallenge() {
 
 function showChallengeVote() {
   if (!me.currentChallenge) { hideChallengeVote(); return; }
+  const isBo = me.currentChallenge.kind === 'blackout';
+  const bonus = me.currentChallenge.bonus || 20;
   const block = document.getElementById('challenge-vote-block');
+  const title = document.getElementById('challenge-vote-title');
   const text = document.getElementById('challenge-vote-text');
+  if (title) {
+    title.textContent = isBo
+      ? `🌑 ¿SOBREVIVIÓ AL APAGÓN? (+${bonus} pts)`
+      : `🎭 ¿CUMPLIÓ EL RETO? (+${bonus} pts)`;
+  }
   if (text) text.textContent = me.currentChallenge.text || '';
   if (block) block.classList.remove('hidden');
   const yes = document.getElementById('challenge-yes');
@@ -1666,7 +1692,21 @@ function handleGameEvent(event, data) {
     case 'ROUND_INFO':
       {
         const roundLabel = document.getElementById('round-label');
-        if (roundLabel) roundLabel.textContent = `Ronda ${data.round}`;
+        if (roundLabel) {
+          if (data.round === 3) {
+            roundLabel.innerHTML = 'Ronda 3 · <span style="color:#ffe600;">×1.5 FINAL</span>';
+            roundLabel.style.borderColor = '#ffe60099';
+            roundLabel.style.color = '#ffe600';
+          } else if (data.round === 2) {
+            roundLabel.textContent = 'Ronda 2 · Fuego Cruzado';
+            roundLabel.style.borderColor = '#f9731688';
+            roundLabel.style.color = '#fdba74';
+          } else {
+            roundLabel.textContent = `Ronda ${data.round}`;
+            roundLabel.style.borderColor = '#22d3ee66';
+            roundLabel.style.color = '#22d3ee';
+          }
+        }
       }
       break;
 
@@ -1714,17 +1754,22 @@ function handleGameEvent(event, data) {
     case 'SCORE_UPDATE':
       if (data && data.players) {
         const myUpdate = data.players.find(p => p.socketId === socket.id);
-        if (myUpdate && myUpdate.score !== undefined) {
-          const prevScore = typeof me.score === 'number' ? me.score : 0;
-          const diff = prevScore - myUpdate.score;
-          if (diff > 0) {
-            showToast(`🍅 Perdiste ${diff} pts por tomatazo!`);
-            UISounds.playTone(200, 0.15, 'square', 0.08);
-            if (navigator.vibrate) navigator.vibrate([50, 30, 80]);
+        if (myUpdate) {
+          if (typeof myUpdate.freeTomatoes === 'number') {
+            me.freeTomatoes = myUpdate.freeTomatoes;
           }
-          me.score = myUpdate.score;
-          const scoreDisp = document.getElementById('my-score-display');
-          if (scoreDisp) scoreDisp.textContent = myUpdate.score + ' pts';
+          if (myUpdate.score !== undefined) {
+            const prevScore = typeof me.score === 'number' ? me.score : 0;
+            const diff = prevScore - myUpdate.score;
+            if (diff > 0) {
+              showToast(`🍅 Perdiste ${diff} pts por tomatazo!`);
+              UISounds.playTone(200, 0.15, 'square', 0.08);
+              if (navigator.vibrate) navigator.vibrate([50, 30, 80]);
+            }
+            me.score = myUpdate.score;
+            const scoreDisp = document.getElementById('my-score-display');
+            if (scoreDisp) scoreDisp.textContent = myUpdate.score + ' pts';
+          }
           updateTomatazoPips();
         }
       }
@@ -1917,11 +1962,16 @@ function updateContextCard(event, data) {
       document.getElementById('mobile-timer-bar')?.classList.add('hidden');
 
       const isHost = isVip();
+      const mult = (data && data.multiplier) ? data.multiplier : 1;
+      const votePart = mult > 1
+        ? `Votos ${data.average}×${mult}=${data.basePoints ?? Math.round((data.average || 0) * mult)}`
+        : `Votos ${data.average}`;
+      const chTag = (data && data.challenge && data.challenge.kind === 'blackout') ? 'Apagón' : 'Reto';
       const breakdown = (data && data.total != null)
-        ? `<p class="text-xs mt-2" style="color:#e2e8f0;">Votos ${data.average}${data.challenge ? ` · Reto ${data.challenge.bonus ? '+' + data.challenge.bonus : '0'}` : ''}${data.tomatoPenalty ? ` · Tomates −${data.tomatoPenalty}` : ''}${data.revenge ? ` · ${data.revenge.type === 'revenge' ? 'Revancha +' + data.revenge.bonus : 'Fuego cruzado +' + data.revenge.attackerDelta}` : ''} · <b>Total ${data.total}</b></p>`
+        ? `<p class="text-xs mt-2" style="color:#e2e8f0;">${votePart}${data.challenge ? ` · ${chTag} ${data.challenge.bonus ? '+' + data.challenge.bonus : '0'}` : ''}${data.tomatoPenalty ? ` · Tomates −${data.tomatoPenalty}` : ''}${data.revenge ? ` · ${data.revenge.type === 'revenge' ? 'Revancha +' + data.revenge.bonus : 'Fuego cruzado +' + data.revenge.attackerDelta}` : ''} · <b>Total ${data.total}</b></p>`
         : '';
       const challengeMsg = (data && data.challenge)
-        ? `<p class="text-xs mt-1" style="color:${data.challenge.passed ? '#4ade80' : '#fca5a5'};">${data.challenge.passed ? '🎭 Reto cumplido +' + data.challenge.bonus : '🎭 Reto no cumplido'}</p>`
+        ? `<p class="text-xs mt-1" style="color:${data.challenge.passed ? '#4ade80' : '#fca5a5'};">${data.challenge.passed ? (data.challenge.kind === 'blackout' ? '🌑 Apagón superado +' : '🎭 Reto cumplido +') + data.challenge.bonus : (data.challenge.kind === 'blackout' ? '🌑 No sobrevivió al apagón' : '🎭 Reto no cumplido')}</p>`
         : '';
 
       if (isHost) {
@@ -2693,9 +2743,10 @@ document.querySelectorAll('.emoji-btn').forEach(btn => {
 
 // Tomatazo button
 document.getElementById('tomatazo-btn').addEventListener('click', () => {
-  const cost = 10;
+  const isFree = (me.freeTomatoes || 0) > 0;
+  const cost = isFree ? 0 : 10;
   if (me.tomatazosLeft <= 0) return;
-  if ((me.score || 0) < cost) {
+  if (!isFree && (me.score || 0) < cost) {
     showToast('❌ Puntos insuficientes para tomatazo');
     UISounds.playTone(150, 0.3, 'square', 0.1);
     return;
@@ -2706,6 +2757,7 @@ document.getElementById('tomatazo-btn').addEventListener('click', () => {
   const singerName = document.getElementById('current-singer-name').textContent;
   socket.emit('player:tomatazo', { roomCode: me.roomCode, targetName: singerName, targetSocketId: me.currentSingerSocketId });
 
+  if (isFree) me.freeTomatoes = Math.max(0, (me.freeTomatoes || 0) - 1);
   me.tomatazosLeft--;
   updateTomatazoPips();
 
@@ -2721,7 +2773,7 @@ document.getElementById('tomatazo-btn').addEventListener('click', () => {
     easing: 'easeOutBack',
   });
 
-  showToast(`🍅 ¡Tomatazo lanzado! (-${cost} pts)`);
+  showToast(isFree ? '🍅 ¡Tomatazo GRATIS lanzado! (0 pts)' : `🍅 ¡Tomatazo lanzado! (-${cost} pts)`);
 
   // Flash the cost label
   const costLabel = document.getElementById('tomatazo-cost-label');
@@ -2729,7 +2781,7 @@ document.getElementById('tomatazo-btn').addEventListener('click', () => {
     anime({
       targets: costLabel,
       scale: [1, 1.5, 1],
-      color: ['#fca5a5', '#ef4444', '#fca5a5'],
+      color: ['#ffe600', '#ef4444', '#fca5a5'],
       duration: 600,
       easing: 'easeOutBack',
     });
@@ -2739,14 +2791,30 @@ document.getElementById('tomatazo-btn').addEventListener('click', () => {
 function updateTomatazoPips() {
   const pips = document.querySelectorAll('#tomatazo-pips span');
   const btn = document.getElementById('tomatazo-btn');
+  const costLabel = document.getElementById('tomatazo-cost-label');
+  const iconEl = document.getElementById('tomatazo-btn-icon');
   pips.forEach((pip, i) => {
     pip.style.opacity = i < me.tomatazosLeft ? '0.9' : '0.1';
   });
+  const isFree = (me.freeTomatoes || 0) > 0;
   const cost = 10;
-  const hasEnoughPoints = (me.score || 0) >= cost;
+  const hasEnoughPoints = isFree || (me.score || 0) >= cost;
   const outOfTomatoes = me.tomatazosLeft <= 0;
+  if (costLabel) {
+    if (isFree && !outOfTomatoes) {
+      costLabel.textContent = `(GRATIS ×${me.freeTomatoes})`;
+      costLabel.style.color = '#ffe600';
+    } else {
+      costLabel.textContent = `(-${cost} pts)`;
+      costLabel.style.color = '#fca5a5';
+    }
+  }
+  if (iconEl) {
+    iconEl.src = isFree ? './assets/badge_free_tomato.webp' : './assets/tomato_projectile.webp';
+  }
   document.getElementById('tomatazo-remaining').textContent =
     outOfTomatoes ? '¡Sin tomates!' :
+    isFree ? `¡1 GRATIS sin costo! · −15 pts al rival` :
     !hasEnoughPoints ? `-${cost} pts (puntos insuficientes)` :
     `${me.tomatazosLeft} tomate${me.tomatazosLeft !== 1 ? 's' : ''} restante${me.tomatazosLeft !== 1 ? 's' : ''}`;
   btn.disabled = outOfTomatoes || !hasEnoughPoints;
@@ -3012,6 +3080,7 @@ function renderPodium(data) {
         me.artists = [];
         me.avatarId = null;
         me.tomatazosLeft = 3;
+        me.freeTomatoes = 1;
         me.hasVoted = false;
         if (typeof digits !== 'undefined') digits.forEach(d => d.value = '');
         const inputName = document.getElementById('player-name-input');

@@ -403,6 +403,17 @@ socket.on('tv:player_artists', ({ socketId, playerId, artists }) => {
   updateTicker(`${name} eligió artistas: ${artists.slice(0,3).join(', ')} 🎸`);
 });
 
+function getPlayerFreeKey(p) {
+  return (p && (p.playerId || p.socketId)) || '';
+}
+
+function getFreeTomatoesLeft(p) {
+  state.freeTomatoes = state.freeTomatoes || {};
+  const key = getPlayerFreeKey(p);
+  if (!key) return 0;
+  return state.freeTomatoes[key] !== undefined ? state.freeTomatoes[key] : 0;
+}
+
 socket.on('tv:tomatazo', ({ attackerName, targetName, targetSocketId, attackerSocketId, attackerPlayerId }) => {
   if (votePhaseActive) return;
   const attacker = state.players.find(p => (attackerPlayerId && p.playerId === attackerPlayerId) || p.socketId === attackerSocketId);
@@ -418,21 +429,35 @@ socket.on('tv:tomatazo', ({ attackerName, targetName, targetSocketId, attackerSo
     return;
   }
 
-  const cost = TOMATAZO_COST;
-  if (attacker && attacker.score !== undefined) {
-    if ((attacker.score || 0) < cost) {
-      socket.emit('tv:send_to_player', { hostToken: _hostToken,
-        targetSocketId: attackerSocketId,
-        event: 'TOMATAZO_REJECTED',
-        data: { reason: 'Puntos insuficientes', cost },
-      });
-      return;
+  const freeLeft = attacker ? getFreeTomatoesLeft(attacker) : 0;
+  const usedFree = freeLeft > 0;
+  const cost = usedFree ? 0 : TOMATAZO_COST;
+  if (attacker) {
+    if (usedFree) {
+      state.freeTomatoes = state.freeTomatoes || {};
+      state.freeTomatoes[getPlayerFreeKey(attacker)] = Math.max(0, freeLeft - 1);
+    } else if (attacker.score !== undefined) {
+      if ((attacker.score || 0) < cost) {
+        socket.emit('tv:send_to_player', { hostToken: _hostToken,
+          targetSocketId: attackerSocketId,
+          event: 'TOMATAZO_REJECTED',
+          data: { reason: 'Puntos insuficientes', cost: TOMATAZO_COST },
+        });
+        return;
+      }
+      attacker.score = Math.max(0, (attacker.score || 0) - cost);
     }
-    attacker.score = Math.max(0, (attacker.score || 0) - cost);
     updateAllPlayerCardScores();
     socket.emit('tv:broadcast', { roomCode: state.roomCode, hostToken: _hostToken,
       event: 'SCORE_UPDATE',
-      data: { players: state.players.map(p => ({ socketId: p.socketId, score: p.score || 0, name: p.name })) },
+      data: {
+        players: state.players.map(p => ({
+          socketId: p.socketId,
+          score: p.score || 0,
+          name: p.name,
+          freeTomatoes: getFreeTomatoesLeft(p),
+        })),
+      },
     });
   }
 
@@ -443,13 +468,16 @@ socket.on('tv:tomatazo', ({ attackerName, targetName, targetSocketId, attackerSo
   const penalty = Math.min(30, hitCount * 15);
 
   fireTomatazo(attackerName, target.name, cost);
-  updateTicker(`🍅 ¡${attackerName} tomatazó a ${target.name} (-${cost} pts)!`);
+  updateTicker(usedFree
+    ? `🍅 ¡${attackerName} usó su tomate GRATIS contra ${target.name}!`
+    : `🍅 ¡${attackerName} tomatazó a ${target.name} (-${cost} pts)!`);
   socket.emit('tv:broadcast', { roomCode: state.roomCode, hostToken: _hostToken,
     event: 'TOMATO_HIT',
     data: {
       targetSocketId: target.socketId,
       targetName: target.name,
       attackerName,
+      wasFree: usedFree,
       count: hitCount,
       penalty,
     },
@@ -553,7 +581,8 @@ socket.on('tv:challenge_vote', ({ voterName, voterSocketId, voterPlayerId, perfo
     completed: completed === true,
   });
 
-  updateTicker(`${voterName} evaluó el reto: ${completed ? '✅' : '❌'}`);
+  const evalLabel = state.currentChallenge.kind === 'blackout' ? 'el apagón' : 'el reto';
+  updateTicker(`${voterName} evaluó ${evalLabel}: ${completed ? '✅' : '❌'}`);
   const expected = state.players.filter(p => !p.disconnected && p.socketId !== perfId).length;
   socket.emit('tv:broadcast', { roomCode: state.roomCode, hostToken: _hostToken,
     event: 'VOTE_COUNT',
@@ -586,7 +615,8 @@ function handleChallengeVoteByName(senderName, completed) {
     completed: completed === true,
   });
 
-  updateTicker(`${voter.name} evaluó el reto: ${completed ? '✅' : '❌'}`);
+  const evalLabelByName = state.currentChallenge.kind === 'blackout' ? 'el apagón' : 'el reto';
+  updateTicker(`${voter.name} evaluó ${evalLabelByName}: ${completed ? '✅' : '❌'}`);
   const expected = state.players.filter(p => !p.disconnected && p.socketId !== singer.socketId).length;
   socket.emit('tv:broadcast', { roomCode: state.roomCode, hostToken: _hostToken,
     event: 'VOTE_COUNT',
@@ -719,11 +749,28 @@ document.getElementById('start-btn').addEventListener('click', () => {
   state.challengeVotes = [];
   state.challengeVotedBy = new Set();
   state.tomatazoCounts = {};
+  state.freeTomatoes = {};
+  state.players.forEach(p => {
+    const k = getPlayerFreeKey(p);
+    if (k) state.freeTomatoes[k] = FREE_TOMATOES_PER_PLAYER;
+  });
+  state.blackoutTriggeredCount = 0;
   state.sabotageCounts = {};
   if (typeof challengeDeck !== 'undefined') challengeDeck = [];
   if (typeof hideChallengeHud === 'function') hideChallengeHud();
   if (idleInterval) { clearInterval(idleInterval); idleInterval = null; }
   socket.emit('tv:start_game', { roomCode: state.roomCode });
+  socket.emit('tv:broadcast', { roomCode: state.roomCode, hostToken: _hostToken,
+    event: 'SCORE_UPDATE',
+    data: {
+      players: state.players.map(p => ({
+        socketId: p.socketId,
+        score: p.score || 0,
+        name: p.name,
+        freeTomatoes: getFreeTomatoesLeft(p),
+      })),
+    },
+  });
   socket.emit('tv:broadcast', { roomCode: state.roomCode, hostToken: _hostToken,
     event: 'ROUND_INFO',
     data: { round: state.round },

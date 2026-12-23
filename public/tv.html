@@ -1936,6 +1936,10 @@
         <span class="text-xl flex-shrink-0 drop-shadow-lg" style="filter:drop-shadow(0 0 6px rgba(168,85,247,0.6));">🎯</span>
         <p class="text-xs" style="color:#cbd5e1; line-height:1.6; font-weight:600;">Mínimo <strong style="color:#d8b4fe; text-shadow:0 0 8px rgba(168,85,247,0.5); font-weight:900;">1 jugador</strong> para empezar.</p>
       </div>
+      <div id="lobby-pacing-hint" class="rfx-lobby-pacing hidden">
+        <p id="lobby-pacing-text" class="text-xs" style="color:#cbd5e1; line-height:1.45; font-weight:600; margin:0;"></p>
+        <button id="lobby-pacing-toggle" type="button" tabindex="0" class="rfx-pacing-btn">⚡ Modo 90 s</button>
+      </div>
 
       <!-- Panel de Debug -->
       <div id="secret-debug-panel" style="display:none; margin-top:8px;">
@@ -2092,9 +2096,9 @@
 
     <!-- Blackout banner (Ronda 3) -->
     <div id="blackout-banner">
-      <p class="text-4xl mb-2">🌑</p>
-      <p class="text-3xl font-black" style="color:#facc15;">¡APAGÓN MENTAL!</p>
-      <p class="text-lg mt-2" style="color:#94a3b8;">Canta de memoria...</p>
+      <img src="./assets/badge_blackout_survivor.webp" alt="Apagón" style="width:76px;height:76px;object-fit:contain;margin:0 auto 0.25rem;filter:drop-shadow(0 0 18px rgba(0,229,255,0.75));" />
+      <p class="blackout-title text-3xl font-black" style="color:#facc15;">¡APAGÓN MENTAL!</p>
+      <p class="text-lg mt-2" style="color:#94a3b8;">Canta de memoria · +20 pts si sobrevives</p>
     </div>
 
     <!-- EMO MODE OVERLAYS -->

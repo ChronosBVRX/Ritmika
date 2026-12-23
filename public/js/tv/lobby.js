@@ -165,7 +165,52 @@ function updatePlayerCount(joiningPlayer) {
     anime({ targets: display, scale: [1, 1.3, 1], duration: 400, easing: 'easeOutBack' });
     anime({ targets: badge, scale: [1, 1.2, 1], duration: 400, easing: 'easeOutBack' });
   }
+  updateLobbyPacingHint(n);
 }
+
+function updateLobbyPacingHint(playerCount) {
+  const box = document.getElementById('lobby-pacing-hint');
+  if (!box) return;
+  const n = Math.max(0, Number(playerCount) || 0);
+  if (n < 1) {
+    box.classList.add('hidden');
+    return;
+  }
+  const quick = typeof isQuickSongsMode === 'function' ? isQuickSongsMode() : (localStorage.getItem('ritmika_quick_songs') === '1');
+  const estFull = Math.round(n * 3 * 4.2);
+  const est90 = Math.round(n * 3 * 2.2);
+  const textEl = document.getElementById('lobby-pacing-text');
+  const btnEl = document.getElementById('lobby-pacing-toggle');
+  if (n >= 5 && !quick) {
+    box.classList.add('is-recommend');
+    if (textEl) textEl.innerHTML = `Con <strong>${n} jugadores</strong>, canción completa ≈ <strong>${estFull} min</strong>. Recomendamos <strong>Modo Fiesta 90 s</strong> (~${est90} min).`;
+    if (btnEl) { btnEl.textContent = '⚡ Activar 90 s'; btnEl.style.display = 'inline-block'; }
+  } else if (quick) {
+    box.classList.remove('is-recommend');
+    if (textEl) textEl.innerHTML = `Modo Fiesta <strong>90 s</strong> activo · duración estimada: <strong>~${est90} min</strong>.`;
+    if (btnEl) { btnEl.textContent = 'Usar completas'; btnEl.style.display = 'inline-block'; }
+  } else {
+    box.classList.remove('is-recommend');
+    if (textEl) textEl.innerHTML = `Canciones completas · duración estimada: <strong>~${estFull} min</strong> (90 s: ~${est90} min).`;
+    if (btnEl) { btnEl.textContent = '⚡ Modo 90 s'; btnEl.style.display = 'inline-block'; }
+  }
+  box.classList.remove('hidden');
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  const btn = document.getElementById('lobby-pacing-toggle');
+  if (btn) {
+    btn.addEventListener('click', () => {
+      const current = localStorage.getItem('ritmika_quick_songs') === '1';
+      try { localStorage.setItem('ritmika_quick_songs', current ? '0' : '1'); } catch (_) {}
+      if (window.MainMenu && typeof window.MainMenu.syncQuickSongs === 'function') {
+        window.MainMenu.syncQuickSongs(!current);
+      }
+      if (typeof UISounds !== 'undefined' && UISounds.click) UISounds.click();
+      updateLobbyPacingHint(state.players.filter(p => !p.disconnected).length);
+    });
+  }
+});
 
 function updateTicker(msg) {
   const ticker = document.getElementById('event-ticker');
