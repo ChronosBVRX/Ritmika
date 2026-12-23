@@ -374,12 +374,32 @@ app.get('/api/songs', (req, res) => {
     }
   }
 
-  if (req.query.artists) {
-    const artists = req.query.artists.split(',').map(a => a.trim()).filter(Boolean);
-    if (artists.length > 0) {
-      const likeClauses = artists.map(() => `LOWER(artist) LIKE ?`);
-      where.push(`(${likeClauses.join(' OR ')})`);
-      params.push(...artists.map(a => `%${a.toLowerCase()}%`));
+  // Soporta `?artist=A&artist=B` (seguro para artistas con comas) y legacy `?artists=A,B`
+  let artistsList = [];
+  if (req.query.artist) {
+    artistsList = (Array.isArray(req.query.artist) ? req.query.artist : [req.query.artist])
+      .map(a => String(a).trim()).filter(Boolean);
+  } else if (req.query.artists) {
+    artistsList = String(req.query.artists).split(',').map(a => a.trim()).filter(Boolean);
+  }
+  if (artistsList.length > 0) {
+    // Coincidencia exacta o colaboración real (&, y, ft., feat., coma), evitando falsos positivos como Yuri -> Yuridia
+    const artistClauses = artistsList.map(() =>
+      '(LOWER(artist) = ? OR LOWER(artist) LIKE ? OR LOWER(artist) LIKE ? OR LOWER(artist) LIKE ? OR LOWER(artist) LIKE ? OR LOWER(artist) LIKE ? OR LOWER(artist) LIKE ? OR LOWER(artist) LIKE ?)'
+    );
+    where.push(`(${artistClauses.join(' OR ')})`);
+    for (const a of artistsList) {
+      const low = a.toLowerCase();
+      params.push(
+        low,
+        `${low} & %`,
+        `% & ${low}`,
+        `${low} ft.%`,
+        `${low} feat.%`,
+        `% ft. ${low}`,
+        `${low}, %`,
+        `%, ${low}`
+      );
     }
   }
 
@@ -1093,29 +1113,37 @@ io.on('connection', (socket) => {
     const players = getPublicPlayerList(room);
     io.to(room.tvSocketId).emit('tv:player_joined', { player: playerInfo, players });
 
+    const availableGenres = isDbReady()
+      ? db.prepare('SELECT DISTINCT genre FROM songs WHERE genre IS NOT NULL').all().map(r => r.genre)
+      : ['pop', 'rock', 'reggaeton', 'banda', 'cumbia', 'ranchera', 'balada'];
+    const genresList = availableGenres.length > 0 ? availableGenres : ['pop', 'rock', 'reggaeton', 'banda', 'cumbia', 'ranchera', 'balada'];
+    const randomGenres = [];
+    const gCount = Math.min(3, genresList.length);
+    while (randomGenres.length < gCount) {
+      const g = genresList[Math.floor(Math.random() * genresList.length)];
+      if (!randomGenres.includes(g)) randomGenres.push(g);
+    }
+
     setTimeout(() => {
-      const availableGenres = isDbReady()
-        ? db.prepare('SELECT DISTINCT genre FROM songs WHERE genre IS NOT NULL').all().map(r => r.genre)
-        : ['pop', 'rock', 'reggaeton', 'banda', 'cumbia', 'ranchera', 'balada'];
-      const genresList = availableGenres.length > 0 ? availableGenres : ['pop', 'rock', 'reggaeton', 'banda', 'cumbia', 'ranchera', 'balada'];
-      const randomGenres = [];
-      const count = Math.min(2, genresList.length);
-      while (randomGenres.length < count) {
-        const g = genresList[Math.floor(Math.random() * genresList.length)];
-        if (!randomGenres.includes(g)) randomGenres.push(g);
-      }
       io.to(room.tvSocketId).emit('tv:player_genres', { socketId: botSocketId, genres: randomGenres });
     }, 500);
 
     setTimeout(() => {
-      const availableArtists = isDbReady()
-        ? db.prepare('SELECT DISTINCT artist FROM songs').all().map(r => r.artist)
-        : ['Luis Miguel', 'Bad Bunny', 'Caifanes', 'Shakira', 'Bronco', 'Maná'];
-      const artistsList = availableArtists.length > 0 ? availableArtists : ['Luis Miguel', 'Bad Bunny', 'Caifanes', 'Shakira', 'Bronco', 'Maná'];
+      // Elegir artistas únicamente dentro de los géneros seleccionados por el bot
+      let availableArtists = [];
+      if (isDbReady() && randomGenres.length > 0) {
+        const placeholders = randomGenres.map(() => '?').join(',');
+        availableArtists = db.prepare(
+          `SELECT DISTINCT artist FROM songs WHERE LOWER(genre) IN (${placeholders})`
+        ).all(...randomGenres.map(g => g.toLowerCase())).map(r => r.artist);
+      }
+      if (availableArtists.length === 0) {
+        availableArtists = ['Luis Miguel', 'Bad Bunny', 'Caifanes', 'Shakira', 'Bronco', 'Maná'];
+      }
       const randomArtists = [];
-      const count = Math.min(2, artistsList.length);
-      while (randomArtists.length < count) {
-        const a = artistsList[Math.floor(Math.random() * artistsList.length)];
+      const aCount = Math.min(3, availableArtists.length);
+      while (randomArtists.length < aCount) {
+        const a = availableArtists[Math.floor(Math.random() * availableArtists.length)];
         if (!randomArtists.includes(a)) randomArtists.push(a);
       }
       io.to(room.tvSocketId).emit('tv:player_artists', { socketId: botSocketId, artists: randomArtists });

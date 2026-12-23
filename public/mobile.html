@@ -1126,7 +1126,7 @@ function applyMobileModeTheme() {
       <span class="text-2xl">📢</span>
       <div>
         <p class="font-black text-sm">Sabotaje de Audio</p>
-        <p class="text-xs opacity-70">¡Que el Tío Axolo hable!</p>
+        <p class="text-xs opacity-70">Silencia el audio 3 segundos</p>
       </div>
     </button>
   </div>
@@ -1427,6 +1427,13 @@ socket.on('player:join_ack', (data) => {
   }
   me.hasJoinedOnce = true;
   me.joinRetries = 0;
+  // Enviar géneros y artistas únicamente cuando el join ya fue confirmado (sin race condition)
+  if (me.genres && me.genres.length > 0) {
+    socket.emit('player:select_genres', { roomCode: roomCode || me.roomCode, genres: me.genres });
+  }
+  if (me.artists && me.artists.length > 0) {
+    socket.emit('player:select_artists', { roomCode: roomCode || me.roomCode, artists: me.artists });
+  }
   // Successfully joined
   if (data && data.playerId) {
     me.playerId = data.playerId;
@@ -1611,6 +1618,8 @@ function handleGameEvent(event, data) {
       hideMobileChallenge();
       document.getElementById('vote-status').classList.add('hidden');
       document.querySelectorAll('.vote-btn').forEach(b => { b.style.opacity = '0.3'; b.disabled = true; });
+      const sabBtn = document.getElementById('sabotage-btn');
+      if (sabBtn) { sabBtn.classList.remove('cooldown'); sabBtn.disabled = false; }
       updateContextCard('KARAOKE_START', data);
       goToScreen('screen-controls');
       break;
@@ -2567,7 +2576,7 @@ function joinGame() {
   btn.disabled = true;
   btn.textContent = 'Conectando... 🌐';
 
-  // Emit join
+  // Emit join — genres & artists se envían automáticamente dentro de player:join_ack (sin race condition)
   socket.emit('player:join', {
     roomCode: me.roomCode,
     name: me.name,
@@ -2575,12 +2584,6 @@ function joinGame() {
     playerId: me.playerId,
     resumeToken: me.resumeToken,
   });
-
-  // Send genre and artist selections after join (with slight delay)
-  setTimeout(() => {
-    socket.emit('player:select_genres', { roomCode: me.roomCode, genres: me.genres });
-    socket.emit('player:select_artists', { roomCode: me.roomCode, artists: me.artists });
-  }, 500);
 
   // Timeout fallback (se limpia en join_ack si la conexión es exitosa)
   window.joinTimeout = setTimeout(() => {
@@ -2760,13 +2763,14 @@ function confirmSabotage() {
   socket.emit('player:sabotage_audio', { roomCode: me.roomCode });
   const btn = document.getElementById('sabotage-btn');
   btn.classList.add('cooldown');
+  btn.disabled = true;
   anime({
     targets: btn,
     scale: [1, 1.08, 0.98, 1],
     duration: 300,
     easing: 'easeOutBack',
   });
-  showToast('📢 ¡Sabotaje enviado!');
+  showToast('📢 ¡Sabotaje enviado! (3 s sin audio)');
   if (navigator.vibrate) navigator.vibrate([30, 20, 80]);
 }
 
@@ -2850,41 +2854,102 @@ function renderAssignScreen(players, songs) {
       targetList.appendChild(btn);
     });
 
-  function renderSongsForTarget(targetPlayer) {
-    songList.innerHTML = '';
+  async function renderSongsForTarget(targetPlayer) {
+    songList.innerHTML = '<p class="text-xs text-center opacity-60 my-4">Buscando canciones de ' + escapeHtml(targetPlayer.name || 'tu rival') + '...</p>';
     selectedSong = null;
-    
-    const targetGenres = (targetPlayer.genres || []).map(g => g.toLowerCase());
-    const targetArtists = (targetPlayer.artists || []).map(a => a.toLowerCase());
-    
-    // Filter the full songs array by genre or artist (case-insensitive)
-    let filteredSongs = (songs || []).filter(song => {
-      const matchGenre = song.genre && targetGenres.includes(song.genre.toLowerCase());
-      const matchArtist = song.artist && targetArtists.some(a => song.artist.toLowerCase().includes(a));
-      return matchGenre || matchArtist;
-    });
-    
-    // If no matches (or they selected nothing), fallback to random songs
+    checkAssignReady();
+
+    const targetGenres = (targetPlayer.genres || []).map(g => g.toLowerCase()).filter(Boolean);
+    const targetArtists = (targetPlayer.artists || []).filter(Boolean);
+
+    let filteredSongs = [];
+
+    // 1. Consultar directo al servidor: primero canciones de sus artistas reales (comma-safe)
+    if (targetArtists.length > 0) {
+      try {
+        const qs = targetArtists.map(a => 'artist=' + encodeURIComponent(a)).join('&');
+        const res = await fetch('/api/songs?' + qs + '&random=true&limit=30');
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data)) filteredSongs = data;
+        }
+      } catch (_) {}
+    }
+
+    // 2. Complementar con canciones de sus géneros reales si hay menos de 20
+    if (filteredSongs.length < 20 && targetGenres.length > 0) {
+      try {
+        const exclude = filteredSongs.map(s => s.id).join(',');
+        const qs = 'genres=' + encodeURIComponent(targetGenres.join(','))
+          + (exclude ? '&exclude=' + encodeURIComponent(exclude) : '')
+          + '&random=true&limit=' + (35 - filteredSongs.length);
+        const res = await fetch('/api/songs?' + qs);
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data)) filteredSongs = filteredSongs.concat(data);
+        }
+      } catch (_) {}
+    }
+
+    // 3. Fallback al pool enviado por la TV si la API no respondió
+    if (filteredSongs.length === 0) {
+      const targetArtistLow = targetArtists.map(a => a.toLowerCase());
+      filteredSongs = (songs || []).filter(song => {
+        const matchGenre = song.genre && targetGenres.includes(song.genre.toLowerCase());
+        const matchArtist = song.artist && targetArtistLow.some(a => song.artist.toLowerCase() === a);
+        return matchGenre || matchArtist;
+      });
+    }
     if (filteredSongs.length === 0) {
       filteredSongs = [...(songs || [])].sort(() => 0.5 - Math.random()).slice(0, 30);
-    } else {
-      // Shuffle matches and limit to 40 to avoid infinite scrolling
-      filteredSongs = filteredSongs.sort(() => 0.5 - Math.random()).slice(0, 40);
     }
-    
-    filteredSongs.forEach(song => {
-      const btn = document.createElement('button');
-      btn.className = 'artist-chip w-full text-left';
-      btn.textContent = `🎵 ${song.title} — ${song.artist}`;
-      btn.dataset.songId = song.id;
-      btn.addEventListener('click', () => {
-        selectedSong = song.id;
-        document.querySelectorAll('#assignable-songs-list button').forEach(b => b.classList.remove('selected'));
-        btn.classList.add('selected');
-        checkAssignReady();
+
+    songList.innerHTML = '';
+    const renderList = (items) => {
+      songList.querySelectorAll('button.artist-chip').forEach(el => el.remove());
+      songList.querySelectorAll('p.no-assign-match').forEach(el => el.remove());
+      if (!items.length) {
+        const empty = document.createElement('p');
+        empty.className = 'no-assign-match text-xs text-center opacity-60 my-3';
+        empty.textContent = 'Sin coincidencias para esa búsqueda.';
+        songList.appendChild(empty);
+        return;
+      }
+      items.forEach(song => {
+        const btn = document.createElement('button');
+        btn.className = 'artist-chip w-full text-left' + (selectedSong === song.id ? ' selected' : '');
+        btn.innerHTML = `<span>🎵 <b>${escapeHtml(song.title)}</b></span><br/><span style="font-size:0.72rem;opacity:0.75;">${escapeHtml(song.artist || '')}${song.genre ? ' · ' + escapeHtml(song.genre) : ''}</span>`;
+        btn.dataset.songId = song.id;
+        btn.addEventListener('click', () => {
+          selectedSong = song.id;
+          songList.querySelectorAll('button.artist-chip').forEach(b => b.classList.remove('selected'));
+          btn.classList.add('selected');
+          checkAssignReady();
+        });
+        songList.appendChild(btn);
       });
-      songList.appendChild(btn);
-    });
+    };
+
+    if (filteredSongs.length > 5) {
+      const searchInput = document.createElement('input');
+      searchInput.type = 'search';
+      searchInput.placeholder = 'Buscar canción o artista...';
+      searchInput.className = 'w-full mb-2 px-3 py-2 rounded-xl text-sm';
+      searchInput.style.cssText = 'background:#0f172a;color:#f8fafc;border:1px solid #334155;';
+      searchInput.addEventListener('input', () => {
+        const q = normalizeArtistSearch(searchInput.value.trim());
+        const items = q
+          ? filteredSongs.filter(s =>
+              normalizeArtistSearch(s.title).includes(q) ||
+              normalizeArtistSearch(s.artist).includes(q)
+            )
+          : filteredSongs;
+        renderList(items);
+      });
+      songList.appendChild(searchInput);
+    }
+
+    renderList(filteredSongs);
   }
 
   function checkAssignReady() {
@@ -2892,11 +2957,31 @@ function renderAssignScreen(players, songs) {
   }
 
   document.getElementById('btn-send-assignment').onclick = () => {
+    const sendBtn = document.getElementById('btn-send-assignment');
+    if (sendBtn) sendBtn.disabled = true;
     socket.emit('player:assign_song', {
       roomCode: me.roomCode,
       targetSocketId: selectedTarget,
       songId: selectedSong,
     });
+    const card = document.getElementById('game-state-context-card');
+    if (card) {
+      card.classList.remove('hidden');
+      card.innerHTML = `
+        <div class="text-center py-3">
+          <span class="text-3xl inline-block mb-2">🎯</span>
+          <p class="text-lg font-black" style="color:#facc15;">¡Ataque lanzado!</p>
+          <p class="text-xs mt-1 text-slate-400">Esperando a que los demás elijan canción…</p>
+          <p id="flow-status-line" class="text-xs mt-2 text-slate-500 italic"></p>
+        </div>
+      `;
+    }
+    const emojiBar = document.querySelector('.emoji-row')?.closest('.py-4');
+    const sabotageSec = document.getElementById('tomatazo-btn')?.closest('.py-4');
+    const voteSec = document.getElementById('vote-section');
+    if (emojiBar) emojiBar.classList.add('hidden');
+    if (sabotageSec) sabotageSec.classList.add('hidden');
+    if (voteSec) voteSec.classList.add('hidden');
     showToast('🎯 ¡Ataque lanzado!');
     goToScreen('screen-controls');
   };

@@ -430,9 +430,10 @@ async function pickSongForPlayer(player) {
   const playerGenres  = (player.genres || []).map(g => g.toLowerCase()).filter(Boolean);
   const playerArtists = (player.artists || []).map(a => a.toLowerCase()).filter(Boolean);
 
-  // Priority 1: artist match (server-side filtering + random pick)
+  // Priority 1: artist match (server-side filtering + random pick, comma-safe repeated ?artist=)
   if (playerArtists.length > 0) {
-    const urlBase = '/api/songs?artists=' + encodeURIComponent(playerArtists.join(',')) + '&random=true&limit=1';
+    const artistQs = playerArtists.map(a => 'artist=' + encodeURIComponent(a)).join('&');
+    const urlBase = '/api/songs?' + artistQs + '&random=true&limit=1';
     const song = await fetchSongWithFallback(urlBase);
     if (song) {
       state.songQueue.push(song.id);

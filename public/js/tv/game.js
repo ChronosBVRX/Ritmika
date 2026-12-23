@@ -109,9 +109,10 @@ async function startRoulette(skipIntro = false) {
   });
 
   // Otherwise, build wheel for all remaining
+  const needsR2Assign = state.round === 2 && !state.r2AssignmentsDone;
   buildRouletteWheel(remaining);
   // Hide spin button during Ronda 2 assignment phase — show only after all assign
-  if (state.round === 2) {
+  if (needsR2Assign) {
     document.getElementById('spin-btn').style.display = 'none';
   } else {
     document.getElementById('spin-btn').style.display = 'block';
@@ -120,7 +121,7 @@ async function startRoulette(skipIntro = false) {
   if (!skipIntro) {
     // Una sola presentación por entrada a la ruleta. Antes se encolaban la
     // intro genérica y la de Ronda 2, alargando la espera sin necesidad.
-    const introChoice = state.round === 2
+    const introChoice = needsR2Assign
       ? { text: '¡Fuego cruzado activado! Asignen canciones a sus rivales 🔥', file: `round_2_start_${Math.floor(Math.random() * 2)}.mp3` }
       : ROULETTE_INTROS[Math.floor(Math.random() * ROULETTE_INTROS.length)];
     axoloSay(introChoice.text, introChoice.file);
@@ -133,9 +134,10 @@ async function startRoulette(skipIntro = false) {
     data: {},
   });
 
-  // Ronda 2: pedir a los jugadores que asignen canciones (Fuego Cruzado)
-  if (state.round === 2) {
+  // Ronda 2: pedir asignaciones UNA SOLA VEZ al inicio de la ronda (Fuego Cruzado)
+  if (needsR2Assign) {
     state.assignedBy = new Set();
+    window.round2Songs = [];
 
     
     // Gather all genres selected by active players for relevance filtering
@@ -239,6 +241,7 @@ async function startRoulette(skipIntro = false) {
             // Check if all active players have submitted
             if (state.assignedBy.size >= activeR2Players.length) {
               console.log("[AUTO-FLOW] ¡Todos los jugadores asignaron canción (con bots)! Girando ruleta...");
+              state.r2AssignmentsDone = true;
               if (rouletteAutoSpinTimeout) { clearTimeout(rouletteAutoSpinTimeout); rouletteAutoSpinTimeout = null; }
               document.getElementById('spin-btn').style.display = 'block';
               document.getElementById('roulette-heading').textContent = '¡Todas las asignaciones recibidas!';
@@ -256,7 +259,9 @@ async function startRoulette(skipIntro = false) {
   const badges = labels ? labels.badges : ['Ronda 1 — Tu Elección, Tu Condena', 'Ronda 2 — Fuego Cruzado', 'Ronda 3 — Apagón Mental'];
   document.getElementById('roulette-round-badge').querySelector('span:last-child').textContent = badges[state.round - 1] || 'Ronda Final';
   const headings = labels ? labels.headings : ['¿Quién canta primero?', 'Asignen canciones a sus rivales...', '¿Quién sobrevive al apagón?'];
-  document.getElementById('roulette-heading').textContent = headings[state.round - 1] || '¿Quién sigue?';
+  document.getElementById('roulette-heading').textContent = (state.round === 2 && !needsR2Assign)
+    ? '¿A quién le toca su canción asignada?'
+    : (headings[state.round - 1] || '¿Quién sigue?');
 
   // Mini player avatars
   const mini = document.getElementById('roulette-players-mini');
@@ -270,13 +275,13 @@ async function startRoulette(skipIntro = false) {
       <img src="${av.img}" style="border-color:${av.border};" />
       <span>${escapeHtml(rouletteDisplayName(p.name))}</span>
       <span class="chip-score">${p.score || 0} pts</span>
-      ${state.round === 2 ? `<span id="astatus-${p.socketId}" class="assignment-status waiting" title="Esperando asignación">⏳</span>` : ''}
+      ${needsR2Assign ? `<span id="astatus-${p.socketId}" class="assignment-status waiting" title="Esperando asignación">⏳</span>` : ''}
     `;
     mini.appendChild(el);
   });
   // Add assignment progress text for Ronda 2
   let progEl = document.getElementById('roulette-assign-progress');
-  if (state.round === 2) {
+  if (needsR2Assign) {
     if (!progEl) {
       progEl = document.createElement('div');
       progEl.id = 'roulette-assign-progress';
@@ -296,12 +301,13 @@ async function startRoulette(skipIntro = false) {
   document.getElementById('spin-btn').disabled = false;
 
   // La ruleta avanza sola. El director espera a que Axolo termine de hablar
-  // antes de girar; en Ronda 2 da 30s para que todos asignen.
+  // antes de girar; en la fase inicial de asignación de Ronda 2 da 30s.
   if (rouletteAutoSpinTimeout) clearTimeout(rouletteAutoSpinTimeout);
   rouletteAutoSpinTimeout = null;
-  const autoSpinDelay = state.round === 2 ? 30000 : 4000;
-  if (state.round === 2) {
+  const autoSpinDelay = needsR2Assign ? 30000 : 4000;
+  if (needsR2Assign) {
     rouletteAutoSpinTimeout = setTimeout(() => {
+      state.r2AssignmentsDone = true;
       document.getElementById('spin-btn').style.display = 'block';
       document.getElementById('roulette-heading').textContent = '¡Tiempo agotado!';
       rouletteAutoSpinTimeout = null;
@@ -1783,6 +1789,9 @@ function nextTurn() {
 
     if (state.round === 2) {
       state.assignedBy = new Set();
+      state.assignedSongs = {};
+      state.r2AssignmentsDone = false;
+      window.round2Songs = [];
     }
 
     socket.emit('tv:broadcast', {
@@ -2472,7 +2481,7 @@ function showPodium() {
       if(podiumToRemove&&podiumToRemove.parentNode) podiumToRemove.parentNode.removeChild(podiumToRemove);
       UISounds.click();
       state.round=0;state.players=[];state.votes=[];state.currentSingerIdx=0;
-      state.singerQueue=[];state.audioSabotageCount=0;state.tomatazoCounts={};state.sabotageCounts={};state.currentChallenge=null;state.currentAssignment=null;state.songLimitSeconds=null;state.songStartOffset=0;state.challengeVotes=[];state.challengeVotedBy=new Set();challengeDeck=[];hideChallengeHud();
+      state.singerQueue=[];state.audioSabotageCount=0;state.tomatazoCounts={};state.sabotageCounts={};state.assignedSongs={};state.assignedBy=new Set();state.r2AssignmentsDone=false;window.round2Songs=[];state.currentChallenge=null;state.currentAssignment=null;state.songLimitSeconds=null;state.songStartOffset=0;state.challengeVotes=[];state.challengeVotedBy=new Set();challengeDeck=[];hideChallengeHud();
       socket.emit('tv:create_room');
       showScreen('lobby-screen');
       if (typeof startLobbyIdleLoop === 'function') startLobbyIdleLoop();
@@ -2499,7 +2508,7 @@ function showPodium() {
     socket.emit('tv:broadcast',{
       roomCode:state.roomCode,event:'GAME_OVER',
       data:{results:sorted.map((p,i)=>({socketId:p.socketId,name:p.name,score:p.score,
-        award:i===0?'&#128081; Rey del Palenque':p===sorted[sorted.length-1]?'&#128019; Gallo Supremo':'&#127908; Participante'
+        award:i===0?'👑 Rey del Palenque':p===sorted[sorted.length-1]?'🐓 Gallo Supremo':'🎤 Participante'
       }))},
     });
     const winner=sorted[0];

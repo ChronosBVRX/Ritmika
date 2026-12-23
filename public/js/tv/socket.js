@@ -651,6 +651,7 @@ socket.on('tv:song_assigned', ({ attackerName, attackerSocketId, attackerPlayerI
       // Check if all active players have submitted
       if (state.assignedBy.size >= state.players.filter(p => !p.disconnected).length) {
         console.log("[AUTO-FLOW] ¡Todos los jugadores asignaron canción! Girando ruleta...");
+        state.r2AssignmentsDone = true;
         if (rouletteAutoSpinTimeout) { clearTimeout(rouletteAutoSpinTimeout); rouletteAutoSpinTimeout = null; }
         // Mostrar el botón brevemente y girar en cuanto termine la voz.
         document.getElementById('spin-btn').style.display = 'block';
