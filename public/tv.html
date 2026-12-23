@@ -1497,11 +1497,11 @@
       outline-offset: 4px !important;
       box-shadow: 0 0 0 3px #111827, 0 0 26px rgba(0, 229, 255, 0.8) !important;
     }
-    /* WebView de Android TV: el foco programático también debe verse. */
-    html.ritmika-tv-lite button:focus,
-    html.ritmika-tv-lite [role="button"]:focus,
-    html.ritmika-tv-lite a[href]:focus,
-    html.ritmika-tv-lite [tabindex="0"]:focus {
+    /* WebView de Smart TV (Android TV, Tizen, webOS, VIDAA): el foco programático también debe verse siempre. */
+    button:focus,
+    [role="button"]:focus,
+    a[href]:focus,
+    [tabindex="0"]:focus {
       outline: 5px solid #00e5ff !important;
       outline-offset: 4px !important;
       box-shadow: 0 0 0 3px #111827, 0 0 26px rgba(0, 229, 255, 0.8) !important;
@@ -2280,7 +2280,7 @@
   <script src="/js/tv/phrases_extra.js?v=1"></script>
   <script src="/js/tv/main-menu.js?v=19"></script>
   <script src="/js/tv/native-boot.js?v=1"></script>
-  <script src="/js/tv/dpad-nav.js?v=5"></script>
+  <script src="/js/tv/dpad-nav.js?v=6"></script>
 
 <!-- Unified Keyboard + Gamepad Controller System -->
 <script>
