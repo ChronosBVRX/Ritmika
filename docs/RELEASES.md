@@ -5,7 +5,7 @@ la misma base de datos de canciones.
 
 | Canal | Punto de entrada | Versión actual | Interfaz |
 |-------|------------------|----------------|----------|
-| **Web / PC** | `https://ritmika.duckdns.org/tv` (alias `/`, `/pc`) | `package.json` → **1.1.2** | Menú y lobby HTML completos, mouse/teclado |
+| **Web / PC** | `https://karaoke.pixelhub.party/tv` (alias `/`, `/pc`) | `package.json` → **1.1.2** | Menú y lobby HTML completos, mouse/teclado |
 | **Android TV** | APK `/download/ritmika-tv.apk` | `android/app/build.gradle.kts` → **1.0.13** (`versionCode 14`) | La misma UI web; video, audio Bluetooth y Ajustes nativos |
 
 El servidor es compartido: los cambios de API, Socket.io, catálogo y modos se
@@ -48,19 +48,25 @@ capa nativa Android (video, audio Bluetooth, puente JS o `native-boot`).
 - La versión se muestra en el menú como `v1.1.2 · WEB PC`.
 - La versión vive en `package.json` y `package-lock.json`.
 
-### Desplegar
+### Desplegar (producción vigente: `prod-micro-1`)
+
+- **Instancia:** `prod-micro-1` (`140.84.162.159`), usuario `ubuntu`, llave `~/.ssh/id_ed25519`.
+- **Ruta:** `/opt/ritmika` · **Servicio:** `ritmika.service` (`127.0.0.1:3010` detrás de Caddy).
+- **Dominio:** `https://karaoke.pixelhub.party` (Caddy TLS).
+- **Nota:** la instancia antigua `opc@159.54.146.146` (`ritmika.duckdns.org`, `/opt/ritmika-app` con Docker Compose) quedó obsoleta/inaccesible. `prod-micro-2` (`160.34.222.66`) solo ejecuta `vision-edge-cache`.
 
 ```bash
-ssh -i /tmp/opencode/oci_key_dec.pem opc@159.54.146.146 \
-  'cd /opt/ritmika-app && git pull --ff-only origin main && sudo docker compose build && sudo docker compose up -d'
+ssh -i ~/.ssh/id_ed25519 ubuntu@140.84.162.159 \
+  'cd /opt/ritmika && git pull --ff-only origin main && sudo systemctl restart ritmika.service'
 ```
 
 ### Verificar
 
 ```bash
-curl -fsS -o /dev/null -w '%{http_code}\n' https://ritmika.duckdns.org/tv
-curl -fsS -o /dev/null -w '%{http_code}\n' https://ritmika.duckdns.org/pc
-curl -fsS -o /dev/null -w '%{http_code}\n' https://ritmika.duckdns.org/join
+curl -fsS https://karaoke.pixelhub.party/api/health
+curl -fsS -o /dev/null -w '%{http_code}\n' https://karaoke.pixelhub.party/tv
+curl -fsS -o /dev/null -w '%{http_code}\n' https://karaoke.pixelhub.party/pc
+curl -fsS -o /dev/null -w '%{http_code}\n' https://karaoke.pixelhub.party/join
 ```
 
 Abrir `/tv` en una PC debe mostrar el menú HTML y el distintivo `WEB PC`.
@@ -72,7 +78,7 @@ Ajustes.
 
 ## Android TV
 
-- El APK carga `https://ritmika.duckdns.org/tv?native=1`.
+- El APK carga `https://ritmika.duckdns.org/tv?native=1` (migrar a `https://karaoke.pixelhub.party/tv?native=1` en el siguiente release OTA si aún apunta al dominio anterior).
 - Usa **la misma UI web** que PC; `native-boot.js` oculta preboot/bootloader y
   entra directo al menú.
 - La capa nativa conserva ExoPlayer, el panel de audio Bluetooth y el modal de
