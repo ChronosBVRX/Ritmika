@@ -6,7 +6,9 @@
 // ═══════════════════════════════════════════════════════════
 
 (function () {
+  window.__ritmikaDpadNav = true;
   const MODAL_ID = 'mm-modal';
+  const TUTORIAL_OVERLAY_ID = 'mm-tutorial-overlay';
   const EXIT_MODAL_ID = 'ritmika-exit-modal';
   let lastTriggerBeforeExitModal = null;
 
@@ -102,6 +104,25 @@
   function modalOpen() {
     const modal = document.getElementById(MODAL_ID);
     return !!(modal && modal.classList.contains('is-open'));
+  }
+
+  function tutorialOpen() {
+    const ov = document.getElementById(TUTORIAL_OVERLAY_ID);
+    return !!(ov && ov.classList.contains('is-open'));
+  }
+
+  function handleTutorial(key, shift) {
+    const ov = document.getElementById(TUTORIAL_OVERLAY_ID);
+    if (!ov) return false;
+    if (key === 'Back') {
+      const skip = document.getElementById('mm-tutorial-skip');
+      if (skip) skip.click();
+      return true;
+    }
+    if (key === 'Enter') {
+      return clickFocused(document.activeElement);
+    }
+    return moveInList(focusable(ov), document.activeElement, key, shift);
   }
 
   function exitModalOpen() {
@@ -412,6 +433,14 @@
   }
 
   function handleBackAction() {
+    // 0. Saltar video tutorial si está abierto
+    if (tutorialOpen()) {
+      const skip = document.getElementById('mm-tutorial-skip');
+      if (skip) {
+        skip.click();
+        return true;
+      }
+    }
     // 1. Cerrar modal de salida de partida si está abierto
     if (exitModalOpen()) {
       closeExitModal();
@@ -457,6 +486,13 @@
 
     const isAction = key === 'Enter';
     const isNav = key.indexOf('Arrow') === 0 || key === 'Tab';
+
+    // Prioridad 0: Video tutorial fullscreen
+    if (tutorialOpen()) {
+      if (handleTutorial(key, event.shiftKey)) event.preventDefault();
+      event.stopPropagation();
+      return;
+    }
 
     // Prioridad 1: Modal de confirmación de salida
     if (exitModalOpen()) {

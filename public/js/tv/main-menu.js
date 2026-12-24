@@ -103,12 +103,19 @@ const MainMenu = (function () {
   }
 
   const els = {};
+  const TUTORIAL_SRC = './assets/tutorial/ritmika_tutorial_clasico.mp4';
+  const TUTORIAL_POSTER = './assets/tutorial/ritmika_tutorial_poster.jpg';
+
   let activeBg = 'a';
   let creating = false;
   let hoverTimer = null;
   let modalOpen = false;
   let modalOpenedAt = 0;
   let modalTrigger = null;
+  let currentModalKind = null;
+  let tutorialOpen = false;
+  let tutorialProceedToLobby = false;
+  let tutorialReturnTrigger = null;
   let musicOn = true;
   let reducedMotion = false;
   let quickSongs = false;
@@ -425,13 +432,30 @@ const MainMenu = (function () {
   }
 
   function createRoom() {
-    if (creating) return;
+    if (creating || tutorialOpen) return;
     const mode = MM_MODES[selectedMode];
     if (!mode) return;
     if (mode.locked) {
       lockedNope(els.cards.find(c => c.dataset.mode === selectedMode));
       return;
     }
+    if (!socketReady()) {
+      if (typeof updateTicker === 'function') updateTicker('Sin conexión al servidor. Reintentando…');
+      sfx('playTone', 150, 0.35, 'sawtooth', 0.1);
+      return;
+    }
+    // En Modo Clásico preguntamos si ya conocen las reglas antes de entrar al lobby.
+    if (selectedMode === 'clasico') {
+      openModal('rulesPrompt');
+      return;
+    }
+    performCreateRoom();
+  }
+
+  function performCreateRoom() {
+    if (creating) return;
+    const mode = MM_MODES[selectedMode];
+    if (!mode || mode.locked) return;
     if (!socketReady()) {
       if (typeof updateTicker === 'function') updateTicker('Sin conexión al servidor. Reintentando…');
       sfx('playTone', 150, 0.35, 'sawtooth', 0.1);
@@ -593,30 +617,37 @@ const MainMenu = (function () {
     if (!modal || !body) return;
     const trigger = document.activeElement;
     modalTrigger = (trigger && trigger !== document.body && screen.contains(trigger)) ? trigger : null;
+    currentModalKind = kind;
     sfx('whoosh');
     body.innerHTML = modalContent(kind);
     modal.classList.add('is-open');
     modal.setAttribute('aria-hidden', 'false');
     modalOpen = true;
     modalOpenedAt = Date.now();
-    const focusClose = () => {
+    const focusInitial = () => {
       if (!modalOpen) return;
-      const close = document.getElementById('mm-modal-close');
-      if (close) close.focus({ preventScroll: true });
+      const target = kind === 'rulesPrompt'
+        ? document.getElementById('mm-rules-yes')
+        : document.getElementById('mm-modal-close');
+      if (target) target.focus({ preventScroll: true });
     };
-    focusClose();
-    setTimeout(focusClose, 120);
+    focusInitial();
+    setTimeout(focusInitial, 120);
   }
 
-  function closeModal() {
-    if (Date.now() - modalOpenedAt < 180) return;
+  function closeModal(opts) {
+    const force = !!(opts && opts.force);
+    const skipRestore = !!(opts && opts.skipRestore);
+    if (!force && Date.now() - modalOpenedAt < 180) return;
     const modal = document.getElementById('mm-modal');
     if (!modal) return;
     modal.classList.remove('is-open');
     modal.setAttribute('aria-hidden', 'true');
     modalOpen = false;
+    currentModalKind = null;
     const target = modalTrigger;
     modalTrigger = null;
+    if (skipRestore) return;
     const focusBack = () => {
       const fallback = els.cta;
       const pick = (target && document.contains(target) && !target.disabled && target.getClientRects().length)
@@ -628,7 +659,136 @@ const MainMenu = (function () {
     setTimeout(focusBack, 80);
   }
 
+  function ensureTutorialOverlay() {
+    let ov = document.getElementById('mm-tutorial-overlay');
+    if (ov) return ov;
+    ov = document.createElement('div');
+    ov.id = 'mm-tutorial-overlay';
+    ov.className = 'mm-tutorial-overlay';
+    ov.setAttribute('role', 'dialog');
+    ov.setAttribute('aria-modal', 'true');
+    ov.setAttribute('aria-hidden', 'true');
+    ov.innerHTML = `
+      <video id="mm-tutorial-video" class="mm-tutorial-video" playsinline preload="metadata" poster="${TUTORIAL_POSTER}"></video>
+      <div class="mm-tutorial-controls">
+        <button id="mm-tutorial-skip" class="mm-tutorial-btn mm-tutorial-skip" type="button" tabindex="0">Saltar tutorial →</button>
+        <button id="mm-tutorial-toggle" class="mm-tutorial-btn mm-tutorial-toggle" type="button" tabindex="0">⏸ Pausa</button>
+      </div>
+      <div class="mm-tutorial-progress"><div id="mm-tutorial-progress-fill" class="mm-tutorial-progress-fill"></div></div>
+    `;
+    document.body.appendChild(ov);
+
+    const video = ov.querySelector('#mm-tutorial-video');
+    const skipBtn = ov.querySelector('#mm-tutorial-skip');
+    const toggleBtn = ov.querySelector('#mm-tutorial-toggle');
+    const bar = ov.querySelector('#mm-tutorial-progress-fill');
+
+    skipBtn.addEventListener('click', () => closeTutorial({ proceed: true }));
+    toggleBtn.addEventListener('click', () => {
+      if (!video) return;
+      if (video.paused) {
+        video.play().catch(() => {});
+        toggleBtn.textContent = '⏸ Pausa';
+      } else {
+        video.pause();
+        toggleBtn.textContent = '▶ Reanudar';
+      }
+    });
+    video.addEventListener('ended', () => closeTutorial({ proceed: true }));
+    video.addEventListener('error', () => {
+      console.warn('[Tutorial] No se pudo reproducir el video; continuando.');
+      closeTutorial({ proceed: true });
+    });
+    video.addEventListener('timeupdate', () => {
+      if (bar && video.duration > 0) {
+        bar.style.width = Math.min(100, (video.currentTime / video.duration) * 100).toFixed(2) + '%';
+      }
+    });
+    return ov;
+  }
+
+  function openTutorial(opts) {
+    const proceed = !!(opts && opts.thenCreateRoom);
+    tutorialProceedToLobby = proceed;
+    tutorialReturnTrigger = (opts && opts.returnTo) || null;
+
+    // Pausar música del menú y voz de Axolo para no solapar audio con el video
+    try {
+      const bm = (typeof bootMusic !== 'undefined' && bootMusic) ? bootMusic : document.getElementById('boot-music');
+      if (bm && !bm.paused) bm.pause();
+    } catch {}
+    try {
+      if (window.AxoloNarrator && typeof window.AxoloNarrator.stop === 'function') window.AxoloNarrator.stop();
+      else if (typeof _stopCurrentAxolo === 'function') _stopCurrentAxolo();
+    } catch {}
+
+    const ov = ensureTutorialOverlay();
+    const video = ov.querySelector('#mm-tutorial-video');
+    const toggleBtn = ov.querySelector('#mm-tutorial-toggle');
+    const skipBtn = ov.querySelector('#mm-tutorial-skip');
+    const bar = ov.querySelector('#mm-tutorial-progress-fill');
+
+    if (bar) bar.style.width = '0%';
+    if (toggleBtn) toggleBtn.textContent = '⏸ Pausa';
+    ov.classList.add('is-open');
+    ov.setAttribute('aria-hidden', 'false');
+    tutorialOpen = true;
+
+    if (video) {
+      video.src = TUTORIAL_SRC;
+      video.currentTime = 0;
+      video.muted = false;
+      video.play().catch((err) => {
+        console.warn('[Tutorial] Autoplay bloqueado o error:', err);
+        if (toggleBtn) toggleBtn.textContent = '▶ Reanudar';
+      });
+    }
+    setTimeout(() => { if (skipBtn) skipBtn.focus({ preventScroll: true }); }, 60);
+  }
+
+  function closeTutorial(opts) {
+    if (!tutorialOpen) return;
+    tutorialOpen = false;
+    const ov = document.getElementById('mm-tutorial-overlay');
+    if (ov) {
+      const video = ov.querySelector('#mm-tutorial-video');
+      if (video) {
+        try { video.pause(); video.removeAttribute('src'); video.load(); } catch {}
+      }
+      ov.classList.remove('is-open');
+      ov.setAttribute('aria-hidden', 'true');
+    }
+    const shouldCreate = tutorialProceedToLobby && !(opts && opts.proceed === false);
+    const returnTo = tutorialReturnTrigger;
+    tutorialProceedToLobby = false;
+    tutorialReturnTrigger = null;
+
+    if (shouldCreate) {
+      performCreateRoom();
+      return;
+    }
+    applyMusicPreference();
+    setTimeout(() => {
+      const pick = (returnTo && document.contains(returnTo) && !returnTo.disabled) ? returnTo : els.cta;
+      if (pick) pick.focus({ preventScroll: true });
+    }, 80);
+  }
+
   function modalContent(kind) {
+    if (kind === 'rulesPrompt') {
+      return `
+        <div class="mm-rules-body">
+          <img class="mm-rules-axolo" src="./assets/tio_axolo_vignette_laughing.webp" alt="Tío Axolo" />
+          <p class="mm-modal-kicker">MODO CLÁSICO · ANTES DE EMPEZAR</p>
+          <h2 class="mm-modal-title" style="margin-bottom:8px;">¿CONOCES LAS REGLAS?</h2>
+          <p class="mm-rules-copy">Si es la primera vez de alguien en la sala, Tío Axolo te explica en un video rápido las 3 rondas, los retos, tomatazos y el apagón.</p>
+          <div class="mm-rules-actions">
+            <button type="button" id="mm-rules-yes" class="mm-rules-btn is-yes">✅ Sí, ¡a cantar!</button>
+            <button type="button" id="mm-rules-no" class="mm-rules-btn is-no">▶ No, ver tutorial</button>
+          </div>
+        </div>
+      `;
+    }
     if (kind === 'how') {
       return `
         <p class="mm-modal-kicker">INSTRUCCIONES DE LA CASA</p>
@@ -638,8 +798,9 @@ const MainMenu = (function () {
           <div class="mm-step"><span class="mm-step-num">2</span><span class="mm-step-icon">🎭</span><h4>PREPÁRATE</h4><p>Elige avatar, géneros y tus gallos. El Tío Axolo hace el resto.</p></div>
           <div class="mm-step"><span class="mm-step-num">3</span><span class="mm-step-icon">🎤</span><h4>CANTA Y VOTA</h4><p>Tres rondas, retos, tomatazos y sabotajes. El público decide tu destino.</p></div>
         </div>
-        <div class="mm-note">🍅 <b>Tomatazo:</b> cuesta 10 pts y resta 15 al cantante. 🎭 <b>Reto:</b> el público decide si lo cumplió (+15). 📢 <b>Sabotaje:</b> corta el audio 3 s. La ruleta y la votación avanzan solas; el host puede acelerarlas desde su celular.</div>
-        <p style="margin-top:16px;color:#64748b;font-size:12px;letter-spacing:1px;text-transform:uppercase;">2–8 jugadores · 3 rondas · 20–30 min · Modo Fiesta 90 s</p>
+        <div class="mm-note">🍅 <b>Tomatazo:</b> 1 gratis; extra cuesta 10 pts y resta 15 al cantante (tope −30). 🎭 <b>Reto y Apagón:</b> el público decide si lo cumplió (+20). 📢 <b>Sabotaje:</b> 3 toques cortan el audio 3 s. La ruleta y la votación avanzan solas; el host puede acelerarlas desde su celular.</div>
+        <button type="button" id="mm-how-watch-tutorial" class="mm-how-tutorial-btn">▶ Ver video tutorial</button>
+        <p style="margin-top:14px;color:#64748b;font-size:12px;letter-spacing:1px;text-transform:uppercase;">2–8 jugadores · 3 rondas · 20–30 min · Modo Fiesta 90 s</p>
       `;
     }
     if (kind === 'settings') {
@@ -694,6 +855,26 @@ const MainMenu = (function () {
   }
 
   function onModalBodyClick(event) {
+    if (event.target.closest('#mm-rules-yes')) {
+      sfx('click');
+      closeModal({ force: true, skipRestore: true });
+      performCreateRoom();
+      return;
+    }
+    if (event.target.closest('#mm-rules-no')) {
+      sfx('click');
+      closeModal({ force: true, skipRestore: true });
+      openTutorial({ thenCreateRoom: true, returnTo: els.cta });
+      return;
+    }
+    if (event.target.closest('#mm-how-watch-tutorial')) {
+      sfx('click');
+      const howBtn = document.getElementById('mm-btn-how');
+      closeModal({ force: true, skipRestore: true });
+      openTutorial({ thenCreateRoom: false, returnTo: howBtn });
+      return;
+    }
+
     const perfBtn = event.target.closest('[data-mm-perf]');
     if (perfBtn) {
       const order = ['auto', 'performance', 'quality'];
@@ -745,6 +926,8 @@ const MainMenu = (function () {
   }
 
   function onModalKeydown(event) {
+    if (window.__ritmikaDpadNav) return;
+    if (tutorialOpen) return;
     if (!modalOpen) return;
     if (event.key === 'Escape' || event.key === 'GoBack' || event.key === 'BrowserBack' || event.key === 'XF86Back' || event.key === 'Back' || event.keyCode === 461 || event.keyCode === 10009) {
       event.preventDefault();
