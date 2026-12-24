@@ -235,10 +235,10 @@ const _audioPreloader = {
   async start() {
     if (this._started) return;
     this._started = true;
-    // Android TV: descargar los ~390 MP3 al arrancar satura la red y la
-    // memoria del televisor. Los audios se cargan bajo demanda.
-    if (window.RITMIKA_LITE) {
-      console.log('[Preloader] Lite mode: precarga de audio omitida');
+    // Android TV / 2 GB RAM / WebView: descargar cientos de MP3 al arrancar
+    // satura la red y la memoria del televisor. Los audios se cargan bajo demanda.
+    if (window.RITMIKA_LITE || window.RITMIKA_PERF_MODE === 'performance') {
+      console.log('[Preloader] Performance/Lite mode: precarga de audio omitida');
       return;
     }
     try {

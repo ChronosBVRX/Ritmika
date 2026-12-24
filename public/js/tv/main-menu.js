@@ -159,6 +159,9 @@ const MainMenu = (function () {
   }
 
   function preload() {
+    // En TVs de 2 GB RAM / WebViews ligeros evitamos decodificar los 5 fondos
+    // hero a la vez; solo se carga el modo visible.
+    if (window.RITMIKA_LITE || window.RITMIKA_PERF_MODE === 'performance') return;
     Object.values(MM_MODES).forEach(mode => {
       const img = new Image();
       img.src = mode.hero;
@@ -668,8 +671,9 @@ const MainMenu = (function () {
     ov.setAttribute('role', 'dialog');
     ov.setAttribute('aria-modal', 'true');
     ov.setAttribute('aria-hidden', 'true');
+    const preloadMode = (window.RITMIKA_LITE || window.RITMIKA_PERF_MODE === 'performance') ? 'none' : 'metadata';
     ov.innerHTML = `
-      <video id="mm-tutorial-video" class="mm-tutorial-video" playsinline preload="metadata" poster="${TUTORIAL_POSTER}"></video>
+      <video id="mm-tutorial-video" class="mm-tutorial-video" playsinline preload="${preloadMode}" poster="${TUTORIAL_POSTER}"></video>
       <div class="mm-tutorial-controls">
         <button id="mm-tutorial-skip" class="mm-tutorial-btn mm-tutorial-skip" type="button" tabindex="0">Saltar tutorial →</button>
         <button id="mm-tutorial-toggle" class="mm-tutorial-btn mm-tutorial-toggle" type="button" tabindex="0">⏸ Pausa</button>

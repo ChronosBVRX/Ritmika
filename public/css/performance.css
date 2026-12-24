@@ -79,3 +79,32 @@ html.ritmika-perf .mm-cta:focus-visible {
 html.ritmika-perf #ks-vig {
   opacity: 0.85;
 }
+
+/* ── Optimización extra para TVs de 2 GB RAM y WebViews básicos ── */
+html.ritmika-perf *,
+html.ritmika-perf *::before,
+html.ritmika-perf *::after {
+  will-change: auto !important;
+  mix-blend-mode: normal !important;
+}
+
+html.ritmika-perf .rfx-stage-beam,
+html.ritmika-perf .rfx-stage-spot,
+html.ritmika-perf .scanlines::after,
+html.ritmika-perf .floating-shape {
+  display: none !important;
+}
+
+html.ritmika-perf .mm-modal-panel {
+  transform: none !important;
+  box-shadow: 10px 10px 0 #111827 !important;
+}
+
+html.ritmika-perf .mm-rules-axolo,
+html.ritmika-perf .mm-tutorial-btn {
+  filter: none !important;
+}
+
+html.ritmika-perf .mm-tutorial-overlay {
+  contain: strict;
+}

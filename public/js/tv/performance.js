@@ -9,14 +9,30 @@
   const VALID = ['auto', 'performance', 'quality'];
   const html = document.documentElement;
 
+  function isLowEndWebView() {
+    try {
+      const ua = String(navigator.userAgent || '');
+      const isWebView = /;\s*wv\)|WebView|Version\/[\d.]+.*Chrome/i.test(ua);
+      const isSmartTv = /SmartTV|SMART-TV|Tizen|Web0S|webOS|VIDAA|Hisense|NetCast|Maple|AFT[A-Z0-9]|BRAVIA|GoogleTV|Android TV|CrKey/i.test(ua);
+      const isEmbedded = (() => { try { return window.self !== window.top; } catch (_) { return true; } })();
+      const mem = Number(navigator.deviceMemory || 0);
+      const cores = Number(navigator.hardwareConcurrency || 0);
+      const saveData = !!(navigator.connection && navigator.connection.saveData);
+      if (mem > 0 && mem <= 2) return true;
+      if (saveData) return true;
+      if (isWebView || isSmartTv || isEmbedded) return true;
+      if (cores > 0 && cores <= 4) return true;
+    } catch (_) {}
+    return false;
+  }
+
   function isNative() {
-    return !!(window.RITMIKA_TV_NATIVE || window.RITMIKA_LITE);
+    return !!(window.RITMIKA_TV_NATIVE || window.RITMIKA_LITE || isLowEndWebView());
   }
 
   function autoResolve() {
-    // El APK de Android TV usa un WebView a 1080p sobre GPUs modestas.
-    // En nativo, el modo automático prioriza fluidez; el usuario puede
-    // escoger Calidad desde Ajustes.
+    // TVs de 2 GB RAM, Smart TVs y WebViews embebidos priorizan fluidez y bajo
+    // consumo de memoria; el usuario puede cambiar a Calidad desde Ajustes.
     if (isNative()) return 'performance';
     const mem = navigator.deviceMemory || 8;
     const cores = navigator.hardwareConcurrency || 8;
@@ -43,8 +59,13 @@
     // `?native=1` agrega `ritmika-tv-lite` desde el bootstrap. Calidad debe
     // recuperar los efectos visuales; rendimiento los mantiene apagados.
     if (isNative()) {
-      if (rawMode === 'quality') html.classList.remove('ritmika-tv-lite');
-      else html.classList.add('ritmika-tv-lite');
+      if (rawMode === 'quality') {
+        window.RITMIKA_LITE = false;
+        html.classList.remove('ritmika-tv-lite');
+      } else {
+        window.RITMIKA_LITE = true;
+        html.classList.add('ritmika-tv-lite');
+      }
     }
 
     window.RITMIKA_PERF_MODE = resolvedMode;
@@ -79,6 +100,7 @@
   window.RitmikaPerf = {
     getMode: () => rawMode,
     getResolved: () => resolvedMode,
+    isLowEnd: isLowEndWebView,
     setMode,
     cycle,
     label,

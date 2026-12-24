@@ -473,7 +473,18 @@
       openExitModal();
       return true;
     }
-    // 5. En menú principal o preboot (sin modales): devolver false para permitir salir a Vision+
+    // 5. En menú principal o preboot (sin modales): avisar al host (Vision+ WebView / iframe)
+    // para cerrar el karaoke en pantalla completa y volver a la app.
+    try {
+      if (window.VisionKaraoke && typeof window.VisionKaraoke.close === 'function') {
+        window.VisionKaraoke.close();
+        return true;
+      }
+      if (window.self !== window.top) {
+        window.parent.postMessage({ type: 'ritmika:exit' }, '*');
+        return true;
+      }
+    } catch (_) {}
     return false;
   }
 
