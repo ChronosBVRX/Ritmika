@@ -228,22 +228,28 @@ const RitmikaStyleFX = (() => {
     },
 
     confettiBurst(x, y, opts = {}) {
-      if (perfMode()) return;
-      const count = opts.count ?? 40;
+      const lite = perfMode();
+      // En modo rendimiento mantenemos un confeti ligero para no perder la magia
+      // en el podio ni al unirse jugadores, acotando piezas totales en GPU/RAM.
+      const maxActive = lite ? 60 : 240;
+      const requested = opts.count ?? 40;
+      const count = lite ? Math.min(requested, 20) : requested;
       const colors = opts.colors ?? ['#ec4899','#22d3ee','#facc15','#a855f7','#f97316','#22c55e','#ef4444','#3b82f6'];
       initConfettiCanvas();
       const cx = x ?? window.innerWidth / 2;
       const cy = y ?? window.innerHeight / 2;
-      for (let i = 0; i < count; i++) {
+      const budget = Math.max(0, maxActive - confettiPieces.length);
+      const emit = Math.min(count, budget);
+      for (let i = 0; i < emit; i++) {
         const angle = Math.random() * Math.PI * 2;
-        const speed = 3 + Math.random() * 8;
+        const speed = 3 + Math.random() * (lite ? 6.5 : 8);
         confettiPieces.push({
           x: cx, y: cy, w: 6 + Math.random() * 8, h: 3 + Math.random() * 5,
           color: colors[Math.floor(Math.random() * colors.length)],
           rot: Math.random() * Math.PI * 2,
           vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed - 3,
           vrot: (Math.random() - 0.5) * 0.2, gravity: 0.12,
-          life: 0, maxLife: 60 + Math.random() * 40, opacity: 1,
+          life: 0, maxLife: (lite ? 42 : 60) + Math.random() * (lite ? 24 : 40), opacity: 1,
         });
       }
       if (confettiFrame) return;

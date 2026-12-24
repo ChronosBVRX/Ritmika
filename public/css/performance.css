@@ -20,11 +20,10 @@ html.ritmika-perf * {
   -webkit-backdrop-filter: none !important;
 }
 
-/* Capas decorativas que no aportan información */
+/* Capas decorativas que no aportan información (el confeti ligero y las
+   estrellas reducidas del podio sí se conservan para mantener la magia). */
 html.ritmika-perf #particles-canvas,
 html.ritmika-perf #boot-canvas-bg,
-html.ritmika-perf #ritmika-confetti,
-html.ritmika-perf #podium-screen canvas,
 html.ritmika-perf .lobby-particles,
 html.ritmika-perf .lobby-glow-overlay,
 html.ritmika-perf .lobby-orb,
