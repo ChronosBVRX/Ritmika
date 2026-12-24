@@ -1,16 +1,16 @@
 {
-  "total_songs": 4281,
-  "r2_files": 4281,
-  "updated_at": "2026-12-23",
-  "updated_by": "db_repair (overrides + titles + dedup)",
+  "total_songs": 4501,
+  "r2_files": 4501,
+  "updated_at": "2026-12-24",
+  "updated_by": "integrate_220_r2 (Mexico essentials batch)",
   "genres": {
-    "balada": 1033,
-    "pop": 1013,
-    "ranchera": 778,
-    "banda": 545,
-    "rock": 340,
-    "cumbia": 325,
-    "reggaeton": 229,
-    "electronica": 18
+    "balada": 1051,
+    "pop": 1041,
+    "ranchera": 812,
+    "banda": 591,
+    "rock": 370,
+    "cumbia": 353,
+    "reggaeton": 258,
+    "electronica": 25
   }
 }

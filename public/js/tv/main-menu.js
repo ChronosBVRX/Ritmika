@@ -12,14 +12,14 @@ const MM_MODES = {
     display: 'CLÁSICO',
     kicker: 'SHOW 01 · EL SHOW DE TODOS',
     tagline: 'Todos los éxitos. Cero piedad.',
-    description: 'El karaoke definitivo: 4,281 canciones, retos, tomatazos y sabotajes. La fiesta que ya conoces, ahora con más carrilla.',
+    description: 'El karaoke definitivo: 4,501 canciones, retos, tomatazos y sabotajes. La fiesta que ya conoces, ahora con más carrilla.',
     icon: './assets/icon_classic.webp',
     axolo: './assets/tio_axolo_body.webp',
     hero: './assets/menu/hero_clasico.webp',
     accent: '#ffe600',
     accent2: '#00e5ff',
     tag: 'MODO ESTRELLA',
-    songs: '4,281 ROLAS',
+    songs: '4,501 ROLAS',
     meta: ['2–8 JUGADORES', '3 RONDAS', '20–30 MIN'],
     locked: false,
   },
@@ -831,7 +831,7 @@ const MainMenu = (function () {
         <div class="mm-credit-tags">
           <span>Vision+ Karaoke</span>
           <span>Node.js + Socket.io</span>
-          <span>SQLite · 4,281 rolas</span>
+          <span>SQLite · 4,501 rolas</span>
           <span>Paytone One + Fredoka</span>
           <span>Hecho en México</span>
         </div>

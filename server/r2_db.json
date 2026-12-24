@@ -640,6 +640,14 @@
     "duration": 180
   },
   {
+    "id": "r2_a3a9484aeac8",
+    "title": "Yo Te Esperaba",
+    "artist": "Alejandra Guzman",
+    "genre": "balada",
+    "url": "https://media.pixelhub.party/Alejandra%20Guzman%20-%20Yo%20Te%20Esperaba.mp4",
+    "duration": 262
+  },
+  {
     "id": "r2_66dcdef52f06",
     "title": "A La Vera Del Camino",
     "artist": "Alejandro Fernandez",
@@ -2296,6 +2304,14 @@
     "duration": 180
   },
   {
+    "id": "r2_f137f3b8ecdc",
+    "title": "Rucon",
+    "artist": "Aleman",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Aleman%20-%20Rucon.mp4",
+    "duration": 169
+  },
+  {
     "id": "r2_66379e5ae303",
     "title": "A gritos de esperanza",
     "artist": "Alex Ubago",
@@ -2448,6 +2464,30 @@
     "duration": 180
   },
   {
+    "id": "r2_f3ce2f60c1b8",
+    "title": "El Paciente",
+    "artist": "Alfredo Olivas",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Alfredo%20Olivas%20-%20El%20Paciente.mp4",
+    "duration": 216
+  },
+  {
+    "id": "r2_b177b5ba418f",
+    "title": "En Definitiva",
+    "artist": "Alfredo Olivas",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Alfredo%20Olivas%20-%20En%20Definitiva.mp4",
+    "duration": 223
+  },
+  {
+    "id": "r2_cc4ed94be319",
+    "title": "Vete",
+    "artist": "Alfredo Olivas",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Alfredo%20Olivas%20-%20Vete.mp4",
+    "duration": 185
+  },
+  {
     "id": "r2_ec16eec37a00",
     "title": "Acompañame",
     "artist": "Alicia Villarreal",
@@ -2574,6 +2614,14 @@
     "genre": "ranchera",
     "url": "https://media.pixelhub.party/Alicia%20Villarreal%20%26%20Pedro%20Fernandez%20-%20Acompa%C3%B1ame.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_53b9e5ec6586",
+    "title": "Fragil",
+    "artist": "Allison",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Allison%20-%20Fragil.mp4",
+    "duration": 184
   },
   {
     "id": "r2_24c4d3c5889b",
@@ -2718,6 +2766,14 @@
     "genre": "balada",
     "url": "https://media.pixelhub.party/Ana%20Belen%20-%20La%20Mentira.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_b4fd529be120",
+    "title": "La Puerta de Alcala",
+    "artist": "Ana Belen & Victor Manuel",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Ana%20Belen%20%26%20Victor%20Manuel%20-%20La%20Puerta%20de%20Alcala.mp4",
+    "duration": 299
   },
   {
     "id": "r2_6ef5224f2a6a",
@@ -3016,6 +3072,22 @@
     "duration": 180
   },
   {
+    "id": "r2_9ba63bc2e57d",
+    "title": "Flaca",
+    "artist": "Andres Calamaro",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Andres%20Calamaro%20-%20Flaca.mp4",
+    "duration": 276
+  },
+  {
+    "id": "r2_2a5bcde25560",
+    "title": "Paloma",
+    "artist": "Andres Calamaro",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Andres%20Calamaro%20-%20Paloma.mp4",
+    "duration": 304
+  },
+  {
     "id": "r2_9573c5f7a42d",
     "title": "Khriz & Ángel - Ven Bailalo",
     "artist": "Angel & Khriz",
@@ -3030,6 +3102,22 @@
     "genre": "reggaeton",
     "url": "https://media.pixelhub.party/Angel%20%26%20Khriz%20-%20ME%20ENAMORE%20ANGEL%20%26%20KHRIZ%20BACHATA%20MERENGUE.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_fc551982a4f5",
+    "title": "En Realidad",
+    "artist": "Angela Aguilar",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Angela%20Aguilar%20-%20En%20Realidad.mp4",
+    "duration": 205
+  },
+  {
+    "id": "r2_6a299e9c08bb",
+    "title": "La Llorona",
+    "artist": "Angela Aguilar",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Angela%20Aguilar%20-%20La%20Llorona.mp4",
+    "duration": 386
   },
   {
     "id": "r2_44cb6e3f359f",
@@ -3230,6 +3318,14 @@
     "genre": "pop",
     "url": "https://media.pixelhub.party/Ariana%20Grande%20-%20and%20Zedd%20-%20Break%20Free%20%28%20Version%29.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_6692af1e3b04",
+    "title": "El Karma",
+    "artist": "Ariel Camacho",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Ariel%20Camacho%20-%20El%20Karma.mp4",
+    "duration": 195
   },
   {
     "id": "r2_332aaf6fa1c9",
@@ -3448,6 +3544,22 @@
     "duration": 180
   },
   {
+    "id": "r2_8b195f216bb2",
+    "title": "Levels",
+    "artist": "Avicii",
+    "genre": "electronica",
+    "url": "https://media.pixelhub.party/Avicii%20-%20Levels.mp4",
+    "duration": 202
+  },
+  {
+    "id": "r2_01b0ddd2330b",
+    "title": "Wake Me Up",
+    "artist": "Avicii",
+    "genre": "electronica",
+    "url": "https://media.pixelhub.party/Avicii%20-%20Wake%20Me%20Up.mp4",
+    "duration": 253
+  },
+  {
     "id": "r2_b2a5a79ea7ed",
     "title": "AMO",
     "artist": "Axel Fernando",
@@ -3592,6 +3704,14 @@
     "duration": 180
   },
   {
+    "id": "r2_291dc18819fc",
+    "title": "Efecto",
+    "artist": "Bad Bunny",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Bad%20Bunny%20-%20Efecto.mp4",
+    "duration": 210
+  },
+  {
     "id": "r2_4362c855f4df",
     "title": "La Dificil",
     "artist": "Bad Bunny",
@@ -3600,12 +3720,28 @@
     "duration": 180
   },
   {
+    "id": "r2_62a9fb2990f8",
+    "title": "Moscow Mule",
+    "artist": "Bad Bunny",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Bad%20Bunny%20-%20Moscow%20Mule.mp4",
+    "duration": 270
+  },
+  {
     "id": "r2_d8927fc2e5de",
     "title": "Neverita",
     "artist": "Bad Bunny",
     "genre": "reggaeton",
     "url": "https://media.pixelhub.party/Bad%20Bunny%20-%20Neverita.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_28c956e397b1",
+    "title": "Safaera",
+    "artist": "Bad Bunny",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Bad%20Bunny%20-%20Safaera.mp4",
+    "duration": 305
   },
   {
     "id": "r2_02a786321d27",
@@ -3622,6 +3758,38 @@
     "genre": "reggaeton",
     "url": "https://media.pixelhub.party/Bad%20Bunny%20-%20Te%20Deseo%20Lo%20Mejor.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_e74d604241c4",
+    "title": "Titi Me Pregunto",
+    "artist": "Bad Bunny",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Bad%20Bunny%20-%20Titi%20Me%20Pregunto.mp4",
+    "duration": 251
+  },
+  {
+    "id": "r2_623e9e93c5ab",
+    "title": "Yonaguni",
+    "artist": "Bad Bunny",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Bad%20Bunny%20-%20Yonaguni.mp4",
+    "duration": 218
+  },
+  {
+    "id": "r2_e492be393586",
+    "title": "Ojitos Lindos",
+    "artist": "Bad Bunny & Bomba Estereo",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Bad%20Bunny%20%26%20Bomba%20Estereo%20-%20Ojitos%20Lindos.mp4",
+    "duration": 280
+  },
+  {
+    "id": "r2_40cedeebd3a0",
+    "title": "Me Porto Bonito",
+    "artist": "Bad Bunny & Chencho Corleone",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Bad%20Bunny%20%26%20Chencho%20Corleone%20-%20Me%20Porto%20Bonito.mp4",
+    "duration": 196
   },
   {
     "id": "r2_2e97857c35d5",
@@ -3968,6 +4136,14 @@
     "duration": 180
   },
   {
+    "id": "r2_80b7ff53c256",
+    "title": "Alegale al Umpire",
+    "artist": "Banda Jerez",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Banda%20Jerez%20-%20Alegale%20al%20Umpire.mp4",
+    "duration": 232
+  },
+  {
     "id": "r2_d48dfd46054b",
     "title": "Banda La Trakalosa - San Lunes",
     "artist": "Banda la Trakalosa de Monterrey",
@@ -4104,12 +4280,44 @@
     "duration": 180
   },
   {
+    "id": "r2_2d6a835ce3c6",
+    "title": "Al Gato y al Raton",
+    "artist": "Banda Machos",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Banda%20Machos%20-%20Al%20Gato%20y%20al%20Raton.mp4",
+    "duration": 160
+  },
+  {
+    "id": "r2_6ab05958184f",
+    "title": "Casimira",
+    "artist": "Banda Machos",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Banda%20Machos%20-%20Casimira.mp4",
+    "duration": 173
+  },
+  {
+    "id": "r2_1f6f318265d8",
+    "title": "La Culebra",
+    "artist": "Banda Machos",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Banda%20Machos%20-%20La%20Culebra.mp4",
+    "duration": 185
+  },
+  {
     "id": "r2_a3981eb3381f",
     "title": "DE TI ENAMORADO",
     "artist": "Banda MS",
     "genre": "banda",
     "url": "https://media.pixelhub.party/Banda%20MS%20-%20DE%20TI%20ENAMORADO%20-%20BANDA%20MS.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_6d1b5d10c784",
+    "title": "El Color de Tus Ojos",
+    "artist": "Banda MS",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Banda%20MS%20-%20El%20Color%20de%20Tus%20Ojos.mp4",
+    "duration": 199
   },
   {
     "id": "r2_e9d604c20ade",
@@ -4142,6 +4350,14 @@
     "genre": "banda",
     "url": "https://media.pixelhub.party/Banda%20MS%20-%20Incre%C3%ADble.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_c7288a1f5923",
+    "title": "Me Vas a Extrañar",
+    "artist": "Banda MS",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Banda%20MS%20-%20Me%20Vas%20a%20Extra%C3%B1ar.mp4",
+    "duration": 176
   },
   {
     "id": "r2_62e3adfd8444",
@@ -4182,6 +4398,14 @@
     "genre": "banda",
     "url": "https://media.pixelhub.party/Banda%20MS%20-%20sin%20evidencias%20banda%20ms.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_b450a7d2a71e",
+    "title": "Solo Con Verte",
+    "artist": "Banda MS",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Banda%20MS%20-%20Solo%20Con%20Verte.mp4",
+    "duration": 191
   },
   {
     "id": "r2_af08968e2bb2",
@@ -4424,12 +4648,28 @@
     "duration": 180
   },
   {
+    "id": "r2_7bf1a608eb50",
+    "title": "Dopamina",
+    "artist": "Belinda",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Belinda%20-%20Dopamina.mp4",
+    "duration": 198
+  },
+  {
     "id": "r2_e3f927828506",
     "title": "Egoista",
     "artist": "Belinda",
     "genre": "pop",
     "url": "https://media.pixelhub.party/Belinda%20-%20Egoista%20-%20-%20Belinda.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_4c2f8508f5af",
+    "title": "El Baile del Sapito",
+    "artist": "Belinda",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Belinda%20-%20El%20Baile%20del%20Sapito.mp4",
+    "duration": 182
   },
   {
     "id": "r2_8968078d56a9",
@@ -4462,6 +4702,22 @@
     "genre": "pop",
     "url": "https://media.pixelhub.party/Belinda%20-%20%27Muriendo%20lento%27%20Belinda%20%26%20Moderatto.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_b1251035fce5",
+    "title": "Gatita",
+    "artist": "Bellakath",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Bellakath%20-%20Gatita.mp4",
+    "duration": 162
+  },
+  {
+    "id": "r2_288918856fcd",
+    "title": "Reggaeton Champagne",
+    "artist": "Bellakath & Dani Flow",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Bellakath%20%26%20Dani%20Flow%20-%20Reggaeton%20Champagne.mp4",
+    "duration": 136
   },
   {
     "id": "r2_3d7ff840f894",
@@ -4968,6 +5224,14 @@
     "duration": 180
   },
   {
+    "id": "r2_0a20976f560b",
+    "title": "No Rompas Mas",
+    "artist": "Caballo Dorado",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Caballo%20Dorado%20-%20No%20Rompas%20Mas.mp4",
+    "duration": 235
+  },
+  {
     "id": "r2_1cb928c8d835",
     "title": "Payaso De Rodeo",
     "artist": "Caballo Dorado",
@@ -5038,6 +5302,22 @@
     "genre": "rock",
     "url": "https://media.pixelhub.party/Cafe%20Tacuba%20-%20Una%20ma%C3%B1ana%20-%20Caf%C3%A9%20Tacuba%20-%20Full%20HD%201080.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_a71e0bf19a71",
+    "title": "Chilanga Banda",
+    "artist": "Cafe Tacvba",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Cafe%20Tacvba%20-%20Chilanga%20Banda.mp4",
+    "duration": 234
+  },
+  {
+    "id": "r2_52b72007497c",
+    "title": "La Ingrata",
+    "artist": "Cafe Tacvba",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Cafe%20Tacvba%20-%20La%20Ingrata.mp4",
+    "duration": 224
   },
   {
     "id": "r2_656bce89fd0a",
@@ -5126,6 +5406,14 @@
     "genre": "rock",
     "url": "https://media.pixelhub.party/Caifanes%20-%20viento.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_a53ed8662d90",
+    "title": "A la Antigüita",
+    "artist": "Calibre 50",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Calibre%2050%20-%20A%20la%20Antig%C3%BCita.mp4",
+    "duration": 154
   },
   {
     "id": "r2_e285c7a03324",
@@ -5254,6 +5542,14 @@
     "genre": "reggaeton",
     "url": "https://media.pixelhub.party/Calle%2013%20-%20Vamo%20a%20Portarnos%20Mal%2C%20con%20letra%20-%20Calle%2013.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_6ac94b36801b",
+    "title": "We Found Love",
+    "artist": "Calvin Harris & Rihanna",
+    "genre": "electronica",
+    "url": "https://media.pixelhub.party/Calvin%20Harris%20%26%20Rihanna%20-%20We%20Found%20Love.mp4",
+    "duration": 237
   },
   {
     "id": "r2_16ea1a4087c8",
@@ -5632,12 +5928,52 @@
     "duration": 180
   },
   {
+    "id": "r2_401e3e9d60ce",
+    "title": "La Boda del Huitlacoche",
+    "artist": "Carin Leon",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Carin%20Leon%20-%20La%20Boda%20del%20Huitlacoche.mp4",
+    "duration": 181
+  },
+  {
+    "id": "r2_967c58037c91",
+    "title": "Me La Avente",
+    "artist": "Carin Leon",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Carin%20Leon%20-%20Me%20La%20Avente.mp4",
+    "duration": 156
+  },
+  {
+    "id": "r2_6ec8fab75ded",
+    "title": "No Es Por Aca",
+    "artist": "Carin Leon",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Carin%20Leon%20-%20No%20Es%20Por%20Aca.mp4",
+    "duration": 168
+  },
+  {
+    "id": "r2_079fdca5ac0d",
+    "title": "Primera Cita",
+    "artist": "Carin Leon",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Carin%20Leon%20-%20Primera%20Cita.mp4",
+    "duration": 187
+  },
+  {
     "id": "r2_e822a4118442",
     "title": "Que Vuelvas",
     "artist": "Carin Leon & Grupo Frontera",
     "genre": "banda",
     "url": "https://media.pixelhub.party/Carin%20Leon%20%26%20Grupo%20Frontera%20-%20Que%20Vuelvas.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_b1e64b4aa879",
+    "title": "Segun Quien",
+    "artist": "Carin Leon & Maluma",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Carin%20Leon%20%26%20Maluma%20-%20Segun%20Quien.mp4",
+    "duration": 144
   },
   {
     "id": "r2_d648e6826c59",
@@ -5768,6 +6104,22 @@
     "duration": 180
   },
   {
+    "id": "r2_0f1aad7ba9a3",
+    "title": "Recuerdame",
+    "artist": "Carlos Rivera",
+    "genre": "balada",
+    "url": "https://media.pixelhub.party/Carlos%20Rivera%20-%20Recuerdame.mp4",
+    "duration": 171
+  },
+  {
+    "id": "r2_de03b8813cc5",
+    "title": "Te Esperaba",
+    "artist": "Carlos Rivera",
+    "genre": "balada",
+    "url": "https://media.pixelhub.party/Carlos%20Rivera%20-%20Te%20Esperaba.mp4",
+    "duration": 225
+  },
+  {
     "id": "r2_9e3832d2f3d5",
     "title": "(La Gota Fria)",
     "artist": "Carlos Vives",
@@ -5880,6 +6232,30 @@
     "duration": 180
   },
   {
+    "id": "r2_137b34870395",
+    "title": "Extasis",
+    "artist": "Cartel de Santa",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Cartel%20de%20Santa%20-%20Extasis.mp4",
+    "duration": 287
+  },
+  {
+    "id": "r2_f00cc4531367",
+    "title": "Perros",
+    "artist": "Cartel de Santa",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Cartel%20de%20Santa%20-%20Perros.mp4",
+    "duration": 220
+  },
+  {
+    "id": "r2_cb101da47691",
+    "title": "Todas Mueren por Mi",
+    "artist": "Cartel de Santa",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Cartel%20de%20Santa%20-%20Todas%20Mueren%20por%20Mi.mp4",
+    "duration": 226
+  },
+  {
     "id": "r2_9c77ef1a7d0d",
     "title": "Te Bote (Remix)",
     "artist": "Casper Magico, Nio Garcia, Darell, Nicky Jam, Ozuna & Bad Bunny",
@@ -5974,6 +6350,22 @@
     "genre": "cumbia",
     "url": "https://media.pixelhub.party/Celia%20Cruz%20-%20QUIMBARA-CELIA%20CRUZ.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_ac756993f47d",
+    "title": "Cumbia Poder",
+    "artist": "Celso Piña",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Celso%20Pi%C3%B1a%20-%20Cumbia%20Poder.mp4",
+    "duration": 250
+  },
+  {
+    "id": "r2_a7c2ee8324ab",
+    "title": "Cumbia Sobre el Rio",
+    "artist": "Celso Piña",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Celso%20Pi%C3%B1a%20-%20Cumbia%20Sobre%20el%20Rio.mp4",
+    "duration": 354
   },
   {
     "id": "r2_cc87c2e7c6af",
@@ -6096,6 +6488,22 @@
     "duration": 180
   },
   {
+    "id": "r2_45364b61dbe7",
+    "title": "De Quen Chon",
+    "artist": "Chico Che",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Chico%20Che%20-%20De%20Quen%20Chon.mp4",
+    "duration": 180
+  },
+  {
+    "id": "r2_7cacc31f0df2",
+    "title": "Quien Pompo",
+    "artist": "Chico Che",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Chico%20Che%20-%20Quien%20Pompo.mp4",
+    "duration": 169
+  },
+  {
     "id": "r2_85682e06212c",
     "title": "Chica Ideal",
     "artist": "Chino & Nacho",
@@ -6158,6 +6566,54 @@
     "genre": "banda",
     "url": "https://media.pixelhub.party/Christian%20Nodal%20-%20Adios%20Amor.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_80b31df3308e",
+    "title": "De Los Besos Que Te Di",
+    "artist": "Christian Nodal",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Christian%20Nodal%20-%20De%20Los%20Besos%20Que%20Te%20Di.mp4",
+    "duration": 168
+  },
+  {
+    "id": "r2_9871a0a12996",
+    "title": "No Te Contaron Mal",
+    "artist": "Christian Nodal",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Christian%20Nodal%20-%20No%20Te%20Contaron%20Mal.mp4",
+    "duration": 164
+  },
+  {
+    "id": "r2_2dd5b62cd7e8",
+    "title": "Probablemente",
+    "artist": "Christian Nodal",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Christian%20Nodal%20-%20Probablemente.mp4",
+    "duration": 236
+  },
+  {
+    "id": "r2_f39c274aa8a1",
+    "title": "Ya No Somos Ni Seremos",
+    "artist": "Christian Nodal",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Christian%20Nodal%20-%20Ya%20No%20Somos%20Ni%20Seremos.mp4",
+    "duration": 186
+  },
+  {
+    "id": "r2_a929bd0c4110",
+    "title": "Dime Como Quieres",
+    "artist": "Christian Nodal & Angela Aguilar",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Christian%20Nodal%20%26%20Angela%20Aguilar%20-%20Dime%20Como%20Quieres.mp4",
+    "duration": 170
+  },
+  {
+    "id": "r2_804139bb10a0",
+    "title": "Botella Tras Botella",
+    "artist": "Christian Nodal & Gera MX",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Christian%20Nodal%20%26%20Gera%20MX%20-%20Botella%20Tras%20Botella.mp4",
+    "duration": 220
   },
   {
     "id": "r2_51f959e1cf3a",
@@ -6406,6 +6862,14 @@
     "genre": "banda",
     "url": "https://media.pixelhub.party/Conjunto%20Primavera%20-%20Una%20Vez%20Mas.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_6b587f4303c6",
+    "title": "Si Señor",
+    "artist": "Control Machete",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Control%20Machete%20-%20Si%20Se%C3%B1or.mp4",
+    "duration": 219
   },
   {
     "id": "r2_35d489a39e4e",
@@ -6752,6 +7216,14 @@
     "duration": 180
   },
   {
+    "id": "r2_37519712cb8f",
+    "title": "Lo Que Paso Paso",
+    "artist": "Daddy Yankee",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Daddy%20Yankee%20-%20Lo%20Que%20Paso%20Paso.mp4",
+    "duration": 229
+  },
+  {
     "id": "r2_6ced6c58ed8c",
     "title": "Machucando",
     "artist": "Daddy Yankee",
@@ -6798,6 +7270,14 @@
     "genre": "reggaeton",
     "url": "https://media.pixelhub.party/Daddy%20Yankee%20-%20Que%20Tire%20Pa%27%20Lante.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_616b2962c050",
+    "title": "Rompe",
+    "artist": "Daddy Yankee",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Daddy%20Yankee%20-%20Rompe.mp4",
+    "duration": 188
   },
   {
     "id": "r2_8730121fca33",
@@ -6864,6 +7344,22 @@
     "duration": 180
   },
   {
+    "id": "r2_196ed353ad4c",
+    "title": "Get Lucky",
+    "artist": "Daft Punk",
+    "genre": "electronica",
+    "url": "https://media.pixelhub.party/Daft%20Punk%20-%20Get%20Lucky.mp4",
+    "duration": 279
+  },
+  {
+    "id": "r2_f7a9981e9f95",
+    "title": "One More Time",
+    "artist": "Daft Punk",
+    "genre": "electronica",
+    "url": "https://media.pixelhub.party/Daft%20Punk%20-%20One%20More%20Time.mp4",
+    "duration": 255
+  },
+  {
     "id": "r2_7efec022051b",
     "title": "El Preso",
     "artist": "Daniel Santos",
@@ -6886,6 +7382,14 @@
     "genre": "balada",
     "url": "https://media.pixelhub.party/Daniel%20Santos%20-%20Linda.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_bf7ae188abe6",
+    "title": "De Mi Enamorate",
+    "artist": "Daniela Romo",
+    "genre": "balada",
+    "url": "https://media.pixelhub.party/Daniela%20Romo%20-%20De%20Mi%20Enamorate.mp4",
+    "duration": 228
   },
   {
     "id": "r2_d7161fd469a4",
@@ -6920,6 +7424,14 @@
     "duration": 180
   },
   {
+    "id": "r2_8ee178e46889",
+    "title": "Mala Fama",
+    "artist": "Danna Paola",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Danna%20Paola%20-%20Mala%20Fama.mp4",
+    "duration": 183
+  },
+  {
     "id": "r2_aabbfb13d11c",
     "title": "Mundo De Caramelo",
     "artist": "Danna Paola",
@@ -6936,12 +7448,28 @@
     "duration": 180
   },
   {
+    "id": "r2_81052e8e9a56",
+    "title": "Oye Pablo",
+    "artist": "Danna Paola",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Danna%20Paola%20-%20Oye%20Pablo.mp4",
+    "duration": 178
+  },
+  {
     "id": "r2_304f93e266bc",
     "title": "Primer Dia Sin Ti",
     "artist": "Danna Paola",
     "genre": "pop",
     "url": "https://media.pixelhub.party/Danna%20Paola%20-%20Primer%20Dia%20Sin%20Ti.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_db1b9baa9f5d",
+    "title": "Sodio",
+    "artist": "Danna Paola",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Danna%20Paola%20-%20Sodio.mp4",
+    "duration": 187
   },
   {
     "id": "r2_552d5324434b",
@@ -7328,12 +7856,28 @@
     "duration": 180
   },
   {
+    "id": "r2_d05c92cf0d17",
+    "title": "Sognare",
+    "artist": "Division Minuscula",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Division%20Minuscula%20-%20Sognare.mp4",
+    "duration": 301
+  },
+  {
     "id": "r2_3fe6d1333210",
     "title": "Taki Taki",
     "artist": "DJ Snake ft. Selena Gomez, Ozuna & Cardi B.",
     "genre": "reggaeton",
     "url": "https://media.pixelhub.party/DJ%20Snake%20ft.%20Selena%20Gomez%2C%20Ozuna%20%26%20Cardi%20B.%20-%20Taki%20Taki.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_46654f3a98ab",
+    "title": "Todo Cuenta",
+    "artist": "DLD",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/DLD%20-%20Todo%20Cuenta.mp4",
+    "duration": 228
   },
   {
     "id": "r2_53002a80714e",
@@ -7358,6 +7902,14 @@
     "genre": "reggaeton",
     "url": "https://media.pixelhub.party/Don%20Omar%20-%20aventura%20y%20don%20omar%20ella%20y%20yo.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_99de14ca3193",
+    "title": "Dale Don Dale",
+    "artist": "Don Omar",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Don%20Omar%20-%20Dale%20Don%20Dale.mp4",
+    "duration": 223
   },
   {
     "id": "r2_669ef59115b1",
@@ -7534,6 +8086,22 @@
     "genre": "balada",
     "url": "https://media.pixelhub.party/Dyango%20-%20Si%20La%20Vieras%20Con%20Mis%20Ojos.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_d1c1ad4105b6",
+    "title": "Fuentes de Ortiz",
+    "artist": "Ed Maverick",
+    "genre": "balada",
+    "url": "https://media.pixelhub.party/Ed%20Maverick%20-%20Fuentes%20de%20Ortiz.mp4",
+    "duration": 208
+  },
+  {
+    "id": "r2_90fe3bc5b2cc",
+    "title": "Chale",
+    "artist": "Eden Muñoz",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Eden%20Mu%C3%B1oz%20-%20Chale.mp4",
+    "duration": 173
   },
   {
     "id": "r2_4240f4d15293",
@@ -7814,6 +8382,22 @@
     "genre": "pop",
     "url": "https://media.pixelhub.party/El%20Cholo%20Berrocal%20-%20Payaso.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_76a5cf89ab69",
+    "title": "Chuntaro Style",
+    "artist": "El Gran Silencio",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/El%20Gran%20Silencio%20-%20Chuntaro%20Style.mp4",
+    "duration": 243
+  },
+  {
+    "id": "r2_9a69da34c816",
+    "title": "Dormir Soñando",
+    "artist": "El Gran Silencio",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/El%20Gran%20Silencio%20-%20Dormir%20So%C3%B1ando.mp4",
+    "duration": 208
   },
   {
     "id": "r2_823576618f65",
@@ -8616,6 +9200,14 @@
     "duration": 180
   },
   {
+    "id": "r2_a4977b5f218b",
+    "title": "Dulce Soledad",
+    "artist": "Enjambre",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Enjambre%20-%20Dulce%20Soledad.mp4",
+    "duration": 217
+  },
+  {
     "id": "r2_2dc8876f311f",
     "title": "Acompañame",
     "artist": "Enrique Guzman",
@@ -9048,6 +9640,14 @@
     "duration": 180
   },
   {
+    "id": "r2_e29eac353c3d",
+    "title": "Ella Baila Sola",
+    "artist": "Eslabon Armado & Peso Pluma",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Eslabon%20Armado%20%26%20Peso%20Pluma%20-%20Ella%20Baila%20Sola.mp4",
+    "duration": 176
+  },
+  {
     "id": "r2_4d7a324f482b",
     "title": "24 Horas",
     "artist": "Espinoza Paz",
@@ -9224,6 +9824,14 @@
     "duration": 180
   },
   {
+    "id": "r2_1554379c7488",
+    "title": "Luna",
+    "artist": "Feid",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Feid%20-%20Luna.mp4",
+    "duration": 194
+  },
+  {
     "id": "r2_445dae97a499",
     "title": "Normal",
     "artist": "Feid",
@@ -9232,12 +9840,36 @@
     "duration": 180
   },
   {
+    "id": "r2_0481f9344775",
+    "title": "Classy 101",
+    "artist": "Feid & Young Miko",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Feid%20%26%20Young%20Miko%20-%20Classy%20101.mp4",
+    "duration": 197
+  },
+  {
     "id": "r2_f12fa0ae7bfa",
     "title": "Quisqueya",
     "artist": "Felipe Pirela",
     "genre": "balada",
     "url": "https://media.pixelhub.party/Felipe%20Pirela%20-%20Quisqueya.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_550938b5970f",
+    "title": "Azucar Amargo",
+    "artist": "Fey",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Fey%20-%20Azucar%20Amargo.mp4",
+    "duration": 294
+  },
+  {
+    "id": "r2_3a335637e586",
+    "title": "Media Naranja",
+    "artist": "Fey",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Fey%20-%20Media%20Naranja.mp4",
+    "duration": 244
   },
   {
     "id": "r2_9d0f4d243840",
@@ -9304,6 +9936,14 @@
     "duration": 180
   },
   {
+    "id": "r2_b8b8b16bf166",
+    "title": "Juana la Cubana",
+    "artist": "Fito Olivares",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Fito%20Olivares%20-%20Juana%20la%20Cubana.mp4",
+    "duration": 188
+  },
+  {
     "id": "r2_c03a1f3c5cb3",
     "title": "11 Y 6",
     "artist": "Fito Paez",
@@ -9318,6 +9958,22 @@
     "genre": "balada",
     "url": "https://media.pixelhub.party/Flans%20-%20Bazar.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_48e70ef0045b",
+    "title": "Las Mil y Una Noches",
+    "artist": "Flans",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Flans%20-%20Las%20Mil%20y%20Una%20Noches.mp4",
+    "duration": 244
+  },
+  {
+    "id": "r2_7b9f2d3ba195",
+    "title": "No Controles",
+    "artist": "Flans",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Flans%20-%20No%20Controles.mp4",
+    "duration": 236
   },
   {
     "id": "r2_27151526a3c0",
@@ -9358,6 +10014,22 @@
     "genre": "pop",
     "url": "https://media.pixelhub.party/Floricienta%20-%20Te%20Siento.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_11eb901e9354",
+    "title": "El Microbito",
+    "artist": "Fobia",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Fobia%20-%20El%20Microbito.mp4",
+    "duration": 160
+  },
+  {
+    "id": "r2_2ad4176dbe39",
+    "title": "Hipnotizame",
+    "artist": "Fobia",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Fobia%20-%20Hipnotizame.mp4",
+    "duration": 209
   },
   {
     "id": "r2_b592287d685f",
@@ -9560,12 +10232,52 @@
     "duration": 180
   },
   {
+    "id": "r2_dd135b7deb51",
+    "title": "Desnudate Mujer",
+    "artist": "Frankie Ruiz",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Frankie%20Ruiz%20-%20Desnudate%20Mujer.mp4",
+    "duration": 336
+  },
+  {
+    "id": "r2_d271e5ed5eab",
+    "title": "Sabor Fresa",
+    "artist": "Fuerza Regida",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Fuerza%20Regida%20-%20Sabor%20Fresa.mp4",
+    "duration": 154
+  },
+  {
+    "id": "r2_378bcac9dfdc",
+    "title": "TQM",
+    "artist": "Fuerza Regida",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Fuerza%20Regida%20-%20TQM.mp4",
+    "duration": 158
+  },
+  {
     "id": "r2_f73550dcf909",
     "title": "Bebe Dame",
     "artist": "Fuerza Regida & Grupo Frontera",
     "genre": "banda",
     "url": "https://media.pixelhub.party/Fuerza%20Regida%20%26%20Grupo%20Frontera%20-%20Bebe%20Dame.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_f903569a84e5",
+    "title": "Harley Quinn",
+    "artist": "Fuerza Regida & Marshmello",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Fuerza%20Regida%20%26%20Marshmello%20-%20Harley%20Quinn.mp4",
+    "duration": 146
+  },
+  {
+    "id": "r2_b02fd1fd2261",
+    "title": "Ch y la Pizza",
+    "artist": "Fuerza Regida & Natanael Cano",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Fuerza%20Regida%20%26%20Natanael%20Cano%20-%20Ch%20y%20la%20Pizza.mp4",
+    "duration": 146
   },
   {
     "id": "r2_f76b7491b652",
@@ -9952,6 +10664,14 @@
     "duration": 180
   },
   {
+    "id": "r2_29a589d1cf6c",
+    "title": "Doctor Psiquiatra",
+    "artist": "Gloria Trevi",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Gloria%20Trevi%20-%20Doctor%20Psiquiatra.mp4",
+    "duration": 239
+  },
+  {
     "id": "r2_a46eee0efdf4",
     "title": "Dr. Psiquiatra",
     "artist": "Gloria Trevi",
@@ -10320,6 +11040,14 @@
     "duration": 217
   },
   {
+    "id": "r2_c9d6cbc23691",
+    "title": "Zapatos Viejos",
+    "artist": "Gloria Trevi",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Gloria%20Trevi%20-%20Zapatos%20Viejos.mp4",
+    "duration": 218
+  },
+  {
     "id": "r2_eefe21633595",
     "title": "No Soy Monedita De Oro",
     "artist": "Gloria Trevi & Beatriz Adriana",
@@ -10432,6 +11160,14 @@
     "duration": 180
   },
   {
+    "id": "r2_a5f9e4a290e4",
+    "title": "Te Vas Con El",
+    "artist": "Grupo Bryndis",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Grupo%20Bryndis%20-%20Te%20Vas%20Con%20El.mp4",
+    "duration": 226
+  },
+  {
     "id": "r2_8caba768c268",
     "title": "El Tao Tao",
     "artist": "Grupo Control",
@@ -10472,12 +11208,108 @@
     "duration": 180
   },
   {
+    "id": "r2_3b7fc534b3a9",
+    "title": "Calidad",
+    "artist": "Grupo Firme",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Grupo%20Firme%20-%20Calidad.mp4",
+    "duration": 180
+  },
+  {
+    "id": "r2_a6da85cf2af1",
+    "title": "En Tu Perra Vida",
+    "artist": "Grupo Firme",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Grupo%20Firme%20-%20En%20Tu%20Perra%20Vida.mp4",
+    "duration": 238
+  },
+  {
+    "id": "r2_fc444a6e9c7d",
+    "title": "Gracias",
+    "artist": "Grupo Firme",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Grupo%20Firme%20-%20Gracias.mp4",
+    "duration": 229
+  },
+  {
+    "id": "r2_56be84acfffb",
+    "title": "Ya Superame",
+    "artist": "Grupo Firme",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Grupo%20Firme%20-%20Ya%20Superame.mp4",
+    "duration": 177
+  },
+  {
+    "id": "r2_a98a3af0f6b7",
+    "title": "El Toxico",
+    "artist": "Grupo Firme & Carin Leon",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Grupo%20Firme%20%26%20Carin%20Leon%20-%20El%20Toxico.mp4",
+    "duration": 179
+  },
+  {
+    "id": "r2_6d2845323306",
+    "title": "Cada Quien",
+    "artist": "Grupo Firme & Maluma",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Grupo%20Firme%20%26%20Maluma%20-%20Cada%20Quien.mp4",
+    "duration": 199
+  },
+  {
+    "id": "r2_fc716ba76e42",
+    "title": "No Se Va",
+    "artist": "Grupo Frontera",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Grupo%20Frontera%20-%20No%20Se%20Va.mp4",
+    "duration": 206
+  },
+  {
+    "id": "r2_5289967ab609",
+    "title": "un x100to",
+    "artist": "Grupo Frontera & Bad Bunny",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Grupo%20Frontera%20%26%20Bad%20Bunny%20-%20un%20x100to.mp4",
+    "duration": 199
+  },
+  {
+    "id": "r2_aedc50c7313a",
+    "title": "Di Que Si",
+    "artist": "Grupo Frontera & Marca Registrada",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Grupo%20Frontera%20%26%20Marca%20Registrada%20-%20Di%20Que%20Si.mp4",
+    "duration": 191
+  },
+  {
+    "id": "r2_c754a737d47b",
+    "title": "Fragil",
+    "artist": "Grupo Frontera & Yahritza y Su Esencia",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Grupo%20Frontera%20%26%20Yahritza%20y%20Su%20Esencia%20-%20Fragil.mp4",
+    "duration": 166
+  },
+  {
     "id": "r2_c2d89d8e8023",
     "title": "Dame Valor",
     "artist": "Grupo Limite",
     "genre": "banda",
     "url": "https://media.pixelhub.party/Grupo%20Limite%20-%20Dame%20Valor.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_5f50570b90f4",
+    "title": "Cali Pachanguero",
+    "artist": "Grupo Niche",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Grupo%20Niche%20-%20Cali%20Pachanguero.mp4",
+    "duration": 314
+  },
+  {
+    "id": "r2_7df3c1b56b69",
+    "title": "El Paso del Gigante",
+    "artist": "Grupo Soñador",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Grupo%20So%C3%B1ador%20-%20El%20Paso%20del%20Gigante.mp4",
+    "duration": 232
   },
   {
     "id": "r2_b8d36048ae8d",
@@ -10688,12 +11520,52 @@
     "duration": 180
   },
   {
+    "id": "r2_98e5d90e6325",
+    "title": "El Cantante",
+    "artist": "Hector Lavoe",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Hector%20Lavoe%20-%20El%20Cantante.mp4",
+    "duration": 450
+  },
+  {
+    "id": "r2_2171ef56204f",
+    "title": "Periodico de Ayer",
+    "artist": "Hector Lavoe",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Hector%20Lavoe%20-%20Periodico%20de%20Ayer.mp4",
+    "duration": 372
+  },
+  {
     "id": "r2_3f8d2a2dea2e",
     "title": "No Son Palabritas",
     "artist": "Heleno",
     "genre": "pop",
     "url": "https://media.pixelhub.party/Heleno%20-%20No%20Son%20Palabritas.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_6649d2271f60",
+    "title": "Entre Dos Tierras",
+    "artist": "Heroes del Silencio",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Heroes%20del%20Silencio%20-%20Entre%20Dos%20Tierras.mp4",
+    "duration": 368
+  },
+  {
+    "id": "r2_5f35a8ddc787",
+    "title": "La Chispa Adecuada",
+    "artist": "Heroes del Silencio",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Heroes%20del%20Silencio%20-%20La%20Chispa%20Adecuada.mp4",
+    "duration": 303
+  },
+  {
+    "id": "r2_6de8f2ea1c4c",
+    "title": "Maldito Duende",
+    "artist": "Heroes del Silencio",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Heroes%20del%20Silencio%20-%20Maldito%20Duende.mp4",
+    "duration": 264
   },
   {
     "id": "r2_2edcb69e9b08",
@@ -10902,6 +11774,14 @@
     "genre": "pop",
     "url": "https://media.pixelhub.party/Hugo%20Del%20Carril%20-%20La%20Cumparsita.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_56ac30b60b3f",
+    "title": "El Poeta",
+    "artist": "Humbe",
+    "genre": "balada",
+    "url": "https://media.pixelhub.party/Humbe%20-%20El%20Poeta.mp4",
+    "duration": 200
   },
   {
     "id": "r2_29fa821050f4",
@@ -12368,6 +13248,14 @@
     "duration": 166
   },
   {
+    "id": "r2_b4329bbf229d",
+    "title": "Enferma de Amor",
+    "artist": "Jeans",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Jeans%20-%20Enferma%20de%20Amor.mp4",
+    "duration": 273
+  },
+  {
     "id": "r2_b7b068d0a951",
     "title": "A cambio de qué",
     "artist": "Jenni Rivera",
@@ -13808,6 +14696,78 @@
     "duration": 180
   },
   {
+    "id": "r2_ba932339fa2b",
+    "title": "Deja Que Salga La Luna",
+    "artist": "Jose Alfredo Jimenez",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Jose%20Alfredo%20Jimenez%20-%20Deja%20Que%20Salga%20La%20Luna.mp4",
+    "duration": 186
+  },
+  {
+    "id": "r2_f756fc34ed9e",
+    "title": "El Corrido del Caballo Blanco",
+    "artist": "Jose Alfredo Jimenez",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Jose%20Alfredo%20Jimenez%20-%20El%20Corrido%20del%20Caballo%20Blanco.mp4",
+    "duration": 178
+  },
+  {
+    "id": "r2_eee59f752c14",
+    "title": "El Hijo del Pueblo",
+    "artist": "Jose Alfredo Jimenez",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Jose%20Alfredo%20Jimenez%20-%20El%20Hijo%20del%20Pueblo.mp4",
+    "duration": 174
+  },
+  {
+    "id": "r2_de2f6a493532",
+    "title": "El Ultimo Trago",
+    "artist": "Jose Alfredo Jimenez",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Jose%20Alfredo%20Jimenez%20-%20El%20Ultimo%20Trago.mp4",
+    "duration": 140
+  },
+  {
+    "id": "r2_9b1920ea4415",
+    "title": "Fallaste Corazon",
+    "artist": "Jose Alfredo Jimenez",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Jose%20Alfredo%20Jimenez%20-%20Fallaste%20Corazon.mp4",
+    "duration": 207
+  },
+  {
+    "id": "r2_2ff153422c78",
+    "title": "La Enorme Distancia",
+    "artist": "Jose Alfredo Jimenez",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Jose%20Alfredo%20Jimenez%20-%20La%20Enorme%20Distancia.mp4",
+    "duration": 135
+  },
+  {
+    "id": "r2_225d03e4e35a",
+    "title": "La Retirada",
+    "artist": "Jose Alfredo Jimenez",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Jose%20Alfredo%20Jimenez%20-%20La%20Retirada.mp4",
+    "duration": 169
+  },
+  {
+    "id": "r2_ebb50296536b",
+    "title": "Que Me Entierren Con la Banda",
+    "artist": "Jose Alfredo Jimenez",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Jose%20Alfredo%20Jimenez%20-%20Que%20Me%20Entierren%20Con%20la%20Banda.mp4",
+    "duration": 178
+  },
+  {
+    "id": "r2_3d418701212d",
+    "title": "Vamonos",
+    "artist": "Jose Alfredo Jimenez",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Jose%20Alfredo%20Jimenez%20-%20Vamonos.mp4",
+    "duration": 209
+  },
+  {
     "id": "r2_983dbee5dc81",
     "title": "AMOR GITANO",
     "artist": "Jose Feliciano",
@@ -13896,6 +14856,14 @@
     "duration": 180
   },
   {
+    "id": "r2_22f48e717389",
+    "title": "40 y 20",
+    "artist": "Jose Jose",
+    "genre": "balada",
+    "url": "https://media.pixelhub.party/Jose%20Jose%20-%2040%20y%2020.mp4",
+    "duration": 246
+  },
+  {
     "id": "r2_3923fd0c52bd",
     "title": "A Esa",
     "artist": "Jose Jose",
@@ -13944,6 +14912,14 @@
     "duration": 180
   },
   {
+    "id": "r2_6a17664e23f8",
+    "title": "El Amor Acaba",
+    "artist": "Jose Jose",
+    "genre": "balada",
+    "url": "https://media.pixelhub.party/Jose%20Jose%20-%20El%20Amor%20Acaba.mp4",
+    "duration": 265
+  },
+  {
     "id": "r2_098cabbffa78",
     "title": "el triste",
     "artist": "Jose Jose",
@@ -13976,12 +14952,28 @@
     "duration": 180
   },
   {
+    "id": "r2_8ccf32ca9009",
+    "title": "He Renunciado a Ti",
+    "artist": "Jose Jose",
+    "genre": "balada",
+    "url": "https://media.pixelhub.party/Jose%20Jose%20-%20He%20Renunciado%20a%20Ti.mp4",
+    "duration": 267
+  },
+  {
     "id": "r2_00371672f14d",
     "title": "La Nave Del Olvido",
     "artist": "Jose Jose",
     "genre": "balada",
     "url": "https://media.pixelhub.party/Jose%20Jose%20-%20La%20Nave%20Del%20Olvido%20Jose%20Jose.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_b344b2a9b301",
+    "title": "Lo Dudo",
+    "artist": "Jose Jose",
+    "genre": "balada",
+    "url": "https://media.pixelhub.party/Jose%20Jose%20-%20Lo%20Dudo.mp4",
+    "duration": 232
   },
   {
     "id": "r2_708b8aad42dc",
@@ -15360,6 +16352,30 @@
     "duration": 180
   },
   {
+    "id": "r2_42b7c776ee21",
+    "title": "Mente Positiva",
+    "artist": "Junior H",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Junior%20H%20-%20Mente%20Positiva.mp4",
+    "duration": 192
+  },
+  {
+    "id": "r2_6862c8b33582",
+    "title": "Y Lloro",
+    "artist": "Junior H",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Junior%20H%20-%20Y%20Lloro.mp4",
+    "duration": 178
+  },
+  {
+    "id": "r2_f5efe12031e0",
+    "title": "Fin de Semana",
+    "artist": "Junior H & Oscar Maydon",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Junior%20H%20%26%20Oscar%20Maydon%20-%20Fin%20de%20Semana.mp4",
+    "duration": 224
+  },
+  {
     "id": "r2_c9da73fbcecc",
     "title": "Bailando de Jalon pista JR KLAN",
     "artist": "Junior Klan",
@@ -15672,6 +16688,22 @@
     "duration": 180
   },
   {
+    "id": "r2_6fc09aaa98f3",
+    "title": "La Calle de las Sirenas",
+    "artist": "Kabah",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Kabah%20-%20La%20Calle%20de%20las%20Sirenas.mp4",
+    "duration": 232
+  },
+  {
+    "id": "r2_bbd791fb3af4",
+    "title": "Vive",
+    "artist": "Kabah",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Kabah%20-%20Vive.mp4",
+    "duration": 227
+  },
+  {
     "id": "r2_60c260986276",
     "title": "Duele",
     "artist": "Kalimba",
@@ -15910,6 +16942,22 @@
     "genre": "pop",
     "url": "https://media.pixelhub.party/Katy%20Perry%20-%20Wide%20Awake%20%28%20Version%29.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_8bf79400bdeb",
+    "title": "Malas Decisiones",
+    "artist": "Kenia OS",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Kenia%20OS%20-%20Malas%20Decisiones.mp4",
+    "duration": 148
+  },
+  {
+    "id": "r2_7ceed6c19d5b",
+    "title": "San Lucas",
+    "artist": "Kevin Kaarl",
+    "genre": "balada",
+    "url": "https://media.pixelhub.party/Kevin%20Kaarl%20-%20San%20Lucas.mp4",
+    "duration": 246
   },
   {
     "id": "r2_2e2eecc4944f",
@@ -16640,6 +17688,14 @@
     "duration": 180
   },
   {
+    "id": "r2_154278e74721",
+    "title": "Ya Te Perdi la Fe",
+    "artist": "La Arrolladora Banda el Limon",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/La%20Arrolladora%20Banda%20el%20Limon%20-%20Ya%20Te%20Perdi%20la%20Fe.mp4",
+    "duration": 149
+  },
+  {
     "id": "r2_eb193add6f44",
     "title": "Cual Adios",
     "artist": "La Bandononona Clave Nueva De Max Peraza",
@@ -17104,6 +18160,14 @@
     "duration": 180
   },
   {
+    "id": "r2_bb0c73b542f2",
+    "title": "Mi Cucu",
+    "artist": "La Sonora Dinamita",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/La%20Sonora%20Dinamita%20-%20Mi%20Cucu.mp4",
+    "duration": 254
+  },
+  {
     "id": "r2_51e3fdbc647f",
     "title": "Mil Horas",
     "artist": "La Sonora Dinamita",
@@ -17214,6 +18278,22 @@
     "genre": "cumbia",
     "url": "https://media.pixelhub.party/La%20Sonora%20Santanera%20-%20La%20Boa.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_ebb205da98fd",
+    "title": "La Mucura",
+    "artist": "La Sonora Santanera",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/La%20Sonora%20Santanera%20-%20La%20Mucura.mp4",
+    "duration": 194
+  },
+  {
+    "id": "r2_bcc4b78cd718",
+    "title": "Los Luchadores",
+    "artist": "La Sonora Santanera",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/La%20Sonora%20Santanera%20-%20Los%20Luchadores.mp4",
+    "duration": 204
   },
   {
     "id": "r2_d293f39ad0da",
@@ -17366,6 +18446,22 @@
     "genre": "balada",
     "url": "https://media.pixelhub.party/Lara%20Fabian%20-%20Quedate.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_011cb4b2a585",
+    "title": "Asereje",
+    "artist": "Las Ketchup",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Las%20Ketchup%20-%20Asereje.mp4",
+    "duration": 239
+  },
+  {
+    "id": "r2_9c3efd8e83bf",
+    "title": "Ojos Marrones",
+    "artist": "Lasso",
+    "genre": "balada",
+    "url": "https://media.pixelhub.party/Lasso%20-%20Ojos%20Marrones.mp4",
+    "duration": 215
   },
   {
     "id": "r2_3e5177377a8a",
@@ -17720,6 +18816,14 @@
     "duration": 180
   },
   {
+    "id": "r2_922e925a1ef1",
+    "title": "Brillas",
+    "artist": "Leon Larregui",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Leon%20Larregui%20-%20Brillas.mp4",
+    "duration": 238
+  },
+  {
     "id": "r2_38ef0d12392c",
     "title": "AQUELLA NOCHE DE VERANO'",
     "artist": "Leonardo Favio",
@@ -17934,6 +19038,14 @@
     "genre": "rock",
     "url": "https://media.pixelhub.party/Los%20Abuelos%20De%20La%20Nada%20-%20Lunes%20Por%20La%20Madrugada.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_0354cf33b53e",
+    "title": "Como Una Novela",
+    "artist": "Los Acosta",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Los%20Acosta%20-%20Como%20Una%20Novela.mp4",
+    "duration": 226
   },
   {
     "id": "r2_2300cacd563b",
@@ -18296,6 +19408,14 @@
     "duration": 180
   },
   {
+    "id": "r2_3aef7d0f0e73",
+    "title": "Vienes y Te Vas",
+    "artist": "Los Askis",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Los%20Askis%20-%20Vienes%20y%20Te%20Vas.mp4",
+    "duration": 228
+  },
+  {
     "id": "r2_ac753f4173ce",
     "title": "Por Que No Fui Tu Amigo¿",
     "artist": "Los Astros",
@@ -18320,12 +19440,52 @@
     "duration": 180
   },
   {
+    "id": "r2_560994f4306f",
+    "title": "Navidad Sin Ti",
+    "artist": "Los Bukis",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Los%20Bukis%20-%20Navidad%20Sin%20Ti.mp4",
+    "duration": 255
+  },
+  {
     "id": "r2_e22634f0002c",
     "title": "Los Dos Amigos",
     "artist": "Los Cadetes De Linares",
     "genre": "banda",
     "url": "https://media.pixelhub.party/Los%20Cadetes%20De%20Linares%20-%20Los%20Dos%20Amigos.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_fcd98e439ec9",
+    "title": "Kilometros",
+    "artist": "Los Caligaris",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Los%20Caligaris%20-%20Kilometros.mp4",
+    "duration": 192
+  },
+  {
+    "id": "r2_a80132f7f132",
+    "title": "Razon",
+    "artist": "Los Caligaris",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Los%20Caligaris%20-%20Razon.mp4",
+    "duration": 207
+  },
+  {
+    "id": "r2_d552196991bb",
+    "title": "El Venado",
+    "artist": "Los Cantantes",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Los%20Cantantes%20-%20El%20Venado.mp4",
+    "duration": 292
+  },
+  {
+    "id": "r2_3a94d6e5ca07",
+    "title": "Belleza de Cantina",
+    "artist": "Los Cardenales de Nuevo Leon",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Los%20Cardenales%20de%20Nuevo%20Leon%20-%20Belleza%20de%20Cantina.mp4",
+    "duration": 181
   },
   {
     "id": "r2_7abe8067efc8",
@@ -18416,6 +19576,14 @@
     "duration": 167
   },
   {
+    "id": "r2_9c0577794e05",
+    "title": "La Macarena",
+    "artist": "Los del Rio",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Los%20del%20Rio%20-%20La%20Macarena.mp4",
+    "duration": 246
+  },
+  {
     "id": "r2_ee622b384f51",
     "title": "El Ultimo Beso",
     "artist": "Los Doltons",
@@ -18493,6 +19661,14 @@
     "artist": "Los Huracanes Del Norte",
     "genre": "banda",
     "url": "https://media.pixelhub.party/Los%20Huracanes%20Del%20Norte%20-%20El%20Celular.mp4",
+    "duration": 180
+  },
+  {
+    "id": "r2_f9c38713b73c",
+    "title": "Eslabon Por Eslabon",
+    "artist": "Los Invasores de Nuevo Leon",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Los%20Invasores%20de%20Nuevo%20Leon%20-%20Eslabon%20Por%20Eslabon.mp4",
     "duration": 180
   },
   {
@@ -19096,6 +20272,14 @@
     "duration": 180
   },
   {
+    "id": "r2_45f5e94bbe75",
+    "title": "Contrabando y Traicion",
+    "artist": "Los Tigres del Norte",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Los%20Tigres%20del%20Norte%20-%20Contrabando%20y%20Traicion.mp4",
+    "duration": 250
+  },
+  {
     "id": "r2_906bb4eecfbe",
     "title": "Creíste",
     "artist": "Los Tigres del Norte",
@@ -19134,6 +20318,14 @@
     "genre": "banda",
     "url": "https://media.pixelhub.party/Los%20Tigres%20del%20Norte%20-%20Golpes%20En%20El%20Corazon.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_10861596e291",
+    "title": "Jefe de Jefes",
+    "artist": "Los Tigres del Norte",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Los%20Tigres%20del%20Norte%20-%20Jefe%20de%20Jefes.mp4",
+    "duration": 206
   },
   {
     "id": "r2_30b385e69802",
@@ -19198,6 +20390,14 @@
     "genre": "banda",
     "url": "https://media.pixelhub.party/Los%20Tigres%20del%20Norte%20-%20Mi%20fantas%C3%ADa%20los%20Tigres%20del%20Norte%20dorado%20%28PISTA%20ORIGINAL%29.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_5ac4acfb3ea7",
+    "title": "Ni Parientes Somos",
+    "artist": "Los Tigres del Norte",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Los%20Tigres%20del%20Norte%20-%20Ni%20Parientes%20Somos.mp4",
+    "duration": 167
   },
   {
     "id": "r2_20d4eb438ef8",
@@ -19904,6 +21104,14 @@
     "duration": 180
   },
   {
+    "id": "r2_78a47878b5a6",
+    "title": "La Chica del Bikini Azul",
+    "artist": "Luis Miguel",
+    "genre": "balada",
+    "url": "https://media.pixelhub.party/Luis%20Miguel%20-%20La%20Chica%20del%20Bikini%20Azul.mp4",
+    "duration": 180
+  },
+  {
     "id": "r2_49d9c541b064",
     "title": "La gloria eres tu",
     "artist": "Luis Miguel",
@@ -20304,6 +21512,14 @@
     "duration": 180
   },
   {
+    "id": "r2_ecce7a700738",
+    "title": "Vuela Vuela",
+    "artist": "Magneto",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Magneto%20-%20Vuela%20Vuela.mp4",
+    "duration": 280
+  },
+  {
     "id": "r2_4fb4951d3d0f",
     "title": "desde mi cielo",
     "artist": "Mago de OZ",
@@ -20360,6 +21576,14 @@
     "duration": 180
   },
   {
+    "id": "r2_9e1b73ad4bf1",
+    "title": "Pachuco",
+    "artist": "Maldita Vecindad",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Maldita%20Vecindad%20-%20Pachuco.mp4",
+    "duration": 198
+  },
+  {
     "id": "r2_5be6f42b55df",
     "title": "ADMV",
     "artist": "Maluma",
@@ -20382,6 +21606,22 @@
     "genre": "reggaeton",
     "url": "https://media.pixelhub.party/Maluma%20-%20El%20Perdedor.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_a2cb21bbf5bc",
+    "title": "Felices los 4",
+    "artist": "Maluma",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Maluma%20-%20Felices%20los%204.mp4",
+    "duration": 232
+  },
+  {
+    "id": "r2_fc45e0217c43",
+    "title": "Hawai",
+    "artist": "Maluma",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Maluma%20-%20Hawai.mp4",
+    "duration": 201
   },
   {
     "id": "r2_a1717aef26c9",
@@ -20616,19 +21856,19 @@
     "duration": 180
   },
   {
-    "id": "r2_e71f1fd7e465",
-    "title": "Manda Una Señal",
-    "artist": "Mana",
-    "genre": "rock",
-    "url": "https://media.pixelhub.party/Mana%20-%20Manda%20Una%20Se%C3%B1al.mp4",
-    "duration": 180
-  },
-  {
     "id": "r2_72ff5baa3017",
     "title": "MANDA UNA SEÑAL MANA JHBaez",
     "artist": "Mana",
     "genre": "rock",
     "url": "https://media.pixelhub.party/Mana%20-%20MANDA%20UNA%20SE%C3%91AL%20MANA%20JHBaez.mp4",
+    "duration": 180
+  },
+  {
+    "id": "r2_e71f1fd7e465",
+    "title": "Manda Una Señal",
+    "artist": "Mana",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Mana%20-%20Manda%20Una%20Se%C3%B1al.mp4",
     "duration": 180
   },
   {
@@ -21216,6 +22456,30 @@
     "duration": 180
   },
   {
+    "id": "r2_3bb22ad72133",
+    "title": "Escandalo",
+    "artist": "Margarita la Diosa de la Cumbia",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Margarita%20la%20Diosa%20de%20la%20Cumbia%20-%20Escandalo.mp4",
+    "duration": 280
+  },
+  {
+    "id": "r2_b45c712360c0",
+    "title": "Oye",
+    "artist": "Margarita la Diosa de la Cumbia",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Margarita%20la%20Diosa%20de%20la%20Cumbia%20-%20Oye.mp4",
+    "duration": 206
+  },
+  {
+    "id": "r2_d46fa9121db4",
+    "title": "Que Bello",
+    "artist": "Margarita la Diosa de la Cumbia",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Margarita%20la%20Diosa%20de%20la%20Cumbia%20-%20Que%20Bello.mp4",
+    "duration": 262
+  },
+  {
     "id": "r2_c4f598a49532",
     "title": "Acariciame",
     "artist": "Maria Jose",
@@ -21318,6 +22582,22 @@
     "genre": "ranchera",
     "url": "https://media.pixelhub.party/Mariachi%20Vargas%20-%20Cielito%20Lindo.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_e50d8f04f975",
+    "title": "El Son de la Negra",
+    "artist": "Mariachi Vargas de Tecalitlan",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Mariachi%20Vargas%20de%20Tecalitlan%20-%20El%20Son%20de%20la%20Negra.mp4",
+    "duration": 184
+  },
+  {
+    "id": "r2_0d2f4a8f42f6",
+    "title": "Guadalajara",
+    "artist": "Mariachi Vargas de Tecalitlan",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Mariachi%20Vargas%20de%20Tecalitlan%20-%20Guadalajara.mp4",
+    "duration": 183
   },
   {
     "id": "r2_e48c282c3be4",
@@ -21624,6 +22904,14 @@
     "duration": 180
   },
   {
+    "id": "r2_869b1779d0a4",
+    "title": "Cruz de Navajas",
+    "artist": "Mecano",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Mecano%20-%20Cruz%20de%20Navajas.mp4",
+    "duration": 313
+  },
+  {
     "id": "r2_f1d6786d157b",
     "title": "Hijo De La Luna",
     "artist": "Mecano",
@@ -21646,6 +22934,22 @@
     "genre": "pop",
     "url": "https://media.pixelhub.party/Mecano%20-%20Maquillaje.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_ce7d623e87bd",
+    "title": "Un Año Mas",
+    "artist": "Mecano",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Mecano%20-%20Un%20A%C3%B1o%20Mas.mp4",
+    "duration": 281
+  },
+  {
+    "id": "r2_cc8551c20c52",
+    "title": "El Baile del Gorila",
+    "artist": "Melody",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Melody%20-%20El%20Baile%20del%20Gorila.mp4",
+    "duration": 192
   },
   {
     "id": "r2_71169a24c384",
@@ -21742,6 +23046,38 @@
     "genre": "rock",
     "url": "https://media.pixelhub.party/Metallica%20-%20Whiskey%20In%20The%20Jar%20in%20the%20Style%20of%20%27Metallica%27%20with%20lyrics%20%28no%20lead%20vocal%29.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_4180097fa5a9",
+    "title": "Feliz Feliz",
+    "artist": "Mi Banda El Mexicano",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Mi%20Banda%20El%20Mexicano%20-%20Feliz%20Feliz.mp4",
+    "duration": 225
+  },
+  {
+    "id": "r2_fd0a09930a32",
+    "title": "La Bota",
+    "artist": "Mi Banda El Mexicano",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Mi%20Banda%20El%20Mexicano%20-%20La%20Bota.mp4",
+    "duration": 207
+  },
+  {
+    "id": "r2_1f3c32c732ee",
+    "title": "No Bailes de Caballito",
+    "artist": "Mi Banda El Mexicano",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Mi%20Banda%20El%20Mexicano%20-%20No%20Bailes%20de%20Caballito.mp4",
+    "duration": 242
+  },
+  {
+    "id": "r2_833566051b0d",
+    "title": "Ramito de Violetas",
+    "artist": "Mi Banda El Mexicano",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Mi%20Banda%20El%20Mexicano%20-%20Ramito%20de%20Violetas.mp4",
+    "duration": 224
   },
   {
     "id": "r2_edbc115c1445",
@@ -22504,6 +23840,70 @@
     "duration": 180
   },
   {
+    "id": "r2_db783eea31fd",
+    "title": "Manto Estelar",
+    "artist": "Moenia",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Moenia%20-%20Manto%20Estelar.mp4",
+    "duration": 254
+  },
+  {
+    "id": "r2_5e881d044927",
+    "title": "Ni Tu Ni Nadie",
+    "artist": "Moenia",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Moenia%20-%20Ni%20Tu%20Ni%20Nadie.mp4",
+    "duration": 220
+  },
+  {
+    "id": "r2_30cbce58bee7",
+    "title": "Frijolero",
+    "artist": "Molotov",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Molotov%20-%20Frijolero.mp4",
+    "duration": 215
+  },
+  {
+    "id": "r2_afdd3a48ef1e",
+    "title": "Gimme Tha Power",
+    "artist": "Molotov",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Molotov%20-%20Gimme%20Tha%20Power.mp4",
+    "duration": 254
+  },
+  {
+    "id": "r2_7afd42a196f3",
+    "title": "Puto",
+    "artist": "Molotov",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Molotov%20-%20Puto.mp4",
+    "duration": 134
+  },
+  {
+    "id": "r2_b8ff7ca33a92",
+    "title": "Tu Falta de Querer",
+    "artist": "Mon Laferte",
+    "genre": "balada",
+    "url": "https://media.pixelhub.party/Mon%20Laferte%20-%20Tu%20Falta%20de%20Querer.mp4",
+    "duration": 280
+  },
+  {
+    "id": "r2_96aac657f09b",
+    "title": "Mi Buen Amor",
+    "artist": "Mon Laferte & Bunbury",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Mon%20Laferte%20%26%20Bunbury%20-%20Mi%20Buen%20Amor.mp4",
+    "duration": 246
+  },
+  {
+    "id": "r2_4bf0eac7468e",
+    "title": "Amarrame",
+    "artist": "Mon Laferte & Juanes",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Mon%20Laferte%20%26%20Juanes%20-%20Amarrame.mp4",
+    "duration": 207
+  },
+  {
     "id": "r2_6446fa3c6cc6",
     "title": "Bailar Contigo",
     "artist": "Monsieur Perine",
@@ -22582,6 +23982,30 @@
     "genre": "banda",
     "url": "https://media.pixelhub.party/Montez%20de%20Durango%20-%20Solo%20deje%20a%20mi%20padre%20%28midi%29%20low.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_74b90d270fbf",
+    "title": "Como Te Atreves",
+    "artist": "Morat",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Morat%20-%20Como%20Te%20Atreves.mp4",
+    "duration": 236
+  },
+  {
+    "id": "r2_1002855d64a4",
+    "title": "Cuando Nadie Ve",
+    "artist": "Morat",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Morat%20-%20Cuando%20Nadie%20Ve.mp4",
+    "duration": 234
+  },
+  {
+    "id": "r2_9b0b70bf025b",
+    "title": "Besos en Guerra",
+    "artist": "Morat & Juanes",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Morat%20%26%20Juanes%20-%20Besos%20en%20Guerra.mp4",
+    "duration": 236
   },
   {
     "id": "r2_34b1f4be1430",
@@ -22806,6 +24230,30 @@
     "genre": "pop",
     "url": "https://media.pixelhub.party/Natalia%20Lafourcade%20-%20Piel%20Canela%20-%20low.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_f14f01e13ab7",
+    "title": "Amor Tumbado",
+    "artist": "Natanael Cano",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Natanael%20Cano%20-%20Amor%20Tumbado.mp4",
+    "duration": 220
+  },
+  {
+    "id": "r2_9ab1568dcd37",
+    "title": "Mi Bello Angel",
+    "artist": "Natanael Cano",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Natanael%20Cano%20-%20Mi%20Bello%20Angel.mp4",
+    "duration": 192
+  },
+  {
+    "id": "r2_441261c4227d",
+    "title": "AMG",
+    "artist": "Natanael Cano & Peso Pluma",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Natanael%20Cano%20%26%20Peso%20Pluma%20-%20AMG.mp4",
+    "duration": 176
   },
   {
     "id": "r2_1c5256848c35",
@@ -23344,6 +24792,14 @@
     "duration": 180
   },
   {
+    "id": "r2_e86863729872",
+    "title": "Noelia",
+    "artist": "Nino Bravo",
+    "genre": "balada",
+    "url": "https://media.pixelhub.party/Nino%20Bravo%20-%20Noelia.mp4",
+    "duration": 207
+  },
+  {
     "id": "r2_6916e6052c6b",
     "title": "Un Beso Y Una Flor",
     "artist": "Nino Bravo",
@@ -23430,6 +24886,14 @@
     "genre": "pop",
     "url": "https://media.pixelhub.party/Noelia%20-%20Tu.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_0d25f710652d",
+    "title": "Tijuana Sound Machine",
+    "artist": "Nortec Collective",
+    "genre": "electronica",
+    "url": "https://media.pixelhub.party/Nortec%20Collective%20-%20Tijuana%20Sound%20Machine.mp4",
+    "duration": 185
   },
   {
     "id": "r2_8e9126a37a84",
@@ -23750,6 +25214,14 @@
     "genre": "balada",
     "url": "https://media.pixelhub.party/Orlando%20Contreras%20-%20Donde%20Tu%20Iras.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_ff325220088a",
+    "title": "Lloraras",
+    "artist": "Oscar D'Leon",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Oscar%20D'Leon%20-%20Lloraras.mp4",
+    "duration": 224
   },
   {
     "id": "r2_b33aeae8e4e2",
@@ -24080,6 +25552,14 @@
     "duration": 180
   },
   {
+    "id": "r2_eb9e37e933d3",
+    "title": "Mi Enemigo El Amor",
+    "artist": "Pancho Barraza",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Pancho%20Barraza%20-%20Mi%20Enemigo%20El%20Amor.mp4",
+    "duration": 240
+  },
+  {
     "id": "r2_8c2e576452ae",
     "title": "(Pxndx) - Saco Sport Y Clavel Blanco",
     "artist": "Panda",
@@ -24126,6 +25606,30 @@
     "genre": "balada",
     "url": "https://media.pixelhub.party/Pandora%20-%20Con%20Tu%20Amor.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_3e648ff83b4c",
+    "title": "La Carencia",
+    "artist": "Panteon Rococo",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Panteon%20Rococo%20-%20La%20Carencia.mp4",
+    "duration": 214
+  },
+  {
+    "id": "r2_ca2af50abf9b",
+    "title": "La Dosis Perfecta",
+    "artist": "Panteon Rococo",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Panteon%20Rococo%20-%20La%20Dosis%20Perfecta.mp4",
+    "duration": 272
+  },
+  {
+    "id": "r2_5c2f5903200f",
+    "title": "Vendedora de Caricias",
+    "artist": "Panteon Rococo",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Panteon%20Rococo%20-%20Vendedora%20de%20Caricias.mp4",
+    "duration": 357
   },
   {
     "id": "r2_2ff432435b75",
@@ -24880,6 +26384,14 @@
     "duration": 199
   },
   {
+    "id": "r2_c361a6cd4873",
+    "title": "Cien Años",
+    "artist": "Pedro Infante",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Pedro%20Infante%20-%20Cien%20A%C3%B1os.mp4",
+    "duration": 211
+  },
+  {
     "id": "r2_745b9f584bb7",
     "title": "Copa Tras Copa",
     "artist": "Pedro Infante",
@@ -25536,6 +27048,46 @@
     "duration": 180
   },
   {
+    "id": "r2_a8ed7860f0d3",
+    "title": "El Azul",
+    "artist": "Peso Pluma",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Peso%20Pluma%20-%20El%20Azul.mp4",
+    "duration": 186
+  },
+  {
+    "id": "r2_3d453a31b7ec",
+    "title": "Por Las Noches",
+    "artist": "Peso Pluma",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Peso%20Pluma%20-%20Por%20Las%20Noches.mp4",
+    "duration": 235
+  },
+  {
+    "id": "r2_580d476c16f7",
+    "title": "PRC",
+    "artist": "Peso Pluma & Natanael Cano",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Peso%20Pluma%20%26%20Natanael%20Cano%20-%20PRC.mp4",
+    "duration": 184
+  },
+  {
+    "id": "r2_ec76cd058e1d",
+    "title": "La Bebe Remix",
+    "artist": "Peso Pluma & Yng Lvcas",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Peso%20Pluma%20%26%20Yng%20Lvcas%20-%20La%20Bebe%20Remix.mp4",
+    "duration": 245
+  },
+  {
+    "id": "r2_be602dccf507",
+    "title": "Lady Gaga",
+    "artist": "Peso Pluma, Gabito Ballesteros & Junior H",
+    "genre": "banda",
+    "url": "https://media.pixelhub.party/Peso%20Pluma%2C%20Gabito%20Ballesteros%20%26%20Junior%20H%20-%20Lady%20Gaga.mp4",
+    "duration": 217
+  },
+  {
     "id": "r2_687b06177a53",
     "title": "A Groovy Kind Of Love",
     "artist": "Phil Collins",
@@ -25984,6 +27536,14 @@
     "duration": 180
   },
   {
+    "id": "r2_7be2c3716a62",
+    "title": "Mr. P-Mosh",
+    "artist": "Plastilina Mosh",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Plastilina%20Mosh%20-%20Mr.%20P-Mosh.mp4",
+    "duration": 266
+  },
+  {
     "id": "r2_312bad142873",
     "title": "A donde va nuestro amor",
     "artist": "Playa Limbo",
@@ -26176,6 +27736,22 @@
     "duration": 180
   },
   {
+    "id": "r2_6983cf1efd5b",
+    "title": "Cita en el Quirofano",
+    "artist": "Pxndx",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Pxndx%20-%20Cita%20en%20el%20Quirofano.mp4",
+    "duration": 236
+  },
+  {
+    "id": "r2_22f9f4562986",
+    "title": "Narcisista por Excelencia",
+    "artist": "Pxndx",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Pxndx%20-%20Narcisista%20por%20Excelencia.mp4",
+    "duration": 235
+  },
+  {
     "id": "r2_2fbb2726d33e",
     "title": "(I Want To Break Free)",
     "artist": "Queen",
@@ -26256,6 +27832,14 @@
     "duration": 180
   },
   {
+    "id": "r2_b3294a6827d2",
+    "title": "Una Cerveza",
+    "artist": "Rafaga",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Rafaga%20-%20Una%20Cerveza.mp4",
+    "duration": 244
+  },
+  {
     "id": "r2_77ab88e71a5b",
     "title": "Cuerpo Sensual",
     "artist": "Rakim & Ken Y, Don Omar",
@@ -26328,12 +27912,28 @@
     "duration": 180
   },
   {
+    "id": "r2_d02bec0cb088",
+    "title": "Yo Soy Aquel",
+    "artist": "Raphael",
+    "genre": "balada",
+    "url": "https://media.pixelhub.party/Raphael%20-%20Yo%20Soy%20Aquel.mp4",
+    "duration": 187
+  },
+  {
     "id": "r2_228fe3b954c2",
     "title": "Mujer Amante",
     "artist": "Rata Blanca",
     "genre": "rock",
     "url": "https://media.pixelhub.party/Rata%20Blanca%20-%20Mujer%20Amante.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_e1fca30681f3",
+    "title": "Todo de Ti",
+    "artist": "Rauw Alejandro",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Rauw%20Alejandro%20-%20Todo%20de%20Ti.mp4",
+    "duration": 226
   },
   {
     "id": "r2_ebf9e6ce3d88",
@@ -26718,6 +28318,14 @@
     "genre": "balada",
     "url": "https://media.pixelhub.party/Reik%20-%20Tu%20Mirada%20%28DEMO%20%29%20low.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_e4b0eabcc42c",
+    "title": "Ya Me Entere",
+    "artist": "Reik",
+    "genre": "balada",
+    "url": "https://media.pixelhub.party/Reik%20-%20Ya%20Me%20Entere.mp4",
+    "duration": 206
   },
   {
     "id": "r2_efc433729d45",
@@ -27696,6 +29304,14 @@
     "duration": 180
   },
   {
+    "id": "r2_c81f7fd3a926",
+    "title": "La Bamba",
+    "artist": "Ritchie Valens",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Ritchie%20Valens%20-%20La%20Bamba.mp4",
+    "duration": 156
+  },
+  {
     "id": "r2_1a5d07cd2ebb",
     "title": "Abrazame Asi",
     "artist": "Roberto Carlos",
@@ -28280,6 +29896,22 @@
     "duration": 180
   },
   {
+    "id": "r2_83a54cec211f",
+    "title": "Despecha",
+    "artist": "Rosalia",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Rosalia%20-%20Despecha.mp4",
+    "duration": 162
+  },
+  {
+    "id": "r2_c22c21fee148",
+    "title": "Con Altura",
+    "artist": "Rosalia & J Balvin",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Rosalia%20%26%20J%20Balvin%20-%20Con%20Altura.mp4",
+    "duration": 167
+  },
+  {
     "id": "r2_4638cc814872",
     "title": "A Fuego Lento",
     "artist": "Rosana",
@@ -28438,6 +30070,22 @@
     "genre": "balada",
     "url": "https://media.pixelhub.party/Sandro%20-%20Una%20Muchacha%20Y%20Una%20Guitarra.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_7db5723966f6",
+    "title": "Asi Soy",
+    "artist": "Santa Fe Klan",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Santa%20Fe%20Klan%20-%20Asi%20Soy.mp4",
+    "duration": 236
+  },
+  {
+    "id": "r2_0a66852bbab8",
+    "title": "Debo Entender",
+    "artist": "Santa Fe Klan",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Santa%20Fe%20Klan%20-%20Debo%20Entender.mp4",
+    "duration": 237
   },
   {
     "id": "r2_7493282a1387",
@@ -29152,6 +30800,38 @@
     "duration": 180
   },
   {
+    "id": "r2_c1690d5a17d4",
+    "title": "BZRP Music Sessions 53",
+    "artist": "Shakira & Bizarrap",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Shakira%20%26%20Bizarrap%20-%20BZRP%20Music%20Sessions%2053.mp4",
+    "duration": 228
+  },
+  {
+    "id": "r2_c95db8c43485",
+    "title": "Monotonia",
+    "artist": "Shakira & Ozuna",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Shakira%20%26%20Ozuna%20-%20Monotonia.mp4",
+    "duration": 173
+  },
+  {
+    "id": "r2_41b35c9b8966",
+    "title": "Te Felicito",
+    "artist": "Shakira & Rauw Alejandro",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Shakira%20%26%20Rauw%20Alejandro%20-%20Te%20Felicito.mp4",
+    "duration": 178
+  },
+  {
+    "id": "r2_911bae9230aa",
+    "title": "Unicos",
+    "artist": "Siddhartha",
+    "genre": "rock",
+    "url": "https://media.pixelhub.party/Siddhartha%20-%20Unicos.mp4",
+    "duration": 250
+  },
+  {
     "id": "r2_a5107aba263b",
     "title": "Tengo Tu Love",
     "artist": "Sie7e",
@@ -29664,6 +31344,14 @@
     "duration": 180
   },
   {
+    "id": "r2_6ddaf5c7c893",
+    "title": "A Puro Dolor",
+    "artist": "Son By Four",
+    "genre": "balada",
+    "url": "https://media.pixelhub.party/Son%20By%20Four%20-%20A%20Puro%20Dolor.mp4",
+    "duration": 218
+  },
+  {
     "id": "r2_51f2c6530002",
     "title": "Casi",
     "artist": "Soraya",
@@ -29742,6 +31430,22 @@
     "genre": "rock",
     "url": "https://media.pixelhub.party/Sui%20Generis%20-%20Rasgu%C3%B1a%20Las%20Piedras.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_17b2ac449dea",
+    "title": "Yo Quiero Chupar",
+    "artist": "Super Lamas",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Super%20Lamas%20-%20Yo%20Quiero%20Chupar.mp4",
+    "duration": 204
+  },
+  {
+    "id": "r2_9d2dc86ce584",
+    "title": "Don't You Worry Child",
+    "artist": "Swedish House Mafia",
+    "genre": "electronica",
+    "url": "https://media.pixelhub.party/Swedish%20House%20Mafia%20-%20Don't%20You%20Worry%20Child.mp4",
+    "duration": 221
   },
   {
     "id": "r2_bf663a838ccf",
@@ -29854,6 +31558,14 @@
     "genre": "pop",
     "url": "https://media.pixelhub.party/Thalia%20-%20AMOR%20A%20LA%20MEXICANA%20THALIA%20ARM%20low.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_2801c26a696c",
+    "title": "Arrasando",
+    "artist": "Thalia",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Thalia%20-%20Arrasando.mp4",
+    "duration": 252
   },
   {
     "id": "r2_2c2db2194504",
@@ -30014,6 +31726,14 @@
     "genre": "pop",
     "url": "https://media.pixelhub.party/Thalia%20-%20y%20Aventura%20-%20No%20no%20no%20low.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_46c6a5b3fb0f",
+    "title": "No Me Acuerdo",
+    "artist": "Thalia & Natti Natasha",
+    "genre": "pop",
+    "url": "https://media.pixelhub.party/Thalia%20%26%20Natti%20Natasha%20-%20No%20Me%20Acuerdo.mp4",
+    "duration": 224
   },
   {
     "id": "r2_363724e9ff2f",
@@ -31590,6 +33310,14 @@
     "genre": "ranchera",
     "url": "https://media.pixelhub.party/Vicente%20Fernandez%20-%20Los%20Grandes%20Amantes.mp4",
     "duration": 188
+  },
+  {
+    "id": "r2_77fa894ece1d",
+    "title": "Los Mandados",
+    "artist": "Vicente Fernandez",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Vicente%20Fernandez%20-%20Los%20Mandados.mp4",
+    "duration": 178
   },
   {
     "id": "r2_54dd9dc665a8",
@@ -33256,6 +34984,22 @@
     "duration": 180
   },
   {
+    "id": "r2_29c13c3867c6",
+    "title": "El Africano",
+    "artist": "Wilfrido Vargas",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Wilfrido%20Vargas%20-%20El%20Africano.mp4",
+    "duration": 282
+  },
+  {
+    "id": "r2_3e28f58788b7",
+    "title": "Idilio",
+    "artist": "Willie Colon",
+    "genre": "cumbia",
+    "url": "https://media.pixelhub.party/Willie%20Colon%20-%20Idilio.mp4",
+    "duration": 323
+  },
+  {
     "id": "r2_a2a84762f380",
     "title": "Escapate Conmigo",
     "artist": "Wisin & Ozuna",
@@ -33374,6 +35118,14 @@
     "genre": "pop",
     "url": "https://media.pixelhub.party/Wisin%20Y%20Yandel%20-%20Pegao%27.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_bea29c224bd5",
+    "title": "Rakata",
+    "artist": "Wisin & Yandel",
+    "genre": "reggaeton",
+    "url": "https://media.pixelhub.party/Wisin%20%26%20Yandel%20-%20Rakata.mp4",
+    "duration": 159
   },
   {
     "id": "r2_6a1449f7a473",
@@ -34094,6 +35846,14 @@
     "genre": "balada",
     "url": "https://media.pixelhub.party/Yuridia%20-%20YO%20POR%20EL%20-%20YURIDIA%20-%20-%20PISTA%20Y%20LETRA%20low.mp4",
     "duration": 180
+  },
+  {
+    "id": "r2_58842fbca5d5",
+    "title": "Que Agonia",
+    "artist": "Yuridia & Angela Aguilar",
+    "genre": "ranchera",
+    "url": "https://media.pixelhub.party/Yuridia%20%26%20Angela%20Aguilar%20-%20Que%20Agonia.mp4",
+    "duration": 159
   },
   {
     "id": "r2_623948b7fb00",
